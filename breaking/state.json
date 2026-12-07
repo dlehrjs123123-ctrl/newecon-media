@@ -1,5 +1,5 @@
 {
- "last_check_kst": "2026-12-08 00:15",
+ "last_check_kst": "2026-12-08 04:12",
  "items": [
   {
    "id": "2026-12-08-0006",
@@ -8,6 +8,16 @@
    "created_kst": "2026-12-08 00:06",
    "folder": "breaking/2026-12-08-0006",
    "gmail_thread_id": "1a2510c5e074743c",
+   "status": "expired",
+   "permalinks": []
+  },
+  {
+   "id": "2026-12-08-0410",
+   "event": "테슬라·스페이스X 합병 협상 결렬",
+   "verification": "확인됨",
+   "created_kst": "2026-12-08 04:10",
+   "folder": "breaking/2026-12-08-0410",
+   "gmail_thread_id": "",
    "status": "pending",
    "permalinks": []
   }
