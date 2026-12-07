@@ -149,7 +149,8 @@ def slide_cover(D, H):
     card(d, top, top + content_h)
     text_c(d, 540, top + 70, D["cover"]["kicker"], font("SemiBold", 40), SUB)
     draw_runs(d, 540, top + 140, [(D["cover"]["line1"], INK)], "Black", 128)
-    draw_runs(d, 540, top + 290, [("한눈에 ", ORANGE), ("정리", BLUE)], "Black", 128)
+    line2 = D["cover"].get("line2_runs", [["한눈에 ", "orange"], ["정리", "blue"]])
+    draw_runs(d, 540, top + 290, [(t, {"ink": INK, "orange": ORANGE, "blue": BLUE}[c]) for t, c in line2], "Black", 128)
     df = font("Bold", 34)
     dw = d.textlength(D["date_label"], font=df) + 60
     d.rounded_rectangle((540 - dw / 2, top + 460, 540 + dw / 2, top + 520), radius=30, fill=(236, 236, 240))
@@ -165,7 +166,12 @@ def slide_market(D, H, key, page_no):
     top = (H - 100 - content_h) // 2 + 20
     card(d, top, top + content_h)
     text_c(d, 540, top + 60, M["sub"], font("SemiBold", 40), SUB)
-    draw_runs(d, 540, top + 120, [(M["title"][0] + " ", INK), ("시장 ", ORANGE), ("마감", BLUE)], "Black", 104)
+    colors = {"ink": INK, "orange": ORANGE, "blue": BLUE}
+    if M.get("title_runs"):
+        title = [(t, colors[c]) for t, c in M["title_runs"]]
+    else:
+        title = [(M["title"][0] + " ", INK), ("시장 ", ORANGE), ("마감", BLUE)]
+    draw_runs(d, 540, top + 120, title, "Black", 104)
     y = top + 290
     for it in M["items"]:
         d.rounded_rectangle((130, y, W - 130, y + 300), radius=48, outline=LINE, width=5, fill=WHITE)
