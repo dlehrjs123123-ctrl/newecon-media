@@ -293,9 +293,9 @@ def slide_info_cover(D, H):
     return img
 
 
-def slide_info(D, H, S, page_no):
+def slide_info(D, H, S, page_no, last=False):
     """sub / title_runs / points[{label,value}] (2~3개) / body."""
-    img, d = base(H, page_no)
+    img, d = base(H, page_no, last=last)
     content_h = 1080
     top = max(115, (H - 100 - content_h) // 2 + 20)
     card(d, top, top + content_h)
@@ -314,7 +314,9 @@ def slide_info(D, H, S, page_no):
         val = p["value"]
         while d.textlength(val, font=vf) > bw - 30 and vf.size > 36:
             vf = font("Black", vf.size - 4)
-        text_c(d, bx + bw / 2, py + 100, val, vf, BLUE if i % 2 else ORANGE)
+        v = val.strip()
+        col = BLUE if v.startswith(("-", "−", "▼")) else RED if v.startswith(("+", "▲")) else (BLUE if i % 2 else ORANGE)
+        text_c(d, bx + bw / 2, py + 100, val, vf, col)
     bf = font("Regular", 42)
     by = py + 300
     for line in wrap(d, S["body"], bf, W - 260):
@@ -365,7 +367,43 @@ def render_info(D, H):
     return slides
 
 
+def slide_breaking_cover(D, H):
+    img, d = base(H)
+    content_h = 1000
+    top = (H - 100 - content_h) // 2 + 10
+    card(d, top, top + content_h)
+    C = D["cover"]
+    # 속보 배지
+    bf = font("Black", 54)
+    bw = d.textlength("속보", font=bf) + 90
+    d.rounded_rectangle((540 - bw / 2, top + 70, 540 + bw / 2, top + 160), radius=45, fill=RED)
+    text_c(d, 540, top + 84, "속보", bf, WHITE)
+    text_c(d, 540, top + 200, C["time_label"], font("SemiBold", 38), SUB)
+    y = top + 290
+    for line in C["headline_runs"]:
+        draw_runs(d, 540, y, to_runs(line), "Black", 104)
+        y += 140
+    # 핵심 수치 띠
+    if C.get("stat"):
+        sy = top + content_h - 260
+        d.rounded_rectangle((130, sy, W - 130, sy + 180), radius=40, fill=(244, 246, 255))
+        text_c(d, 540, sy + 30, C["stat"]["label"], font("SemiBold", 36), SUB)
+        up = C["stat"]["value"].strip().startswith("+")
+        text_c(d, 540, sy + 78, C["stat"]["value"], font("Black", 72), RED if up else BLUE)
+    return img
+
+
+def render_breaking(D, H):
+    slides = [slide_breaking_cover(D, H)]
+    n = len(D["slides"])
+    for i, S in enumerate(D["slides"], 1):
+        slides.append(slide_info(D, H, S, i, last=(i == n)))
+    return slides
+
+
 def render_all(D, H):
+    if D.get("type") == "breaking":
+        return render_breaking(D, H)
     if D.get("type") == "info":
         return render_info(D, H)
     runs = lambda arr: [(t, {"ink": INK, "orange": ORANGE, "blue": BLUE}[c]) for t, c in arr]
