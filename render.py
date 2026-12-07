@@ -190,12 +190,12 @@ def slide_text(D, H, key, page_no, last=False):
     img, d = base(H, page_no, last=last)
     content_h = 1120
     top = max(115, (H - 100 - content_h) // 2 + 20)
-    # 제목은 카드 위에 걸치도록
+    # 제목 두 줄은 카드 위 배경에, 카드는 제목 아래에서 시작 (겹침 금지)
     title_top = top
-    card_top = top + 200
+    draw_runs(d, 540, title_top, S["title1"], "Black", 92)
+    draw_runs(d, 540, title_top + 108, S["title2"], "Black", 92)
+    card_top = title_top + 108 + 92 + 40
     card(d, card_top, top + content_h)
-    draw_runs(d, 540, title_top, S["title1"], "Black", 100)
-    draw_runs(d, 540, title_top + 118, S["title2"], "Black", 100)
     # visual area
     vy = card_top + 110
     if S.get("bars"):
@@ -214,6 +214,70 @@ def slide_text(D, H, key, page_no, last=False):
     for line in wrap(d, S["body"], bf, W - 260):
         d.text((130, by), line, font=bf, fill=(55, 55, 60))
         by += 54
+    return img
+
+
+def slide_term(D, H, page_no, last=True):
+    """오늘의 경제 용어 전용: 사전(辭典) 카드 형식.
+    term: word / en / definition / steps[2~3] / today / tags"""
+    S = D["term"]
+    img, d = base(H, page_no, last=last)
+    content_h = 1100
+    top = max(115, (H - 100 - content_h) // 2 + 20)
+    card(d, top, top + content_h)
+    x0, x1 = 130, W - 130
+    # 머리 배지
+    lf = font("Bold", 32)
+    lw = d.textlength("오늘의 경제 용어", font=lf) + 60
+    pill(d, 540 - lw / 2, top + 50, "오늘의 경제 용어", lf, BLUE, WHITE, pad_x=30)
+    # 표제어
+    wf = font("Black", 120)
+    while run_width(d, S["word"], wf) > x1 - x0 and wf.size > 70:
+        wf = font("Black", wf.size - 6)
+    draw_runs(d, 540, top + 130, [(S["word"], INK)], "Black", wf.size)
+    y = top + 130 + wf.size + 22
+    if S.get("en"):
+        text_c(d, 540, y, S["en"], font("SemiBold", 38), SUB)
+        y += 60
+    # 구분선
+    d.line((x0 + 120, y + 10, x1 - 120, y + 10), fill=LINE, width=3)
+    y += 40
+    # 뜻 박스
+    df = font("Bold", 40)
+    lines = wrap(d, S["definition"], df, x1 - x0 - 60 - 110)
+    bh = max(130, 50 + 56 * len(lines))
+    d.rounded_rectangle((x0, y, x1, y + bh), radius=30, fill=(255, 240, 230))
+    pill(d, x0 + 24, y + bh / 2 - 29, "뜻", font("Black", 32), ORANGE, WHITE, pad_x=24)
+    ty = y + bh / 2 - 28 * len(lines)
+    for ln in lines:
+        d.text((x0 + 130, ty), ln, font=df, fill=INK)
+        ty += 56
+    y += bh + 36
+    # 작동 순서
+    sf = font("SemiBold", 36)
+    for i, st in enumerate(S.get("steps", []), 1):
+        sl = wrap(d, st, sf, x1 - x0 - 100)
+        sh = max(70, 18 + 50 * len(sl))
+        cy = y + 33
+        d.ellipse((x0, cy - 26, x0 + 52, cy + 26), fill=BLUE)
+        text_c(d, x0 + 26, cy - 22, str(i), font("Black", 34), WHITE)
+        ty = y + 8
+        for ln in sl:
+            d.text((x0 + 80, ty), ln, font=sf, fill=(45, 45, 50))
+            ty += 50
+        y += sh + 14
+    # 오늘은?
+    if S.get("today"):
+        tf = font("Medium", 34)
+        tl = wrap(d, S["today"], tf, x1 - x0 - 60)
+        th = 90 + 48 * len(tl)
+        ty0 = top + content_h - 50 - th
+        d.rounded_rectangle((x0, ty0, x1, ty0 + th), radius=30, fill=(244, 246, 255))
+        d.text((x0 + 30, ty0 + 24), "오늘 시장에서는?", font=font("ExtraBold", 34), fill=BLUE)
+        yy = ty0 + 74
+        for ln in tl:
+            d.text((x0 + 30, yy), ln, font=tf, fill=INK)
+            yy += 48
     return img
 
 
@@ -409,14 +473,14 @@ def render_all(D, H):
     runs = lambda arr: [(t, {"ink": INK, "orange": ORANGE, "blue": BLUE}[c]) for t, c in arr]
     for k in ("issue", "term"):
         for t in ("title1", "title2"):
-            if D[k][t] and isinstance(D[k][t][0], list):
+            if D[k].get(t) and isinstance(D[k][t][0], list):
                 D[k][t] = runs(D[k][t])
     return [
         slide_cover(D, H),
         slide_market(D, H, "kr", 1),
         slide_market(D, H, "us", 2),
         slide_text(D, H, "issue", 3),
-        slide_text(D, H, "term", 4, last=True),
+        slide_term(D, H, 4) if D["term"].get("word") else slide_text(D, H, "term", 4, last=True),
     ]
 
 
