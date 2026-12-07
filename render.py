@@ -256,7 +256,118 @@ def flow(d, x, y, w, h, steps):
             d.polygon([(ax, cy - 22), (ax + gap - 28, cy), (ax, cy + 22)], fill=INK)
 
 
+COLORS = {"ink": INK, "orange": ORANGE, "blue": BLUE}
+
+
+def to_runs(arr):
+    return [(t, COLORS[c]) for t, c in arr]
+
+
+def coins(d, x0, y0, w, h):
+    """주말 정보 표지용: 계단식으로 쌓이는 동전 기둥."""
+    n = 5
+    cw = w / n
+    for i in range(n):
+        stack = i + 2
+        cx = x0 + cw * i + cw / 2
+        for j in range(stack):
+            cy = y0 + h - 30 - j * 42
+            col = ORANGE if j == stack - 1 else (BLUE if i % 2 else (90, 115, 250))
+            d.ellipse((cx - cw * 0.36, cy - 22, cx + cw * 0.36, cy + 22), fill=col, outline=WHITE, width=4)
+
+
+def slide_info_cover(D, H):
+    img, d = base(H)
+    content_h = 1060
+    top = (H - 100 - content_h) // 2 + 10
+    card(d, top, top + content_h)
+    C = D["cover"]
+    text_c(d, 540, top + 70, C["kicker"], font("SemiBold", 40), SUB)
+    draw_runs(d, 540, top + 140, to_runs(C["line1_runs"]), "Black", 128)
+    draw_runs(d, 540, top + 290, to_runs(C["line2_runs"]), "Black", 128)
+    df = font("Bold", 34)
+    dw = d.textlength(D["date_label"], font=df) + 60
+    d.rounded_rectangle((540 - dw / 2, top + 460, 540 + dw / 2, top + 520), radius=30, fill=(236, 236, 240))
+    text_c(d, 540, top + 470, D["date_label"], df, INK)
+    coins(d, 170, top + 600, 740, 380)
+    return img
+
+
+def slide_info(D, H, S, page_no):
+    """sub / title_runs / points[{label,value}] (2~3개) / body."""
+    img, d = base(H, page_no)
+    content_h = 1080
+    top = max(115, (H - 100 - content_h) // 2 + 20)
+    card(d, top, top + content_h)
+    text_c(d, 540, top + 60, S["sub"], font("SemiBold", 40), SUB)
+    draw_runs(d, 540, top + 120, to_runs(S["title_runs"]), "Black", 96)
+    pts = S["points"]
+    n = len(pts)
+    gap = 24
+    bw = (W - 260 - gap * (n - 1)) / n
+    py = top + 280
+    for i, p in enumerate(pts):
+        bx = 130 + i * (bw + gap)
+        d.rounded_rectangle((bx, py, bx + bw, py + 250), radius=36, fill=(244, 246, 255))
+        text_c(d, bx + bw / 2, py + 40, p["label"], font("SemiBold", 34), SUB)
+        vf = font("Black", 68 if n == 3 else 84)
+        val = p["value"]
+        while d.textlength(val, font=vf) > bw - 30 and vf.size > 36:
+            vf = font("Black", vf.size - 4)
+        text_c(d, bx + bw / 2, py + 100, val, vf, BLUE if i % 2 else ORANGE)
+    bf = font("Regular", 42)
+    by = py + 300
+    for line in wrap(d, S["body"], bf, W - 260):
+        d.text((130, by), line, font=bf, fill=(55, 55, 60))
+        by += 64
+    if S.get("tip"):
+        tf = font("SemiBold", 36)
+        lines = wrap(d, S["tip"], tf, W - 260 - 220)
+        th = max(120, 44 + 52 * len(lines))
+        ty0 = top + content_h - 60 - th
+        d.rounded_rectangle((130, ty0, W - 130, ty0 + th), radius=30, fill=(255, 240, 230))
+        pill(d, 160, ty0 + th / 2 - 29, "TIP", font("Black", 30), ORANGE, WHITE, pad_x=26)
+        ty = ty0 + th / 2 - 26 * len(lines)
+        for ln in lines:
+            d.text((300, ty), ln, font=tf, fill=INK)
+            ty += 52
+    return img
+
+
+def slide_checklist(D, H, S, page_no):
+    img, d = base(H, page_no, last=True)
+    content_h = 1080
+    top = max(115, (H - 100 - content_h) // 2 + 20)
+    card(d, top, top + content_h)
+    text_c(d, 540, top + 60, S["sub"], font("SemiBold", 40), SUB)
+    draw_runs(d, 540, top + 120, to_runs(S["title_runs"]), "Black", 96)
+    y = top + 290
+    f = font("Bold", 42)
+    for item in S["items"]:
+        lines = wrap(d, item, f, W - 330)
+        h = 56 + 58 * len(lines)
+        d.rounded_rectangle((130, y, W - 130, y + h), radius=30, fill=(244, 246, 255))
+        d.ellipse((160, y + h / 2 - 22, 204, y + h / 2 + 22), fill=BLUE)
+        d.line((170, y + h / 2, 180, y + h / 2 + 10, 196, y + h / 2 - 10), fill=WHITE, width=6)
+        ty = y + 26
+        for ln in lines:
+            d.text((232, ty), ln, font=f, fill=INK)
+            ty += 58
+        y += h + 28
+    return img
+
+
+def render_info(D, H):
+    slides = [slide_info_cover(D, H)]
+    for i, S in enumerate(D["slides"], 1):
+        slides.append(slide_info(D, H, S, i))
+    slides.append(slide_checklist(D, H, D["checklist"], len(D["slides"]) + 1))
+    return slides
+
+
 def render_all(D, H):
+    if D.get("type") == "info":
+        return render_info(D, H)
     runs = lambda arr: [(t, {"ink": INK, "orange": ORANGE, "blue": BLUE}[c]) for t, c in arr]
     for k in ("issue", "term"):
         for t in ("title1", "title2"):
