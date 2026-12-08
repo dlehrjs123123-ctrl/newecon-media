@@ -1,5 +1,5 @@
 {
- "last_check_kst": "2026-12-08 15:10",
+ "last_check_kst": "2026-12-09 00:10",
  "items": [
   {
    "id": "2026-12-08-0006",
@@ -41,6 +41,16 @@
    "created_kst": "2026-12-08 14:05",
    "folder": "breaking/2026-12-08-1405",
    "gmail_thread_id": "1a2540c514fc956b",
+   "status": "expired",
+   "permalinks": []
+  },
+  {
+   "id": "2026-12-09-0005",
+   "event": "현대카드 가맹점주 80만건 유출·예탁결제원 해킹, 금융권 연쇄 해킹",
+   "verification": "확인됨",
+   "created_kst": "2026-12-09 00:05",
+   "folder": "breaking/2026-12-09-0005",
+   "gmail_thread_id": "",
    "status": "pending",
    "permalinks": []
   }
