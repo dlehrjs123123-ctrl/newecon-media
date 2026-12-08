@@ -1,5 +1,5 @@
 {
- "last_check_kst": "2026-12-08 13:10",
+ "last_check_kst": "2026-12-08 14:10",
  "items": [
   {
    "id": "2026-12-08-0006",
@@ -33,6 +33,16 @@
     "https://www.instagram.com/p/Dgq5FtSjghI/",
     "https://www.instagram.com/reel/Dgq5H_QilY-/"
    ]
+  },
+  {
+   "id": "2026-12-08-1405",
+   "event": "NHN페이코 해킹 개인회원 570만명 정보 유출",
+   "verification": "확인됨",
+   "created_kst": "2026-12-08 14:05",
+   "folder": "breaking/2026-12-08-1405",
+   "gmail_thread_id": "",
+   "status": "pending",
+   "permalinks": []
   }
  ]
 }
