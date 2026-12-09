@@ -1,74 +1,74 @@
 {
- "last_check_kst": "2026-12-09 11:10",
- "items": [
-  {
-   "id": "2026-12-08-0006",
-   "event": "LG에너지솔루션 사이버공격 글로벌 공장 셧다운, 10/15곳 재가동",
-   "verification": "확인됨",
-   "created_kst": "2026-12-08 00:06",
-   "folder": "breaking/2026-12-08-0006",
-   "gmail_thread_id": "1a2510c5e074743c",
-   "status": "expired",
-   "permalinks": []
-  },
-  {
-   "id": "2026-12-08-0410",
-   "event": "테슬라·스페이스X 합병 협상 결렬",
-   "verification": "확인됨",
-   "created_kst": "2026-12-08 04:10",
-   "folder": "breaking/2026-12-08-0800",
-   "gmail_thread_id": "1a251e6fc4a44efa",
-   "status": "posted",
-   "permalinks": []
-  },
-  {
-   "id": "2026-12-08-1010",
-   "event": "황상연 한미약품 대표 취임 9개월 만에 자진 사임, 주가 급락",
-   "verification": "확인됨",
-   "created_kst": "2026-12-08 10:10",
-   "folder": "breaking/2026-12-08-1010",
-   "gmail_thread_id": "1a253314259b1376",
-   "status": "posted",
-   "permalinks": [
-    "https://www.instagram.com/p/Dgq5FtSjghI/",
-    "https://www.instagram.com/reel/Dgq5H_QilY-/"
-   ]
-  },
-  {
-   "id": "2026-12-08-1405",
-   "event": "NHN페이코 해킹 개인회원 570만명 정보 유출",
-   "verification": "확인됨",
-   "created_kst": "2026-12-08 14:05",
-   "folder": "breaking/2026-12-08-1405",
-   "gmail_thread_id": "1a2540c514fc956b",
-   "status": "expired",
-   "permalinks": []
-  },
-  {
-   "id": "2026-12-09-0005",
-   "event": "현대카드 가맹점주 80만건 유출·예탁결제원 해킹, 금융권 연쇄 해킹",
-   "verification": "확인됨",
-   "created_kst": "2026-12-09 00:05",
-   "folder": "breaking/2026-12-09-0005",
-   "gmail_thread_id": "1a25631bc4f6c98f",
-   "status": "posted",
-   "permalinks": [
-    "https://www.instagram.com/p/DgsTVY9jFwB/",
-    "https://www.instagram.com/reel/DgsTWkmBqGg/"
-   ]
-  },
-  {
-   "id": "2026-12-09-1005",
-   "event": "삼성전자 美 모덱서스 19조원 인수(역대 최대 M&A)",
-   "verification": "확인됨",
-   "created_kst": "2026-12-09 10:10",
-   "folder": "breaking/2026-12-09-1005",
-   "gmail_thread_id": "1a258576432c5d21",
-   "status": "posted",
-   "permalinks": [
-    "https://www.instagram.com/p/Dgtd4WOF8xR/",
-    "https://www.instagram.com/reel/Dgtd6DgBFh7/"
-   ]
-  }
- ]
+  "last_check_kst": "2026-12-09 12:10",
+  "items": [
+    {
+      "id": "2026-12-08-0006",
+      "event": "LG에너지솔루션 사이버공격 글로벌 공장 셧다운, 10/15곳 재가동",
+      "verification": "확인됨",
+      "created_kst": "2026-12-08 00:06",
+      "folder": "breaking/2026-12-08-0006",
+      "gmail_thread_id": "1a2510c5e074743c",
+      "status": "expired",
+      "permalinks": []
+    },
+    {
+      "id": "2026-12-08-0410",
+      "event": "테슬라·스페이스X 합병 협상 결렬",
+      "verification": "확인됨",
+      "created_kst": "2026-12-08 04:10",
+      "folder": "breaking/2026-12-08-0800",
+      "gmail_thread_id": "1a251e6fc4a44efa",
+      "status": "posted",
+      "permalinks": []
+    },
+    {
+      "id": "2026-12-08-1010",
+      "event": "황상연 한미약품 대표 취임 9개월 만에 자진 사임, 주가 급락",
+      "verification": "확인됨",
+      "created_kst": "2026-12-08 10:10",
+      "folder": "breaking/2026-12-08-1010",
+      "gmail_thread_id": "1a253314259b1376",
+      "status": "posted",
+      "permalinks": [
+        "https://www.instagram.com/p/Dgq5FtSjghI/",
+        "https://www.instagram.com/reel/Dgq5H_QilY-/"
+      ]
+    },
+    {
+      "id": "2026-12-08-1405",
+      "event": "NHN페이코 해킹 개인회원 570만명 정보 유출",
+      "verification": "확인됨",
+      "created_kst": "2026-12-08 14:05",
+      "folder": "breaking/2026-12-08-1405",
+      "gmail_thread_id": "1a2540c514fc956b",
+      "status": "expired",
+      "permalinks": []
+    },
+    {
+      "id": "2026-12-09-0005",
+      "event": "현대카드 가맹점주 80만건 유출·예탁결제원 해킹, 금융권 연쇄 해킹",
+      "verification": "확인됨",
+      "created_kst": "2026-12-09 00:05",
+      "folder": "breaking/2026-12-09-0005",
+      "gmail_thread_id": "1a25631bc4f6c98f",
+      "status": "posted",
+      "permalinks": [
+        "https://www.instagram.com/p/DgsTVY9jFwB/",
+        "https://www.instagram.com/reel/DgsTWkmBqGg/"
+      ]
+    },
+    {
+      "id": "2026-12-09-1005",
+      "event": "삼성전자 美 모덱서스 19조원 인수(역대 최대 M&A)",
+      "verification": "확인됨",
+      "created_kst": "2026-12-09 10:10",
+      "folder": "breaking/2026-12-09-1005",
+      "gmail_thread_id": "1a258576432c5d21",
+      "status": "posted",
+      "permalinks": [
+        "https://www.instagram.com/p/Dgtd4WOF8xR/",
+        "https://www.instagram.com/reel/Dgtd6DgBFh7/"
+      ]
+    }
+  ]
 }
