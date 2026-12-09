@@ -1,5 +1,5 @@
 {
-  "last_check_kst": "2026-12-09 15:06",
+  "last_check_kst": "2026-12-10 00:10",
   "items": [
     {
       "id": "2026-12-08-0006",
@@ -69,6 +69,16 @@
         "https://www.instagram.com/p/Dgtd4WOF8xR/",
         "https://www.instagram.com/reel/Dgtd6DgBFh7/"
       ]
+    },
+    {
+      "id": "2026-12-10-0005",
+      "event": "LG엔솔 사이버 공격 셧다운 87시간 만에 글로벌 공장 15곳 전부 재가동",
+      "verification": "확인됨",
+      "created_kst": "2026-12-10 00:10",
+      "folder": "breaking/2026-12-10-0005",
+      "gmail_thread_id": "PENDING",
+      "status": "pending",
+      "permalinks": []
     }
   ]
 }
