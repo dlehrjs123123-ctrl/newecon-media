@@ -1,5 +1,5 @@
 {
- "last_check_kst": "2026-12-09 04:10",
+ "last_check_kst": "2026-12-09 10:15",
  "items": [
   {
    "id": "2026-12-08-0006",
@@ -56,6 +56,16 @@
     "https://www.instagram.com/p/DgsTVY9jFwB/",
     "https://www.instagram.com/reel/DgsTWkmBqGg/"
    ]
+  },
+  {
+   "id": "2026-12-09-1005",
+   "event": "삼성전자 美 모덱서스 19조원 인수(역대 최대 M&A)",
+   "verification": "확인됨",
+   "created_kst": "2026-12-09 10:10",
+   "folder": "breaking/2026-12-09-1005",
+   "gmail_thread_id": "",
+   "status": "pending",
+   "permalinks": []
   }
  ]
 }
