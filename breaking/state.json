@@ -1,5 +1,5 @@
 {
-  "last_check_kst": "2026-12-10 14:05",
+  "last_check_kst": "2026-12-10 15:05",
   "items": [
     {
       "id": "2026-12-08-0006",
@@ -91,6 +91,16 @@
       "permalinks": [
         "https://www.instagram.com/reel/DgwCtncBkDM/"
       ]
+    },
+    {
+      "id": "2026-12-10-1505",
+      "event": "코웨이 모바일 주문서비스 고객·코디 개인정보 약 7.8만명 유출(일부 카드정보)",
+      "verification": "확인됨",
+      "created_kst": "2026-12-10 15:05",
+      "folder": "breaking/2026-12-10-1505",
+      "gmail_thread_id": "PENDING",
+      "status": "pending",
+      "permalinks": []
     }
   ]
 }
