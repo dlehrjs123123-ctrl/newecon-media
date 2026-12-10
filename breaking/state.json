@@ -1,5 +1,5 @@
 {
-  "last_check_kst": "2026-12-10 15:05",
+  "last_check_kst": "2026-12-11 00:10",
   "items": [
     {
       "id": "2026-12-08-0006",
@@ -99,6 +99,18 @@
       "created_kst": "2026-12-10 15:05",
       "folder": "breaking/2026-12-10-1505",
       "gmail_thread_id": "1a25e915f4e9f01e",
+      "status": "posted",
+      "permalinks": [
+        "https://www.instagram.com/reel/DgxcA_TMsuR/"
+      ]
+    },
+    {
+      "id": "2026-12-11-0005",
+      "event": "트럼프 내년 1월 만료 미중 무역휴전 연장 방침 발언",
+      "verification": "확인됨",
+      "created_kst": "2026-12-11 00:10",
+      "folder": "breaking/2026-12-11-0005",
+      "gmail_thread_id": "",
       "status": "pending",
       "permalinks": []
     }
