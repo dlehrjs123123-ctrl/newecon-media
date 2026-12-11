@@ -297,6 +297,22 @@ def render(D, H):
 ROOT = os.path.dirname(os.path.abspath(__file__))
 
 
+def add_music(mp4, music, start=0.0, lufs=-18):
+    """Mux a CC0 background track into mp4 (loops if short, fades in/out, loudness-normalised)."""
+    import subprocess
+    dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", mp4],
+                               capture_output=True, text=True).stdout.strip())
+    tmp = mp4 + ".tmp.mp4"
+    af = (f"[1:a]atrim=0:{dur:.2f},asetpts=PTS-STARTPTS,loudnorm=I={lufs}:TP=-1.5,"
+          f"afade=t=in:d=0.8,afade=t=out:st={max(dur - 1.5, 0):.2f}:d=1.5[a]")
+    subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-i", mp4,
+                    "-stream_loop", "-1", "-ss", str(start), "-i", music,
+                    "-filter_complex", af, "-map", "0:v", "-map", "[a]", "-c:v", "copy",
+                    "-c:a", "aac", "-b:a", "160k", "-ar", "44100", "-t", f"{dur:.2f}", "-movflags", "+faststart", tmp],
+                   check=True)
+    os.replace(tmp, mp4)
+
+
 def main():
     src, out = sys.argv[1], sys.argv[2]
     os.makedirs(out, exist_ok=True)
@@ -313,6 +329,10 @@ def main():
     frames = render(D, 1920)
     frames[0].save(os.path.join(out, "reel_cover.jpg"), quality=92)
     make_video(frames, os.path.join(out, "reel.mp4"), sec=D.get("sec", 3.6))
+    m = D.get("music")  # {"file": "music/library/bgm_01.mp3", "start": 20}
+    if m:
+        p = m["file"] if os.path.isabs(m["file"]) else os.path.join(ROOT, m["file"])
+        add_music(os.path.join(out, "reel.mp4"), p, m.get("start", 0))
     print("ok", out)
 
 
