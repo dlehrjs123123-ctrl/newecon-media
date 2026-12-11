@@ -71,7 +71,18 @@ def wrap(d, text, f, max_w):
     return out
 
 
+def dark_bg(H):
+    # fallback background when no photo: navy-to-black vertical gradient
+    g = Image.new("RGB", (1, 256))
+    for i in range(256):
+        t = i / 255
+        g.putpixel((0, i), (int(30 * (1 - t) + 8 * t), int(34 * (1 - t) + 8 * t), int(66 * (1 - t) + 14 * t)))
+    return g.resize((W, H))
+
+
 def cover_fit(path, H, focus=(0.5, 0.5)):
+    if not path or not os.path.exists(path):
+        return dark_bg(H)
     im = Image.open(path).convert("RGB")
     s = max(W / im.width, H / im.height)
     im = im.resize((int(im.width * s + 0.5), int(im.height * s + 0.5)), Image.LANCZOS)
@@ -283,14 +294,20 @@ def render(D, H):
     return out
 
 
+ROOT = os.path.dirname(os.path.abspath(__file__))
+
+
 def main():
     src, out = sys.argv[1], sys.argv[2]
     os.makedirs(out, exist_ok=True)
     D = json.load(open(src))
     base = os.path.dirname(os.path.abspath(src))
     for S in D["slides"]:
-        if S.get("photo") and not os.path.isabs(S["photo"]):
-            S["photo"] = os.path.join(base, S["photo"])
+        p = S.get("photo")
+        if p and not os.path.isabs(p):
+            # relative to the data file, else relative to the repo root (e.g. photos/library/x.jpg)
+            a = os.path.join(base, p)
+            S["photo"] = a if os.path.exists(a) else os.path.join(ROOT, p)
     for i, im in enumerate(render(D, 1350), 1):
         im.save(os.path.join(out, f"card_{i}.jpg"), quality=92)
     frames = render(D, 1920)

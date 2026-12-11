@@ -1,0 +1,220 @@
+{
+ "type": "story",
+ "_note": "PLACEHOLDER TEXT AND NUMBERS - layout reference only. Never copy facts or numbers from here.",
+ "sec": 3.6,
+ "slides": [
+  {
+   "photo": "photos/library/trader_03.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "dark": 0.2,
+   "grad_from": 0.4,
+   "tag": "12/10(수) 마감",
+   "title": [
+    [
+     [
+      "코스피 2% 넘게 빠짐",
+      "w"
+     ]
+    ],
+    [
+     [
+      "원인은 ",
+      "w"
+     ],
+     [
+      "AI 부채 공포",
+      "hl"
+     ]
+    ]
+   ],
+   "title_size": 84,
+   "title_bottom": 0.9,
+   "credit": "사진: 작성자 / flickr (CC0)"
+  },
+  {
+   "photo": "photos/library/korea_02.jpg",
+   "dark": 0.45,
+   "grad_from": 0.35,
+   "boxes": [
+    {
+     "text": "한국 증시 마감",
+     "y": 0.12,
+     "align": "left",
+     "size": 46,
+     "dark": true
+    },
+    {
+     "text": "외국인이 반도체를 대거 팔면서 지수가 밀림",
+     "y": 0.3,
+     "align": "left"
+    },
+    {
+     "text": "개미들 또 물타기 중..",
+     "y": 0.44,
+     "align": "right",
+     "dark": true
+    }
+   ],
+   "stats": [
+    {
+     "label": "코스피",
+     "value": "-2.10%"
+    },
+    {
+     "label": "코스닥",
+     "value": "-1.30%"
+    }
+   ],
+   "stats_y": 0.66,
+   "credit": "사진: 작성자 / rawpixel (CC0)"
+  },
+  {
+   "photo": "photos/library/city_05.jpg",
+   "dark": 0.45,
+   "grad_from": 0.35,
+   "boxes": [
+    {
+     "text": "미국 증시 마감",
+     "y": 0.12,
+     "align": "left",
+     "size": 46,
+     "dark": true
+    },
+    {
+     "text": "기술주 중심으로 매물이 쏟아짐",
+     "y": 0.3,
+     "align": "left"
+    }
+   ],
+   "stats": [
+    {
+     "label": "S&P 500",
+     "value": "-1.20%"
+    },
+    {
+     "label": "나스닥",
+     "value": "-2.00%"
+    }
+   ],
+   "stats_y": 0.66,
+   "credit": "사진: 작성자 / flickr (퍼블릭 도메인)"
+  },
+  {
+   "photo": "photos/library/construction_02.jpg",
+   "dark": 0.35,
+   "grad_from": 0.5,
+   "bubbles": [
+    {
+     "text": "공사비\n어디 없나요..",
+     "x": 0.3,
+     "y": 0.18,
+     "tail": [
+      1,
+      1
+     ]
+    }
+   ],
+   "boxes": [
+    {
+     "text": "오늘의 이슈: 무슨 일이 있었는지 한 줄",
+     "y": 0.42,
+     "align": "left"
+    },
+    {
+     "text": "→ 왜 중요한지 한 줄",
+     "y": 0.58,
+     "align": "right"
+    },
+    {
+     "text": "앞으로 볼 포인트 한 줄 ㄷㄷ",
+     "y": 0.74,
+     "align": "left"
+    }
+   ],
+   "credit": "사진: 작성자 / flickr (CC0)"
+  },
+  {
+   "photo": "photos/library/people_06.jpg",
+   "dark": 0.55,
+   "grad_from": 0.3,
+   "boxes": [
+    {
+     "text": "오늘의 경제 용어",
+     "y": 0.1,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "사이드카 = 선물이 급변할 때 프로그램 매매를 5분간 멈추는 장치",
+     "y": 0.27,
+     "align": "left"
+    },
+    {
+     "text": "① 코스피200 선물 ±5% 변동 → ② 1분 지속 → ③ 5분 정지",
+     "y": 0.43,
+     "align": "right"
+    },
+    {
+     "text": "오늘 시장에서는? 개장 직후 매도 사이드카 발동",
+     "y": 0.59,
+     "align": "left",
+     "dark": true
+    }
+   ],
+   "title": [
+    [
+     [
+      "사이드카",
+      "w"
+     ]
+    ]
+   ],
+   "title_size": 96,
+   "title_bottom": 0.9,
+   "credit": "사진: rawpixel (CC0)"
+  },
+  {
+   "kind": "diagram",
+   "head": "결국 오늘 핵심은 이거",
+   "center": {
+    "label": "AI 부채",
+    "sub": ""
+   },
+   "left": {
+    "label": "금리",
+    "sub": "연준 인상"
+   },
+   "right": {
+    "label": "반도체",
+    "sub": "외국인 매도"
+   },
+   "bottom": [
+    [
+     [
+      "금리",
+      "hl"
+     ],
+     [
+      " + ",
+      "w"
+     ],
+     [
+      "반도체 수급",
+      "hl"
+     ]
+    ],
+    [
+     [
+      "이 두 개만 보면 됨",
+      "w"
+     ]
+    ]
+   ],
+   "note": "※ 정보 제공 목적이며 투자 권유가 아닙니다. 데이터: 네이버 증권, Yahoo Finance"
+  }
+ ]
+}
