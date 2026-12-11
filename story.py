@@ -225,7 +225,7 @@ def slide_photo(S, H):
         y0 = int(S.get("title_bottom", 0.93) * H) - (S.get("title_size", 78) + 20) * len(S.get("title", [])) - 86
         d.rounded_rectangle((60, y0, 60 + tw(d, t, tf) + 48, y0 + 64), radius=12, fill=RED)
         draw_txt(d, 84, y0 + 8, t, tf, WHITE)
-    brand(d, H, S.get("credit"))
+    brand(d, H)  # 출처는 카드에 넣지 않고 캡션에 표기
     return img
 
 
