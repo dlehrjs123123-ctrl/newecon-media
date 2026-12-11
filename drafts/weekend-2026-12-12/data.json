@@ -1,0 +1,290 @@
+{
+ "type": "story",
+ "sec": 3.6,
+ "slides": [
+  {
+   "photo": "photos/library/people_10.jpg",
+   "dark": 0.25,
+   "grad_from": 0.35,
+   "tag": "주말 정리",
+   "title": [
+    [
+     [
+      "요즘 해킹 왜 이렇게",
+      "w"
+     ]
+    ],
+    [
+     [
+      "많음? ",
+      "w"
+     ],
+     [
+      "AI 해킹 대란",
+      "hl"
+     ]
+    ],
+    [
+     [
+      "한 번에 총정리",
+      "w"
+     ]
+    ]
+   ],
+   "title_size": 82,
+   "title_bottom": 0.9
+  },
+  {
+   "photo": "photos/library/shopping_03.jpg",
+   "dark": 0.5,
+   "grad_from": 0.3,
+   "boxes": [
+    {
+     "text": "국내 금융권, 최근 3주 사이 연달아 뚫림",
+     "y": 0.11,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "삼성증권: 고객 등 1만3,895명 정보 유출 (홈페이지 VOC 시스템 침입)",
+     "y": 0.26,
+     "align": "left"
+    },
+    {
+     "text": "NH투자증권: 임직원 5,042명·고객 60명 유출",
+     "y": 0.41,
+     "align": "right"
+    },
+    {
+     "text": "현대카드: 가맹점주 80만 명 정보 유출",
+     "y": 0.55,
+     "align": "left"
+    },
+    {
+     "text": "예탁결제원: 주주 63명 이름·주소 유출",
+     "y": 0.69,
+     "align": "right"
+    }
+   ],
+   "bubbles": [
+    {
+     "text": "카드사까지\n뚫림 실화냐",
+     "x": 0.72,
+     "y": 0.86,
+     "tail": [
+      -1,
+      -1
+     ]
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/money_01.jpg",
+   "dark": 0.55,
+   "grad_from": 0.3,
+   "boxes": [
+    {
+     "text": "작은 금융사는 돈까지 털림 ㄷㄷ",
+     "y": 0.11,
+     "align": "left",
+     "size": 46,
+     "dark": true
+    },
+    {
+     "text": "9월 말 이후 전자금융·온투업체 40곳에서 침해사고 47건 신고",
+     "y": 0.27,
+     "align": "left"
+    },
+    {
+     "text": "그중 8건은 관리자 계정이 털려 회사 돈이 무단 이체됨 (고객 피해는 일단 없음)",
+     "y": 0.43,
+     "align": "right"
+    }
+   ],
+   "stats": [
+    {
+     "label": "침해사고",
+     "value": "47건"
+    },
+    {
+     "label": "털린 회사 자금",
+     "value": "60억 원"
+    }
+   ],
+   "stats_y": 0.66
+  },
+  {
+   "photo": "photos/library/tech_04.jpg",
+   "dark": 0.5,
+   "grad_from": 0.3,
+   "boxes": [
+    {
+     "text": "해외도 난리임",
+     "y": 0.11,
+     "align": "left",
+     "size": 46,
+     "dark": true
+    },
+    {
+     "text": "호주: 최대 유통업체 울워스 온라인쇼핑 마비, 호주 우체국 고객 500만 명 정보 유출",
+     "y": 0.26,
+     "align": "left"
+    },
+    {
+     "text": "싱가포르 창이공항: 승객 170만 명 여권 정보 유출",
+     "y": 0.44,
+     "align": "right"
+    },
+    {
+     "text": "광주 국가 AI 데이터센터도 엔비디아 GPU 드라이버 취약점으로 침입당함",
+     "y": 0.59,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/meme_02.jpg",
+   "dark": 0.55,
+   "grad_from": 0.3,
+   "boxes": [
+    {
+     "text": "근데 왜 AI 해킹이라 함?",
+     "y": 0.11,
+     "align": "left",
+     "size": 46,
+     "dark": true
+    },
+    {
+     "text": "FBI 경고: AI 침투 도구 '아르텍스'를 쓰면 3시간 안에 기업 관리자 권한까지 뚫림",
+     "y": 0.27,
+     "align": "left"
+    },
+    {
+     "text": "사람은 목표만 정하고 공격은 AI가 알아서 하는 수준",
+     "y": 0.44,
+     "align": "right"
+    },
+    {
+     "text": "국내 사고들도 AI 악용 가능성이 제기됨 (아직 수사·조사 중)",
+     "y": 0.6,
+     "align": "left",
+     "dark": true
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/bank_02.jpg",
+   "dark": 0.55,
+   "grad_from": 0.3,
+   "boxes": [
+    {
+     "text": "정부는 뭐 하냐면",
+     "y": 0.11,
+     "align": "left",
+     "size": 46,
+     "dark": true
+    },
+    {
+     "text": "금융당국: 관리자 계정·이체는 이중 인증 의무화",
+     "y": 0.27,
+     "align": "left"
+    },
+    {
+     "text": "해킹 신고 들어오면 경찰 신고 전이라도 은행이 바로 계좌 동결하도록 추진",
+     "y": 0.42,
+     "align": "right"
+    },
+    {
+     "text": "작은 금융사엔 24시간 무상 보안관제 등 지원 확대",
+     "y": 0.58,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/people_07.jpg",
+   "dark": 0.55,
+   "grad_from": 0.3,
+   "boxes": [
+    {
+     "text": "내 정보 지키는 법 4가지",
+     "y": 0.11,
+     "align": "left",
+     "size": 46,
+     "dark": true
+    },
+    {
+     "text": "1. 유출 통지 오면 문자 링크 말고 공식 앱·홈페이지에서 직접 확인",
+     "y": 0.26,
+     "align": "left"
+    },
+    {
+     "text": "2. 회사·기관 사칭 문자·전화·메일 속 링크 누르지 않기",
+     "y": 0.41,
+     "align": "left"
+    },
+    {
+     "text": "3. 같은 비밀번호 여러 곳에 돌려쓰지 않기",
+     "y": 0.55,
+     "align": "left"
+    },
+    {
+     "text": "4. 증권·은행 앱 2단계 인증 켜두기",
+     "y": 0.68,
+     "align": "left"
+    }
+   ],
+   "bubbles": [
+    {
+     "text": "내 비번\n뭐였더라..",
+     "x": 0.75,
+     "y": 0.86,
+     "tail": [
+      -1,
+      -1
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "diagram",
+   "head": "결국 핵심은 이거",
+   "center": {
+    "label": "AI 해킹",
+    "sub": ""
+   },
+   "left": {
+    "label": "국내 금융권",
+    "sub": "증권·카드·예탁원"
+   },
+   "right": {
+    "label": "해외",
+    "sub": "호주·싱가포르"
+   },
+   "bottom": [
+    [
+     [
+      "비번",
+      "hl"
+     ],
+     [
+      " + ",
+      "w"
+     ],
+     [
+      "문자 링크",
+      "hl"
+     ]
+    ],
+    [
+     [
+      "이 두 개부터 조심",
+      "w"
+     ]
+    ]
+   ],
+   "note": "※ 정보 제공 목적입니다. 출처: 연합뉴스, 한국경제, 비즈워치, KBS, 전자신문, TechCrunch 등 보도"
+  }
+ ]
+}
