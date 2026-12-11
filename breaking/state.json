@@ -1,142 +1,147 @@
 {
- "last_check_kst": "2026-12-12 00:10",
- "items": [
-  {
-   "id": "2026-12-08-0006",
-   "event": "LG에너지솔루션 사이버공격 글로벌 공장 셧다운, 10/15곳 재가동",
-   "verification": "확인됨",
-   "created_kst": "2026-12-08 00:06",
-   "folder": "breaking/2026-12-08-0006",
-   "gmail_thread_id": "1a2510c5e074743c",
-   "status": "expired",
-   "permalinks": []
-  },
-  {
-   "id": "2026-12-08-0410",
-   "event": "테슬라·스페이스X 합병 협상 결렬",
-   "verification": "확인됨",
-   "created_kst": "2026-12-08 04:10",
-   "folder": "breaking/2026-12-08-0800",
-   "gmail_thread_id": "1a251e6fc4a44efa",
-   "status": "posted",
-   "permalinks": []
-  },
-  {
-   "id": "2026-12-08-1010",
-   "event": "황상연 한미약품 대표 취임 9개월 만에 자진 사임, 주가 급락",
-   "verification": "확인됨",
-   "created_kst": "2026-12-08 10:10",
-   "folder": "breaking/2026-12-08-1010",
-   "gmail_thread_id": "1a253314259b1376",
-   "status": "posted",
-   "permalinks": [
-    "https://www.instagram.com/p/Dgq5FtSjghI/",
-    "https://www.instagram.com/reel/Dgq5H_QilY-/"
-   ]
-  },
-  {
-   "id": "2026-12-08-1405",
-   "event": "NHN페이코 해킹 개인회원 570만명 정보 유출",
-   "verification": "확인됨",
-   "created_kst": "2026-12-08 14:05",
-   "folder": "breaking/2026-12-08-1405",
-   "gmail_thread_id": "1a2540c514fc956b",
-   "status": "expired",
-   "permalinks": []
-  },
-  {
-   "id": "2026-12-09-0005",
-   "event": "현대카드 가맹점주 80만건 유출·예탁결제원 해킹, 금융권 연쇄 해킹",
-   "verification": "확인됨",
-   "created_kst": "2026-12-09 00:05",
-   "folder": "breaking/2026-12-09-0005",
-   "gmail_thread_id": "1a25631bc4f6c98f",
-   "status": "posted",
-   "permalinks": [
-    "https://www.instagram.com/p/DgsTVY9jFwB/",
-    "https://www.instagram.com/reel/DgsTWkmBqGg/"
-   ]
-  },
-  {
-   "id": "2026-12-09-1005",
-   "event": "삼성전자 美 모덱서스 19조원 인수(역대 최대 M&A)",
-   "verification": "확인됨",
-   "created_kst": "2026-12-09 10:10",
-   "folder": "breaking/2026-12-09-1005",
-   "gmail_thread_id": "1a258576432c5d21",
-   "status": "posted",
-   "permalinks": [
-    "https://www.instagram.com/p/Dgtd4WOF8xR/",
-    "https://www.instagram.com/reel/Dgtd6DgBFh7/"
-   ]
-  },
-  {
-   "id": "2026-12-10-0005",
-   "event": "LG엔솔 사이버 공격 셧다운 87시간 만에 글로벌 공장 15곳 전부 재가동",
-   "verification": "확인됨",
-   "created_kst": "2026-12-10 00:10",
-   "folder": "breaking/2026-12-10-0005",
-   "gmail_thread_id": "1a25b58a4ec99138",
-   "status": "expired",
-   "permalinks": []
-  },
-  {
-   "id": "2026-12-10-1005",
-   "event": "산업은행 해킹 17개국 IP 동원, 고객 216명 정보 유출",
-   "verification": "확인됨",
-   "created_kst": "2026-12-10 10:05",
-   "folder": "breaking/2026-12-10-1005",
-   "gmail_thread_id": "1a25d7d84c496646",
-   "status": "posted",
-   "permalinks": [
-    "https://www.instagram.com/reel/DgwCtncBkDM/"
-   ]
-  },
-  {
-   "id": "2026-12-10-1505",
-   "event": "코웨이 모바일 주문서비스 고객·코디 개인정보 약 7.8만명 유출(일부 카드정보)",
-   "verification": "확인됨",
-   "created_kst": "2026-12-10 15:05",
-   "folder": "breaking/2026-12-10-1505",
-   "gmail_thread_id": "1a25e915f4e9f01e",
-   "status": "posted",
-   "permalinks": [
-    "https://www.instagram.com/reel/DgxcA_TMsuR/"
-   ]
-  },
-  {
-   "id": "2026-12-11-0005",
-   "event": "트럼프 내년 1월 만료 미중 무역휴전 연장 방침 발언",
-   "verification": "확인됨",
-   "created_kst": "2026-12-11 00:10",
-   "folder": "breaking/2026-12-11-0005",
-   "gmail_thread_id": "1a260808c848a28c",
-   "status": "posted",
-   "permalinks": [
-    "https://www.instagram.com/reel/Dgx3ZCRzYog/"
-   ]
-  },
-  {
-   "id": "2026-12-11-0930",
-   "event": "엔스케일 데이터센터 건설 중단·자금난, 美韓 증시 급락",
-   "verification": "확인됨",
-   "created_kst": "2026-12-11 09:30",
-   "folder": "breaking/2026-12-11-0930",
-   "gmail_thread_id": "1a265a602340e4db",
-   "status": "posted",
-   "permalinks": [
-    "https://www.instagram.com/reel/DgycgNfOvpf/"
-   ]
-  },
-  {
-   "id": "2026-12-12-0005",
-   "event": "美 USTR 그리어 \"한국이 중국산 부품 세탁\" 표적 관세 필요 발언",
-   "verification": "확인됨",
-   "created_kst": "2026-12-12 00:10",
-   "folder": "breaking/2026-12-12-0005",
-   "gmail_thread_id": "1a265a602340e4db",
-   "status": "pending",
-   "permalinks": []
-  }
- ]
+  "last_check_kst": "2026-12-12 00:10",
+  "items": [
+    {
+      "id": "2026-12-08-0006",
+      "event": "LG에너지솔루션 사이버공격 글로벌 공장 셧다운, 10/15곳 재가동",
+      "verification": "확인됨",
+      "created_kst": "2026-12-08 00:06",
+      "folder": "breaking/2026-12-08-0006",
+      "gmail_thread_id": "1a2510c5e074743c",
+      "status": "expired",
+      "permalinks": []
+    },
+    {
+      "id": "2026-12-08-0410",
+      "event": "테슬라·스페이스X 합병 협상 결렬",
+      "verification": "확인됨",
+      "created_kst": "2026-12-08 04:10",
+      "folder": "breaking/2026-12-08-0800",
+      "gmail_thread_id": "1a251e6fc4a44efa",
+      "status": "posted",
+      "permalinks": []
+    },
+    {
+      "id": "2026-12-08-1010",
+      "event": "황상연 한미약품 대표 취임 9개월 만에 자진 사임, 주가 급락",
+      "verification": "확인됨",
+      "created_kst": "2026-12-08 10:10",
+      "folder": "breaking/2026-12-08-1010",
+      "gmail_thread_id": "1a253314259b1376",
+      "status": "posted",
+      "permalinks": [
+        "https://www.instagram.com/p/Dgq5FtSjghI/",
+        "https://www.instagram.com/reel/Dgq5H_QilY-/"
+      ]
+    },
+    {
+      "id": "2026-12-08-1405",
+      "event": "NHN페이코 해킹 개인회원 570만명 정보 유출",
+      "verification": "확인됨",
+      "created_kst": "2026-12-08 14:05",
+      "folder": "breaking/2026-12-08-1405",
+      "gmail_thread_id": "1a2540c514fc956b",
+      "status": "expired",
+      "permalinks": []
+    },
+    {
+      "id": "2026-12-09-0005",
+      "event": "현대카드 가맹점주 80만건 유출·예탁결제원 해킹, 금융권 연쇄 해킹",
+      "verification": "확인됨",
+      "created_kst": "2026-12-09 00:05",
+      "folder": "breaking/2026-12-09-0005",
+      "gmail_thread_id": "1a25631bc4f6c98f",
+      "status": "posted",
+      "permalinks": [
+        "https://www.instagram.com/p/DgsTVY9jFwB/",
+        "https://www.instagram.com/reel/DgsTWkmBqGg/"
+      ]
+    },
+    {
+      "id": "2026-12-09-1005",
+      "event": "삼성전자 美 모덱서스 19조원 인수(역대 최대 M&A)",
+      "verification": "확인됨",
+      "created_kst": "2026-12-09 10:10",
+      "folder": "breaking/2026-12-09-1005",
+      "gmail_thread_id": "1a258576432c5d21",
+      "status": "posted",
+      "permalinks": [
+        "https://www.instagram.com/p/Dgtd4WOF8xR/",
+        "https://www.instagram.com/reel/Dgtd6DgBFh7/"
+      ]
+    },
+    {
+      "id": "2026-12-10-0005",
+      "event": "LG엔솔 사이버 공격 셧다운 87시간 만에 글로벌 공장 15곳 전부 재가동",
+      "verification": "확인됨",
+      "created_kst": "2026-12-10 00:10",
+      "folder": "breaking/2026-12-10-0005",
+      "gmail_thread_id": "1a25b58a4ec99138",
+      "status": "expired",
+      "permalinks": []
+    },
+    {
+      "id": "2026-12-10-1005",
+      "event": "산업은행 해킹 17개국 IP 동원, 고객 216명 정보 유출",
+      "verification": "확인됨",
+      "created_kst": "2026-12-10 10:05",
+      "folder": "breaking/2026-12-10-1005",
+      "gmail_thread_id": "1a25d7d84c496646",
+      "status": "posted",
+      "permalinks": [
+        "https://www.instagram.com/reel/DgwCtncBkDM/"
+      ]
+    },
+    {
+      "id": "2026-12-10-1505",
+      "event": "코웨이 모바일 주문서비스 고객·코디 개인정보 약 7.8만명 유출(일부 카드정보)",
+      "verification": "확인됨",
+      "created_kst": "2026-12-10 15:05",
+      "folder": "breaking/2026-12-10-1505",
+      "gmail_thread_id": "1a25e915f4e9f01e",
+      "status": "posted",
+      "permalinks": [
+        "https://www.instagram.com/reel/DgxcA_TMsuR/"
+      ]
+    },
+    {
+      "id": "2026-12-11-0005",
+      "event": "트럼프 내년 1월 만료 미중 무역휴전 연장 방침 발언",
+      "verification": "확인됨",
+      "created_kst": "2026-12-11 00:10",
+      "folder": "breaking/2026-12-11-0005",
+      "gmail_thread_id": "1a260808c848a28c",
+      "status": "posted",
+      "permalinks": [
+        "https://www.instagram.com/reel/Dgx3ZCRzYog/"
+      ]
+    },
+    {
+      "id": "2026-12-11-0930",
+      "event": "엔스케일 데이터센터 건설 중단·자금난, 美韓 증시 급락",
+      "verification": "확인됨",
+      "created_kst": "2026-12-11 09:30",
+      "folder": "breaking/2026-12-11-0930",
+      "gmail_thread_id": "1a265a602340e4db",
+      "status": "posted",
+      "permalinks": [
+        "https://www.instagram.com/reel/DgycgNfOvpf/"
+      ]
+    },
+    {
+      "id": "2026-12-12-0005",
+      "event": "美 USTR 그리어 \"한국이 중국산 부품 세탁\" 표적 관세 필요 발언",
+      "verification": "확인됨",
+      "created_kst": "2026-12-12 00:10",
+      "folder": "breaking/2026-12-12-0005",
+      "gmail_thread_id": "1a265a602340e4db",
+      "status": "posted",
+      "permalinks": {
+        "carousel": "https://www.instagram.com/p/Dg0Fwi6jGr7/",
+        "reel": "https://www.instagram.com/reel/Dg0FxZ5h1iK/"
+      },
+      "posted_kst": "2026-12-12 00:55",
+      "approved_by": "owner email reply 승인 (00:42 KST), published manually from chat"
+    }
+  ]
 }
