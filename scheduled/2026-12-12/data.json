@@ -286,5 +286,9 @@
    ],
    "note": "※ 정보 제공 목적입니다. 출처: 연합뉴스, 한국경제, 비즈워치, KBS, 전자신문, TechCrunch 등 보도"
   }
- ]
+ ],
+ "music": {
+  "file": "music/library/bgm_01.mp3",
+  "start": 10
+ }
 }
