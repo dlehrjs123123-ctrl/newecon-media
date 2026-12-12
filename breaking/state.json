@@ -1,5 +1,5 @@
 {
-  "last_check_kst": "2026-12-12 14:05",
+  "last_check_kst": "2026-12-12 15:05",
   "items": [
     {
       "id": "2026-12-08-0006",
@@ -151,6 +151,16 @@
       "folder": "breaking/2026-12-12-1005",
       "gmail_thread_id": "1a267cb7a6cd07d6",
       "status": "expired",
+      "permalinks": []
+    },
+    {
+      "id": "2026-12-12-1505",
+      "event": "풀무원 고객 57만명 개인정보 유출, 공동현관 비번 포함",
+      "verification": "확인됨",
+      "created_kst": "2026-12-12 15:05",
+      "folder": "breaking/2026-12-12-1505",
+      "gmail_thread_id": "1a268ddedd9b42fc",
+      "status": "pending",
       "permalinks": []
     }
   ]
