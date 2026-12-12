@@ -1,5 +1,5 @@
 {
-  "last_check_kst": "2026-12-12 04:15",
+  "last_check_kst": "2026-12-12 10:30",
   "items": [
     {
       "id": "2026-12-08-0006",
@@ -142,6 +142,16 @@
       },
       "posted_kst": "2026-12-12 00:55",
       "approved_by": "owner email reply 승인 (00:42 KST), published manually from chat"
+    },
+    {
+      "id": "2026-12-12-1005",
+      "event": "국제유가 하루 6% 급락, 브렌트 84.77달러 4개월 만에 최저(네타냐후 퇴진·이란 긴장 완화 기대)",
+      "verification": "확인됨",
+      "created_kst": "2026-12-12 10:05",
+      "folder": "breaking/2026-12-12-1005",
+      "gmail_thread_id": "1a267cb7a6cd07d6",
+      "status": "pending",
+      "permalinks": []
     }
   ]
 }
