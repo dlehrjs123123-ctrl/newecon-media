@@ -1,0 +1,224 @@
+{
+ "type": "story",
+ "sec": 3.6,
+ "slides": [
+  {
+   "photo": "photos/library/money_02.jpg",
+   "dark": 0.3,
+   "grad_from": 0.35,
+   "tag": "주말 금융 공부",
+   "title": [
+    [
+     [
+      "연말정산 환급",
+      "w"
+     ]
+    ],
+    [
+     [
+      "최대 ",
+      "w"
+     ],
+     [
+      "148.5만 원",
+      "hl"
+     ]
+    ],
+    [
+     [
+      "마감은 12월 31일임",
+      "w"
+     ]
+    ]
+   ],
+   "title_size": 82,
+   "title_bottom": 0.9
+  },
+  {
+   "photo": "photos/library/people_05.jpg",
+   "dark": 0.5,
+   "grad_from": 0.3,
+   "boxes": [
+    {
+     "text": "Q. 연금저축·IRP 세액공제가 뭔데?",
+     "y": 0.11,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "노후 대비 계좌에 넣은 돈만큼 세금을 깎아주는 제도임",
+     "y": 0.26,
+     "align": "left"
+    },
+    {
+     "text": "연금저축은 연 600만 원까지 공제됨",
+     "y": 0.41,
+     "align": "right"
+    },
+    {
+     "text": "IRP까지 합치면 연 900만 원까지 인정됨",
+     "y": 0.53,
+     "align": "left"
+    }
+   ],
+   "stats": [
+    {
+     "label": "연금저축",
+     "value": "600만 원"
+    },
+    {
+     "label": "IRP 합산",
+     "value": "900만 원"
+    }
+   ],
+   "stats_y": 0.72
+  },
+  {
+   "photo": "photos/library/people_04.jpg",
+   "dark": 0.5,
+   "grad_from": 0.3,
+   "boxes": [
+    {
+     "text": "Q. 그래서 얼마 돌려받음?",
+     "y": 0.11,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "총급여 5,500만 원 이하면 16.5%",
+     "y": 0.26,
+     "align": "left"
+    },
+    {
+     "text": "그보다 많으면 13.2% (지방소득세 포함)",
+     "y": 0.41,
+     "align": "right"
+    },
+    {
+     "text": "900만 원 꽉 채우면 최대 148만 5천 원 환급 ㄷㄷ",
+     "y": 0.53,
+     "align": "left"
+    }
+   ],
+   "stats": [
+    {
+     "label": "5,500만 원 이하",
+     "value": "16.5%"
+    },
+    {
+     "label": "5,500만 원 초과",
+     "value": "13.2%"
+    }
+   ],
+   "stats_y": 0.72
+  },
+  {
+   "photo": "photos/library/korea_01.jpg",
+   "dark": 0.55,
+   "grad_from": 0.3,
+   "boxes": [
+    {
+     "text": "Q. 아직 못 채웠으면?",
+     "y": 0.11,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "12월 31일까지 납입 완료된 돈만 올해 공제됨",
+     "y": 0.26,
+     "align": "left"
+    },
+    {
+     "text": "금융사 입금 마감시간 있으니 막판 말고 미리 넣기",
+     "y": 0.41,
+     "align": "right"
+    },
+    {
+     "text": "ISA 만기 돈을 60일 안에 연금계좌로 옮기면 10%(최대 300만 원) 한도 추가",
+     "y": 0.56,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/people_09.jpg",
+   "dark": 0.55,
+   "grad_from": 0.3,
+   "boxes": [
+    {
+     "text": "넣기 전 체크 4가지",
+     "y": 0.11,
+     "align": "left",
+     "size": 46,
+     "dark": true
+    },
+    {
+     "text": "1. 홈택스·앱에서 올해 이미 넣은 금액부터 확인",
+     "y": 0.26,
+     "align": "left"
+    },
+    {
+     "text": "2. 연금저축 단독은 600만 원까지만 공제됨",
+     "y": 0.39,
+     "align": "left"
+    },
+    {
+     "text": "3. 중도해지 시 공제분+수익에 16.5% 과세",
+     "y": 0.52,
+     "align": "left"
+    },
+    {
+     "text": "4. 55세 이후 받는 돈, 당장 쓸 돈은 넣지 말기",
+     "y": 0.65,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "kind": "diagram",
+   "head": "결국 핵심은 이거",
+   "center": {
+    "label": "세액공제",
+    "sub": ""
+   },
+   "left": {
+    "label": "연금저축",
+    "sub": "단독 600만 원"
+   },
+   "right": {
+    "label": "IRP",
+    "sub": "합산 900만 원"
+   },
+   "bottom": [
+    [
+     [
+      "12월 31일",
+      "hl"
+     ],
+     [
+      " + ",
+      "w"
+     ],
+     [
+      "900만 원",
+      "hl"
+     ]
+    ],
+    [
+     [
+      "이 두 개만 기억하면 됨",
+      "w"
+     ]
+    ]
+   ],
+   "note": "※ 정보 제공 목적이며 투자 권유가 아닙니다. 출처: 소득세법(국세청), 신한투자증권 연금 세제 안내"
+  }
+ ],
+ "music": {
+  "file": "music/library/bgm_09.mp3",
+  "start": 20
+ }
+}
