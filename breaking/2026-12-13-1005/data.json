@@ -1,0 +1,171 @@
+{
+ "type": "story",
+ "sec": 3.6,
+ "music": {
+  "file": "music/library/bgm_02.mp3",
+  "start": 15
+ },
+ "slides": [
+  {
+   "photo": "photos/library/tech_04.jpg",
+   "dark": 0.25,
+   "grad_from": 0.4,
+   "tag": "단독보도",
+   "title": [
+    [
+     [
+      "오픈AI, 내년 초",
+      "w"
+     ]
+    ],
+    [
+     [
+      "상장 서두른다는데",
+      "w"
+     ]
+    ],
+    [
+     [
+      "기업고객 매출 ",
+      "w"
+     ],
+     [
+      "목표 -42%",
+      "hl"
+     ]
+    ]
+   ],
+   "title_size": 80,
+   "title_bottom": 0.92
+  },
+  {
+   "photo": "photos/library/office_04.jpg",
+   "dark": 0.4,
+   "grad_from": 0.5,
+   "bubbles": [
+    {
+     "text": "상장은 해야겠고..\n숫자가 문제네",
+     "x": 0.3,
+     "y": 0.16,
+     "tail": [
+      1,
+      1
+     ]
+    }
+   ],
+   "boxes": [
+    {
+     "text": "비즈니스인사이더(BI) 보도: 오픈AI가 내년 상반기 상장 방침을 업계에 전달함",
+     "y": 0.4,
+     "align": "left"
+    },
+    {
+     "text": "가급적 내년 초 상장하려고 준비를 서두르는 것으로 전해짐",
+     "y": 0.58,
+     "align": "right"
+    },
+    {
+     "text": "※ 오픈AI의 공식 확인은 아직 못 찾음",
+     "y": 0.74,
+     "align": "left",
+     "dark": true
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/money_06.jpg",
+   "dark": 0.4,
+   "grad_from": 0.5,
+   "boxes": [
+    {
+     "text": "BI에 따르면 올 4분기 대부분 사업 부문에서 내부 매출 목표 미달",
+     "y": 0.1,
+     "align": "left"
+    },
+    {
+     "text": "특히 기업 고객 매출은 목표보다 42% 낮은 상황",
+     "y": 0.3,
+     "align": "right"
+    },
+    {
+     "text": "광고 매출도 4분기 목표를 약 20% 밑돌았다고 함",
+     "y": 0.5,
+     "align": "left",
+     "dark": true
+    },
+    {
+     "text": "챗GPT 주간 이용자 12억 명 중 90%가 무료 사용자",
+     "y": 0.7,
+     "align": "center"
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/city_04.jpg",
+   "dark": 0.4,
+   "grad_from": 0.5,
+   "boxes": [
+    {
+     "text": "서두르는 배경엔 경쟁사 앤트로픽이 있음",
+     "y": 0.1,
+     "align": "left"
+    },
+    {
+     "text": "지난달 상장한 앤트로픽 주가가 공모가 대비 50% 오름",
+     "y": 0.28,
+     "align": "right"
+    },
+    {
+     "text": "오픈AI는 앤트로픽 시총을 기업가치 비교 기준으로 삼을 계획이라고 함",
+     "y": 0.46,
+     "align": "left"
+    },
+    {
+     "text": "2030년까지 연산 인프라 계약비 7,500억 달러(약 1,000조 원)를 내야 해서 자금 조달이 급함",
+     "y": 0.68,
+     "align": "center",
+     "dark": true
+    }
+   ]
+  },
+  {
+   "kind": "diagram",
+   "head": "결국 핵심은 1.25조 달러 몸값을 공개시장이 인정하느냐",
+   "center": {
+    "label": "오픈AI IPO",
+    "sub": "상장 추진 보도"
+   },
+   "left": {
+    "label": "앤트로픽",
+    "sub": "상장 후 +50%"
+   },
+   "right": {
+    "label": "기업가치",
+    "sub": "약 1,700조 원 인정받았음"
+   },
+   "bottom": [
+    [
+     [
+      "매출 부진",
+      "hl"
+     ],
+     [
+      " + ",
+      "w"
+     ],
+     [
+      "앤트로픽 주가",
+      "hl"
+     ]
+    ],
+    [
+     [
+      "이 두 개만 보면 됨",
+      "w"
+     ]
+    ]
+   ],
+   "note": "※ 정보 제공 목적이며 투자 권유가 아닙니다. 출처: BI 보도 인용 한국경제·MBC·매경"
+  }
+ ]
+}

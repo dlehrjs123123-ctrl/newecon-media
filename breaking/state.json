@@ -1,5 +1,5 @@
 {
-  "last_check_kst": "2026-12-13 04:05",
+  "last_check_kst": "2026-12-13 10:05",
   "items": [
     {
       "id": "2026-12-08-0006",
@@ -165,6 +165,16 @@
         "https://www.instagram.com/p/Dg2lkkPDAyI/",
         "https://www.instagram.com/reel/Dg2luvdRcaW/"
       ]
+    },
+    {
+      "id": "2026-12-13-1005",
+      "event": "오픈AI 내년 상반기 상장 추진(BI 보도), 4분기 기업고객 매출 목표 42% 미달",
+      "verification": "단독보도",
+      "created_kst": "2026-12-13 10:05",
+      "folder": "breaking/2026-12-13-1005",
+      "gmail_thread_id": "PENDING",
+      "status": "pending",
+      "permalinks": []
     }
   ]
 }
