@@ -1,0 +1,47 @@
+{
+ "type": "story",
+ "sec": 3.6,
+ "music": {"file": "music/library/bgm_04.mp3", "start": 20},
+ "slides": [
+  {"photo": "photos/library/trader_01.jpg", "dark": 0.35, "grad_from": 0.4, "tag": "12/11(금) 마감",
+   "title": [[["코스피 5% 넘게 빠짐","w"]], [["원인은 ","w"],["AI 자금 공포","hl"]], [["외국인 2.7조 던짐 ㄷㄷ","w"]]],
+   "title_size": 78, "title_bottom": 0.92},
+  {"photo": "photos/library/korea_03.jpg", "dark": 0.45, "grad_from": 0.3,
+   "boxes": [
+    {"text": "한국 증시 마감", "y": 0.11, "align": "left", "size": 44, "dark": true},
+    {"text": "코스피 5.36% 급락함, 개장 7분 만에 매도 사이드카까지 발동", "y": 0.27, "align": "left"},
+    {"text": "외국인 2.7조 원 팔고 개인이 2.35조 원 받아냄", "y": 0.43, "align": "right"}
+   ],
+   "bubbles": [{"text": "5천선 사수..\n제발..", "x": 0.7, "y": 0.6, "tail": [0, 1]}],
+   "stats": [{"label": "코스피 5,064.32", "value": "-5.36%"}, {"label": "코스닥 707.88", "value": "-3.53%"}],
+   "stats_y": 0.76},
+  {"photo": "photos/library/city_05.jpg", "dark": 0.45, "grad_from": 0.3,
+   "boxes": [
+    {"text": "미국 증시 마감", "y": 0.11, "align": "left", "size": 44, "dark": true},
+    {"text": "전날 급락 뒤 반도체가 저가 매수로 반등함", "y": 0.27, "align": "left"},
+    {"text": "그래도 연준 추가 긴축 발언에 상승폭은 제한됨", "y": 0.43, "align": "right"}
+   ],
+   "stats": [{"label": "S&P 500", "value": "+0.28%"}, {"label": "나스닥", "value": "+1.09%"}, {"label": "반도체지수", "value": "+4.24%"}],
+   "stats_y": 0.72},
+  {"photo": "photos/library/tech_03.jpg", "dark": 0.4, "grad_from": 0.5,
+   "boxes": [
+    {"text": "AI 데이터센터 자금 조달 불안이 반도체 매도로 번짐", "y": 0.42, "align": "left"},
+    {"text": "→ 외국인 순매도 1·2위가 SK하이닉스와 삼성전자임", "y": 0.58, "align": "right"},
+    {"text": "이번 주 오라클·마이크론 실적이 반등 가늠자 ㄷㄷ", "y": 0.74, "align": "left"}
+   ]},
+  {"photo": "photos/library/people_06.jpg", "dark": 0.55, "grad_from": 0.3,
+   "boxes": [
+    {"text": "오늘의 경제 용어", "y": 0.1, "align": "left", "size": 44, "dark": true},
+    {"text": "순매도 = 판 금액이 산 금액보다 더 많은 상태", "y": 0.27, "align": "left"},
+    {"text": "① 매도 금액 합계 → ② 매수 금액 합계 → ③ 뺀 값", "y": 0.43, "align": "right"},
+    {"text": "오늘 시장에서는? 외국인이 2.7조 원 순매도", "y": 0.59, "align": "left", "dark": true}
+   ],
+   "title": [[["순매도","w"]]], "title_size": 96, "title_bottom": 0.9},
+  {"kind": "diagram", "head": "결국 오늘 핵심은 이거",
+   "center": {"label": "코스피", "sub": ""},
+   "left": {"label": "AI 자금", "sub": "조달 불안 확산"},
+   "right": {"label": "외국인 수급", "sub": "2.7조 원 순매도"},
+   "bottom": [[["AI 자금 불안","hl"],[" + ","w"],["외국인 수급","hl"]], [["이 두 개만 보면 됨","w"]]],
+   "note": "※ 정보 제공 목적이며 투자 권유가 아닙니다. 데이터: 네이버 증권, Yahoo Finance"}
+ ]
+}
