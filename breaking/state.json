@@ -1,5 +1,5 @@
 {
-  "last_check_kst": "2026-12-14 14:15",
+  "last_check_kst": "2026-12-15 00:20",
   "items": [
     {
       "id": "2026-12-08-0006",
@@ -187,6 +187,16 @@
       "folder": "breaking/2026-12-14-1205",
       "gmail_thread_id": "1a2728510b32aca9",
       "status": "expired",
+      "permalinks": []
+    },
+    {
+      "id": "2026-12-15-0005",
+      "event": "한미약품그룹 해킹, 고객·주주·임직원 개인정보 유출(주민번호·계좌·의료정보 등)",
+      "verification": "확인됨",
+      "created_kst": "2026-12-15 00:05",
+      "folder": "breaking/2026-12-15-0005",
+      "gmail_thread_id": "1a275197ba2f4e4f",
+      "status": "pending",
       "permalinks": []
     }
   ]
