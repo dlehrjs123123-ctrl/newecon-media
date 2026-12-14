@@ -1,5 +1,5 @@
 {
-  "last_check_kst": "2026-12-14 11:10",
+  "last_check_kst": "2026-12-14 12:05",
   "items": [
     {
       "id": "2026-12-08-0006",
@@ -178,6 +178,16 @@
         "https://www.instagram.com/p/Dg33-awDlLn/",
         "https://www.instagram.com/reel/Dg34CuUBjFZ/"
       ]
+    },
+    {
+      "id": "2026-12-14-1205",
+      "event": "본죽·본도시락 본그룹 랜섬웨어 공격, 본오더·일부 매장 키오스크/POS 차질",
+      "verification": "확인됨",
+      "created_kst": "2026-12-14 12:05",
+      "folder": "breaking/2026-12-14-1205",
+      "gmail_thread_id": "",
+      "status": "pending",
+      "permalinks": []
     }
   ]
 }
