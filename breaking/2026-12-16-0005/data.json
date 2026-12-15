@@ -1,0 +1,165 @@
+{
+ "type": "story",
+ "sec": 3.6,
+ "music": {
+  "file": "music/library/bgm_08.mp3",
+  "start": 15
+ },
+ "slides": [
+  {
+   "photo": "photos/library/energy_01.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "dark": 0.3,
+   "grad_from": 0.4,
+   "tag": "속보",
+   "title": [
+    [
+     [
+      "호르무즈 해협서",
+      "w"
+     ]
+    ],
+    [
+     [
+      "카타르 LNG선이",
+      "w"
+     ]
+    ],
+    [
+     [
+      "발사체에 맞아 ",
+      "w"
+     ],
+     [
+      "화재",
+      "hl"
+     ]
+    ]
+   ],
+   "title_size": 84,
+   "title_bottom": 0.92
+  },
+  {
+   "photo": "photos/library/energy_02.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "dark": 0.4,
+   "grad_from": 0.5,
+   "boxes": [
+    {
+     "text": "영국 해사무역기구(UKMTO) 발표: 14일(현지시간) 호르무즈 해협을 빠져나가던 LNG선이 정체불명 발사체에 맞음",
+     "y": 0.38,
+     "align": "left"
+    },
+    {
+     "text": "→ 오만 카사브 서쪽 11해리 해상, 기관실에 불이 났지만 승조원은 전원 무사",
+     "y": 0.6,
+     "align": "right"
+    },
+    {
+     "text": "카타르 나킬라트도 자사 LNG선 '알 카르사호'가 손상됐다고 확인",
+     "y": 0.76,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/construction_04.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "dark": 0.4,
+   "grad_from": 0.5,
+   "boxes": [
+    {
+     "text": "별도로 다른 유조선 1척도 피격됐지만 큰 피해 없이 계속 운항했다고 함",
+     "y": 0.3,
+     "align": "left"
+    },
+    {
+     "text": "이란 혁명수비대 해군은 \"유조선 2척이 기뢰에 부딪혀 불이 났다\"고 주장 (이란 국영매체 보도)",
+     "y": 0.5,
+     "align": "center"
+    },
+    {
+     "text": "미 중부사령부는 \"기뢰는 이미 제거했다\"며 일축, 기뢰 피격은 공식 확인 안 됨",
+     "y": 0.72,
+     "align": "right",
+     "dark": true
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/city_04.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "dark": 0.45,
+   "grad_from": 0.5,
+   "boxes": [
+    {
+     "text": "공방이 이어지는 사이 호르무즈 상선 통항량은 분쟁 전 대비 약 80% 급감",
+     "y": 0.32,
+     "align": "left"
+    },
+    {
+     "text": "합동해양정보센터(JMIC)는 이곳을 역내 최고 위험 항로로 경고 중",
+     "y": 0.52,
+     "align": "right"
+    },
+    {
+     "text": "에너지 수송 길목이라 유가·가스값 반응 주목",
+     "y": 0.72,
+     "align": "center",
+     "dark": true
+    }
+   ]
+  },
+  {
+   "kind": "diagram",
+   "head": "핵심은 호르무즈 통항이 막히느냐",
+   "center": {
+    "label": "호르무즈",
+    "sub": ""
+   },
+   "left": {
+    "label": "LNG선",
+    "sub": "카타르 선박 피격·화재"
+   },
+   "right": {
+    "label": "이란·미국",
+    "sub": "기뢰 공방"
+   },
+   "bottom": [
+    [
+     [
+      "선박 피격 소식",
+      "hl"
+     ],
+     [
+      " + ",
+      "w"
+     ],
+     [
+      "유가 반응",
+      "hl"
+     ]
+    ],
+    [
+     [
+      "이 두 개만 보면 됨",
+      "w"
+     ]
+    ]
+   ],
+   "note": "※ 정보 제공 목적이며 투자 권유가 아닙니다. 출처: 연합뉴스·KBS·뉴스1(UKMTO 인용)"
+  }
+ ]
+}
