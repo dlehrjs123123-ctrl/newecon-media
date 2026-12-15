@@ -1,5 +1,5 @@
 {
-  "last_check_kst": "2026-12-15 13:05",
+  "last_check_kst": "2026-12-15 14:10",
   "items": [
     {
       "id": "2026-12-08-0006",
@@ -211,6 +211,16 @@
         "https://www.instagram.com/p/Dg86rpsAPgF/",
         "https://www.instagram.com/reel/Dg86uXZO-xN/"
       ]
+    },
+    {
+      "id": "2026-12-15-1405",
+      "event": "코스피 장중 4%대 급락, 한때 4,900선 아래(외국인 2조 순매도, 美 증시 하락·금리 인상 발언)",
+      "verification": "확인됨",
+      "created_kst": "2026-12-15 14:05",
+      "folder": "breaking/2026-12-15-1405",
+      "gmail_thread_id": "1a27819d5f996206",
+      "status": "pending",
+      "permalinks": []
     }
   ]
 }
