@@ -1,5 +1,5 @@
 {
-  "last_check_kst": "2026-12-15 04:05",
+  "last_check_kst": "2026-12-15 10:15",
   "items": [
     {
       "id": "2026-12-08-0006",
@@ -197,6 +197,16 @@
       "folder": "breaking/2026-12-15-0005",
       "gmail_thread_id": "1a275197ba2f4e4f",
       "status": "expired",
+      "permalinks": []
+    },
+    {
+      "id": "2026-12-15-1005",
+      "event": "NASA·에너지부 등 美 정부기관 80여 곳 AI 해킹 피해(로이터 인용 보도, MS IIS 취약점)",
+      "verification": "확인됨",
+      "created_kst": "2026-12-15 10:10",
+      "folder": "breaking/2026-12-15-1005",
+      "gmail_thread_id": "1a2773e7d76b19ea",
+      "status": "pending",
       "permalinks": []
     }
   ]
