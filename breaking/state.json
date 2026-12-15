@@ -1,5 +1,5 @@
 {
-  "last_check_kst": "2026-12-15 10:15",
+  "last_check_kst": "2026-12-15 11:10",
   "items": [
     {
       "id": "2026-12-08-0006",
@@ -206,8 +206,11 @@
       "created_kst": "2026-12-15 10:10",
       "folder": "breaking/2026-12-15-1005",
       "gmail_thread_id": "1a2773e7d76b19ea",
-      "status": "pending",
-      "permalinks": []
+      "status": "posted",
+      "permalinks": [
+        "https://www.instagram.com/p/Dg86rpsAPgF/",
+        "https://www.instagram.com/reel/Dg86uXZO-xN/"
+      ]
     }
   ]
 }
