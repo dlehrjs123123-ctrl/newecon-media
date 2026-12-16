@@ -1,0 +1,180 @@
+{
+ "type": "story",
+ "sec": 3.6,
+ "music": {
+  "file": "music/library/bgm_09.mp3",
+  "start": 20
+ },
+ "slides": [
+  {
+   "photo": "photos/library/trader_03.jpg",
+   "dark": 0.3,
+   "grad_from": 0.4,
+   "tag": "단독보도",
+   "title": [
+    [
+     [
+      "엔비디아 CEO",
+      "w"
+     ]
+    ],
+    [
+     [
+      "의회 비공개 청문회서",
+      "w"
+     ]
+    ],
+    [
+     [
+      "추가 시인했다: ",
+      "w"
+     ],
+     [
+      "NYT 보도",
+      "hl"
+     ]
+    ]
+   ],
+   "title_size": 80,
+   "title_bottom": 0.92
+  },
+  {
+   "photo": "photos/library/office_04.jpg",
+   "dark": 0.5,
+   "grad_from": 0.3,
+   "boxes": [
+    {
+     "text": "Q. 무슨 일임?",
+     "y": 0.1,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "NYT가 15일(현지) 보도: 젠슨 황 엔비디아 CEO가 지난주 美 의회 비공개 청문회에서 이미 알려진 혼외관계 외에 외국 국적 여성들과의 관계를 추가로 시인했다고 함",
+     "y": 0.24,
+     "align": "left"
+    },
+    {
+     "text": "증언을 아는 취재원들의 전언이라고 NYT는 전함. 아직 NYT 단독 보도 상태임",
+     "y": 0.5,
+     "align": "right"
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/office_05.jpg",
+   "dark": 0.5,
+   "grad_from": 0.3,
+   "boxes": [
+    {
+     "text": "Q. 왜 이슈임?",
+     "y": 0.1,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "美에선 이 문제로 국가안보 우려가 제기돼 의회가 들여다보는 중임",
+     "y": 0.26,
+     "align": "left"
+    },
+    {
+     "text": "의회 관계자들은 앞선 하원 증언과 모순되는 부분이 있는지 살펴보고 있다고 함",
+     "y": 0.42,
+     "align": "right"
+    },
+    {
+     "text": "황 CEO 측 공보 담당자는 \"증언에 모순 없다\"고 NYT에 밝힘",
+     "y": 0.58,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/trader_02.jpg",
+   "dark": 0.5,
+   "grad_from": 0.3,
+   "bubbles": [
+    {
+     "text": "내 엔비디아..",
+     "x": 0.72,
+     "y": 0.2,
+     "tail": [
+      0,
+      1
+     ]
+    }
+   ],
+   "boxes": [
+    {
+     "text": "Q. 주가는?",
+     "y": 0.1,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "엔비디아는 15일(현지) 123.62 → 119.22달러로 마감, -3.6% (Yahoo Finance 기준)",
+     "y": 0.38,
+     "align": "left"
+    },
+    {
+     "text": "주가 '반토막' 얘기가 나오며 저가매수 vs 악재 더 있다 의견이 갈린다고 연합뉴스 등이 전함",
+     "y": 0.54,
+     "align": "right"
+    }
+   ],
+   "stats": [
+    {
+     "label": "엔비디아(15일 美)",
+     "value": "-3.6%"
+    },
+    {
+     "label": "종가",
+     "value": "$119.22"
+    }
+   ],
+   "stats_y": 0.72
+  },
+  {
+   "kind": "diagram",
+   "head": "결국 핵심은 의회 조사와 NYT 보도의 후속 확인",
+   "center": {
+    "label": "엔비디아",
+    "sub": "CEO 청문회 증언 논란"
+   },
+   "left": {
+    "label": "NYT 보도",
+    "sub": "단독, 공식 확인 전"
+   },
+   "right": {
+    "label": "의회",
+    "sub": "증언 모순 여부 검토"
+   },
+   "bottom": [
+    [
+     [
+      "후속 확인 여부",
+      "hl"
+     ],
+     [
+      " + ",
+      "w"
+     ],
+     [
+      "의회 조사 방향",
+      "hl"
+     ]
+    ],
+    [
+     [
+      "이 두 개만 보면 됨",
+      "w"
+     ]
+    ]
+   ],
+   "note": "※ 투자 권유 아님. 출처: NYT(연합뉴스·KBS 인용)·Yahoo"
+  }
+ ]
+}
