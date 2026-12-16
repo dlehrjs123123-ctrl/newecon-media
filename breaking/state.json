@@ -1,5 +1,5 @@
 {
- "last_check_kst": "2026-12-16 15:10",
+ "last_check_kst": "2026-12-17 00:10",
  "items": [
   {
    "id": "2026-12-08-0006",
@@ -273,6 +273,16 @@
     "https://www.instagram.com/p/DhA4yeJkZMG/",
     "https://www.instagram.com/reel/DhA47kcIiNf/"
    ]
+  },
+  {
+   "id": "2026-12-17-0005",
+   "event": "FT: 러트닉 美 상무장관 작년 한미회담 전 이재명 대통령에 삼성 지분 15% 요구 주장(청와대·러트닉 부인)",
+   "verification": "단독보도",
+   "created_kst": "2026-12-17 00:10",
+   "folder": "breaking/2026-12-17-0005",
+   "gmail_thread_id": "",
+   "status": "pending",
+   "permalinks": {}
   }
  ]
 }

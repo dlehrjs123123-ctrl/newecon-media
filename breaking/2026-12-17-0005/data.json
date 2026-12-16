@@ -1,0 +1,28 @@
+{"type":"story","sec":3.6,
+"music":{"file":"music/library/bgm_02.mp3","start":20},
+"slides":[
+{"photo":"photos/library/tech_05.jpg","dark":0.3,"grad_from":0.4,
+ "title":[[["\"삼성 지분 15% 달라\"","w"]],[["美 상무장관 요구설","w"]],[["청와대·러트닉 ","w"],["전면 부인","hl"]]],
+ "title_size":80,"title_bottom":0.92,"tag":"단독보도"},
+{"photo":"photos/library/office_04.jpg","dark":0.45,"grad_from":0.5,
+ "boxes":[
+ {"text":"FT 보도: 러트닉 美 상무장관이 작년 8월 한미 정상회담 직전 이재명 대통령에게 전화함","y":0.34,"align":"left"},
+ {"text":"→ \"美 정부가 삼성 지분 15%를 확보하길 원한다\"고 말했다는 주장 (복수 소식통 인용)","y":0.52,"align":"right"},
+ {"text":"이 대통령이 격분해 방미 취소까지 거론했다고 소식통들이 전했다고 함","y":0.70,"align":"left"}]},
+{"photo":"photos/library/city_04.jpg","dark":0.45,"grad_from":0.5,
+ "boxes":[
+ {"text":"FT: 트럼프 대통령이 상황을 알고 러트닉 장관을 질책, 방미는 성사됨","y":0.26,"align":"left"},
+ {"text":"청와대: \"사실과 다르다\" \"보도에 유의해 달라\"","y":0.44,"align":"right"},
+ {"text":"러트닉 장관도 \"가짜뉴스\"라며 FT에 사과를 요구했다고 보도됨","y":0.62,"align":"left"}]},
+{"photo":"photos/library/korea_02.jpg","dark":0.45,"grad_from":0.5,
+ "boxes":[
+ {"text":"작년 8월 로이터도 美 정부가 반도체 기업 지분 확보를 검토 중이라고 보도했음","y":0.30,"align":"left"},
+ {"text":"당시 대통령실은 \"사실무근\"이라고 밝힘","y":0.48,"align":"right"},
+ {"text":"이번 FT 내용은 익명 소식통 기반이라 아직 독립 확인은 안 됨","y":0.66,"align":"left"}]},
+{"kind":"diagram","head":"결국 핵심은 FT 주장 vs 양측 부인, 누가 맞냐",
+ "center":{"label":"삼성전자","sub":"지분 15% 요구설"},
+ "left":{"label":"FT","sub":"복수 소식통 인용"},
+ "right":{"label":"부인 측","sub":"청와대·러트닉"},
+ "bottom":[[["익명 소식통","hl"],[" + ","w"],["양측 부인","hl"]],[["이 두 개만 보면 됨","w"]]],
+ "note":"※ 정보 제공 목적이며 투자 권유가 아닙니다. 출처: 연합뉴스·파이낸셜뉴스·조선일보(FT 보도 인용)"}
+]}
