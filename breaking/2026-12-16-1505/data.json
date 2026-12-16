@@ -1,0 +1,28 @@
+{"type":"story","sec":3.6,
+"music":{"file":"music/library/bgm_01.mp3","start":15},
+"slides":[
+{"photo":"photos/library/tech_04.jpg","dark":0.3,"grad_from":0.4,
+ "title":[[["오라클이 고객한테","w"]],[["받은 돈 18조를","w"]],[["돌려줘야 하는 이유: ","w"],["수출통제","hl"]]],
+ "title_size":80,"title_bottom":0.92,"tag":"속보"},
+{"photo":"photos/library/tech_04.jpg","dark":0.4,"grad_from":0.5,
+ "boxes":[
+ {"text":"오라클이 美 정부의 새 대중국 수출 규제 이후 일부 고객과 계약을 철회함","y":0.40,"align":"left"},
+ {"text":"→ 받아둔 선불금 약 133억 달러(약 17조 9천억 원)를 돌려줄 예정 (FT 보도)","y":0.57,"align":"right"},
+ {"text":"오라클이 규제 당국에 낸 서류에서 \"일부 선불금\" 환불을 밝혔다고 함","y":0.74,"align":"left"}]},
+{"photo":"photos/library/money_06.jpg","dark":0.4,"grad_from":0.5,
+ "boxes":[
+ {"text":"지난달 19일 시행된 美 상무부 규정: 엔비디아 H200 700개 이상(블랙웰은 300개 이상) 둔 중국 밖 데이터센터는","y":0.12,"align":"left"},
+ {"text":"일정 기준 넘는 컴퓨팅을 중국 고객에게 주려면 美 정부 승인 필요","y":0.34,"align":"right"},
+ {"text":"오라클은 말레이시아에서 바이트댄스용 데이터센터 여러 곳을 운영 중","y":0.70,"align":"left","dark":true}]},
+{"photo":"photos/library/city_04.jpg","dark":0.4,"grad_from":0.5,
+ "boxes":[
+ {"text":"오라클 CFO \"새 규정을 지키는 신규 계약으로 금액 측면 차액은 전부 만회했다\"","y":0.30,"align":"left"},
+ {"text":"일부는 더 유리한 조건으로 체결했다고 함","y":0.50,"align":"right"},
+ {"text":"앞서 FT는 오라클이 백악관 압박 뒤 텐센트와 맺은 약 70억 달러 계약을 취소했다고 보도","y":0.68,"align":"left","dark":true}]},
+{"kind":"diagram","head":"결국 핵심은 AI 칩 수출통제가 어디까지 번지느냐",
+ "center":{"label":"오라클","sub":"선불금 18조 환불"},
+ "left":{"label":"美 상무부","sub":"새 대중국 규제"},
+ "right":{"label":"중국 고객","sub":"바이트댄스 등"},
+ "bottom":[[["수출통제 확대","hl"],[" + ","w"],["신규 계약 속도","hl"]],[["이 두 개만 보면 됨","w"]]],
+ "note":"※ 정보 제공 목적이며 투자 권유가 아닙니다. 출처: 연합뉴스·매일경제·재경일보(FT 보도 인용)"}
+]}
