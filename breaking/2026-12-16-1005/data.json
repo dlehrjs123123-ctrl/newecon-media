@@ -1,0 +1,188 @@
+{
+ "type": "story",
+ "sec": 3.6,
+ "music": {
+  "file": "music/library/bgm_04.mp3",
+  "start": 15
+ },
+ "slides": [
+  {
+   "photo": "photos/library/korea_04.jpg",
+   "focus": [
+    0.5,
+    0.7
+   ],
+   "dark": 0.3,
+   "grad_from": 0.4,
+   "tag": "속보",
+   "title": [
+    [
+     [
+      "테슬라 자율주행",
+      "w"
+     ]
+    ],
+    [
+     [
+      "EU 27개국 전역서",
+      "w"
+     ]
+    ],
+    [
+     [
+      "길 열렸다: ",
+      "w"
+     ],
+     [
+      "승인 표결 통과",
+      "hl"
+     ]
+    ]
+   ],
+   "title_size": 80,
+   "title_bottom": 0.92
+  },
+  {
+   "photo": "photos/library/energy_03.jpg",
+   "dark": 0.45,
+   "grad_from": 0.3,
+   "boxes": [
+    {
+     "text": "Q. 무슨 일임?",
+     "y": 0.1,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "15일 EU 회원국들이 테슬라 '어시스티드 드라이빙(미국명 FSD 감독형)' EU 전역 승인안에 찬성 표결함",
+     "y": 0.26,
+     "align": "left"
+    },
+    {
+     "text": "EU 집행위 대변인이 특별다수결(과반 찬성) 가결을 블룸버그에 확인했다고 일렉트렉이 전함",
+     "y": 0.44,
+     "align": "right"
+    }
+   ],
+   "bubbles": [
+    {
+     "text": "이제 유럽도\n핸즈프리?",
+     "x": 0.3,
+     "y": 0.76,
+     "tail": [
+      1,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/tech_04.jpg",
+   "dark": 0.5,
+   "grad_from": 0.3,
+   "boxes": [
+    {
+     "text": "Q. 조건은 없음?",
+     "y": 0.1,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "유럽에선 이름을 FSD 대신 '어시스티드 드라이빙'으로 바꿈",
+     "y": 0.26,
+     "align": "left"
+    },
+    {
+     "text": "제한속도 초과 허용폭 50% → 10%로 줄이고 운전자 감시도 강화했다고 함",
+     "y": 0.42,
+     "align": "right"
+    },
+    {
+     "text": "아직 바로 시작은 아님: EU 집행위가 승인을 공표해야 출시됨 (시점 미정)",
+     "y": 0.58,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/trader_02.jpg",
+   "dark": 0.5,
+   "grad_from": 0.3,
+   "boxes": [
+    {
+     "text": "Q. 시장 반응은?",
+     "y": 0.1,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "국내 자율주행 관련주 급등: 스마트레이더시스템 상한가, 팅크웨어 상승 (16일 오전 10시경)",
+     "y": 0.26,
+     "align": "left"
+    },
+    {
+     "text": "테슬라는 15일(현지) 362.57→366.18달러, +1.0%로 마감",
+     "y": 0.44,
+     "align": "right"
+    }
+   ],
+   "stats": [
+    {
+     "label": "스마트레이더시스템",
+     "value": "+30.0%"
+    },
+    {
+     "label": "팅크웨어",
+     "value": "+6.83%"
+    },
+    {
+     "label": "테슬라(15일 美)",
+     "value": "+1.0%"
+    }
+   ],
+   "stats_y": 0.66
+  },
+  {
+   "kind": "diagram",
+   "head": "결국 핵심은 EU 집행위의 공식 공표 시점",
+   "center": {
+    "label": "테슬라",
+    "sub": "EU 승인 표결 통과"
+   },
+   "left": {
+    "label": "EU 27개국",
+    "sub": "핸즈프리 허용 길 열림"
+   },
+   "right": {
+    "label": "한국",
+    "sub": "승인은 아직 별도 절차"
+   },
+   "bottom": [
+    [
+     [
+      "집행위 공표 시점",
+      "hl"
+     ],
+     [
+      " + ",
+      "w"
+     ],
+     [
+      "실제 출시 범위",
+      "hl"
+     ]
+    ],
+    [
+     [
+      "이 두 개만 보면 됨",
+      "w"
+     ]
+    ]
+   ],
+   "note": "※ 투자 권유 아님. 출처: 연합뉴스·뉴스1·한겨레·한국경제·Electrek"
+  }
+ ]
+}

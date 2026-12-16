@@ -1,5 +1,5 @@
 {
- "last_check_kst": "2026-12-16 04:10",
+ "last_check_kst": "2026-12-16 10:10",
  "items": [
   {
    "id": "2026-12-08-0006",
@@ -233,6 +233,16 @@
    "folder": "breaking/2026-12-16-0005",
    "gmail_thread_id": "1a27a3f920a6a494",
    "status": "expired",
+   "permalinks": []
+  },
+  {
+   "id": "2026-12-16-1005",
+   "event": "EU 회원국 테슬라 자율주행(어시스티드 드라이빙/FSD 감독형) 27개국 전역 승인 표결 통과",
+   "verification": "확인됨",
+   "created_kst": "2026-12-16 10:05",
+   "folder": "breaking/2026-12-16-1005",
+   "gmail_thread_id": "",
+   "status": "pending",
    "permalinks": []
   }
  ]
