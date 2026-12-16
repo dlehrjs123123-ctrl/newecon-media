@@ -1,5 +1,5 @@
 {
- "last_check_kst": "2026-12-16 11:10",
+ "last_check_kst": "2026-12-16 12:20",
  "items": [
   {
    "id": "2026-12-08-0006",
@@ -247,6 +247,16 @@
     "https://www.instagram.com/p/Dg_fdNzDTgc/",
     "https://www.instagram.com/reel/Dg_fgkLpfla/"
    ]
+  },
+  {
+   "id": "2026-12-16-1205",
+   "event": "젠슨 황 엔비디아 CEO 의회 비공개 청문회서 외국 여성 관계 추가 시인(NYT 보도)",
+   "verification": "단독보도",
+   "created_kst": "2026-12-16 12:05",
+   "folder": "breaking/2026-12-16-1205",
+   "gmail_thread_id": "1a27cd27f9c6cf58",
+   "status": "pending",
+   "permalinks": []
   }
  ]
 }
