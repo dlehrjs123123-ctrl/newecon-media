@@ -1,5 +1,5 @@
 {
- "last_check_kst": "2026-12-17 02:10",
+ "last_check_kst": "2026-12-17 03:10",
  "items": [
   {
    "id": "2026-12-08-0006",
@@ -286,6 +286,16 @@
     "https://www.instagram.com/p/DhA_l8PF5qS/",
     "https://www.instagram.com/reel/DhA_pQNT3oH/"
    ]
+  },
+  {
+   "id": "2026-12-17-0305",
+   "event": "삼성전자 美 텍사스 반도체 투자 최대 1330억달러(180조원) 확대, 테일러 공장 3곳 추가",
+   "verification": "확인됨",
+   "created_kst": "2026-12-17 03:10",
+   "folder": "breaking/2026-12-17-0305",
+   "gmail_thread_id": "1a2800ac0354e56e",
+   "status": "pending",
+   "permalinks": []
   }
  ]
 }
