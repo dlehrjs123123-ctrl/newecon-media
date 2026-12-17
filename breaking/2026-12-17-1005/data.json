@@ -1,0 +1,38 @@
+{
+ "type": "story",
+ "sec": 3.6,
+ "music": {"file": "music/library/bgm_02.mp3", "start": 15},
+ "slides": [
+  {"photo": "photos/library/tech_01.jpg", "dark": 0.4, "grad_from": 0.4,
+   "title": [[["이탈리아 명품들", "w"]], [["해킹 보도에 ", "w"], ["주가 휘청", "hl"]], [["쿠치넬리 -9%", "w"]]],
+   "title_size": 80, "title_bottom": 0.92, "tag": "속보"},
+  {"photo": "photos/library/shopping_01.jpg", "dark": 0.5, "grad_from": 0.5,
+   "boxes": [
+    {"text": "해커 집단 '엠페라도르'가 로로피아나·브루넬로 쿠치넬리·프라다·구찌 데이터를 확보했다고 주장 (로이터·랜섬DB 인용)", "y": 0.28, "align": "left"},
+    {"text": "공개를 막으려면 돈을 내라고 요구했다는 주장임", "y": 0.5, "align": "right"},
+    {"text": "실제로 민감 정보가 유출됐는지는 아직 확인 안 됨", "y": 0.66, "align": "left"}
+   ]},
+  {"photo": "photos/library/office_04.jpg", "dark": 0.5, "grad_from": 0.5,
+   "boxes": [
+    {"text": "로로피아나: 내부 조사 착수, 기밀·민감 정보 유출 증거는 못 찾았다고 밝힘", "y": 0.3, "align": "left"},
+    {"text": "브루넬로 쿠치넬리: 전문업체와 조사 중, 매장·경영 시스템은 정상 가동 중이라고 설명", "y": 0.5, "align": "right"},
+    {"text": "프라다·구찌 쪽 입장은 이번 보도에서 확인 못 함", "y": 0.68, "align": "left"}
+   ]},
+  {"photo": "photos/library/trader_02.jpg", "dark": 0.5, "grad_from": 0.5,
+   "stats": [
+    {"label": "쿠치넬리(16일 마감)", "value": "-9%"},
+    {"label": "케링·LVMH·프라다", "value": "-2.6~6.2%"}
+   ],
+   "boxes": [
+    {"text": "밀라노 증시 16일 기준, 로이터 보도 인용 수치임", "y": 0.34, "align": "left"},
+    {"text": "보도만으로도 명품주가 한꺼번에 흔들림 ㄷㄷ", "y": 0.54, "align": "right"}
+   ],
+   "stats_y": 0.8},
+  {"kind": "diagram", "head": "그래서 지금 상황은 이거임",
+   "center": {"label": "명품 해킹 주장", "sub": "해커 측 주장 단계"},
+   "left": {"label": "해커 주장", "sub": "4개 브랜드 데이터 확보"},
+   "right": {"label": "회사 입장", "sub": "조사 중, 유출 증거 못 찾음"},
+   "bottom": [[["주장은 나옴", "hl"], [" + ", "w"], ["확인은 아직", "hl"]], [["이 두 개만 보면 됨", "w"]]],
+   "note": "※ 정보 제공 목적이며 투자 권유가 아닙니다. 출처: 로이터 인용 연합뉴스·MBC·경향신문"}
+ ]
+}
