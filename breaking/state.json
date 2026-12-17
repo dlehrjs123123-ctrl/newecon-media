@@ -1,5 +1,5 @@
 {
- "last_check_kst": "2026-12-18 03:05",
+ "last_check_kst": "2026-12-18 04:05",
  "items": [
   {
    "id": "2026-12-08-0006",
@@ -317,7 +317,7 @@
    "created_kst": "2026-12-18 00:05",
    "folder": "breaking/2026-12-18-0005",
    "gmail_thread_id": "1a2848c5be278635",
-   "status": "pending",
+   "status": "expired",
    "permalinks": []
   }
  ]
