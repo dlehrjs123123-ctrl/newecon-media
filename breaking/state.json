@@ -1,5 +1,5 @@
 {
- "last_check_kst": "2026-12-17 04:10",
+ "last_check_kst": "2026-12-17 10:10",
  "items": [
   {
    "id": "2026-12-08-0006",
@@ -294,6 +294,16 @@
    "created_kst": "2026-12-17 03:10",
    "folder": "breaking/2026-12-17-0305",
    "gmail_thread_id": "1a2800ac0354e56e",
+   "status": "expired",
+   "permalinks": []
+  },
+  {
+   "id": "2026-12-17-1005",
+   "event": "이탈리아 명품(로로피아나·쿠치넬리·프라다·구찌) 해커 '엠페라도르' 데이터 확보 주장·협박, 각사 조사, 쿠치넬리 -9%(로이터 인용)",
+   "verification": "확인됨",
+   "created_kst": "2026-12-17 10:10",
+   "folder": "breaking/2026-12-17-1005",
+   "gmail_thread_id": "1a2818aae9bc20c8",
    "status": "pending",
    "permalinks": []
   }
