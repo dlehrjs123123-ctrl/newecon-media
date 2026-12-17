@@ -1,0 +1,34 @@
+{
+ "type": "story",
+ "sec": 3.6,
+ "music": {"file": "music/library/bgm_03.mp3", "start": 20},
+ "slides": [
+  {"photo": "photos/library/chip_03.jpg", "dark": 0.4, "grad_from": 0.4,
+   "title": [[["美 상무장관 청문회서", "w"]], [["엔비디아 스캔들 핵심", "w"]], [["앨리스 황 ", "w"], ["곧 기소", "hl"]]],
+   "title_size": 80, "title_bottom": 0.92, "tag": "속보"},
+  {"photo": "photos/library/city_05.jpg", "dark": 0.5, "grad_from": 0.5,
+   "boxes": [
+    {"text": "러트닉 美 상무장관이 17일(현지시간) 상원 청문회에서 앨리스 황이 곧 기소될 것이라고 밝힘", "y": 0.3, "align": "left"},
+    {"text": "반도체 中 유출 의혹의 핵심으로 꼽히는 인물임", "y": 0.5, "align": "right"},
+    {"text": "연합뉴스·이데일리·중앙일보가 보도함", "y": 0.66, "align": "left"}
+   ]},
+  {"photo": "photos/library/office_04.jpg", "dark": 0.5, "grad_from": 0.5,
+   "boxes": [
+    {"text": "수출통제가 부실했다는 의원들 추궁엔 \"가짜뉴스\"라며 맞섰다고 함 (이데일리)", "y": 0.3, "align": "left"},
+    {"text": "국가안보에 미온적이지 않다고 반박했다는 보도도 나옴 (연합뉴스)", "y": 0.5, "align": "right"},
+    {"text": "정확히 언제, 어떤 혐의로 기소될지는 아직 안 나옴", "y": 0.68, "align": "left"}
+   ]},
+  {"photo": "photos/library/chip_01.jpg", "dark": 0.5, "grad_from": 0.5,
+   "boxes": [
+    {"text": "엔비디아 칩 中 유출 논란은 젠슨 황 CEO 의회 청문회까지 번진 상태임", "y": 0.3, "align": "left"},
+    {"text": "상무부의 수출 감독이 제대로 됐는지가 이번 청문회 쟁점이었음", "y": 0.5, "align": "right"},
+    {"text": "기소 소식이 나오면 엔비디아·반도체주 흔들릴 수 있어서 지켜봐야 함 ㄷㄷ", "y": 0.68, "align": "left"}
+   ]},
+  {"kind": "diagram", "head": "그래서 지금 상황은 이거임",
+   "center": {"label": "기소 예고", "sub": "러트닉 청문회 발언"},
+   "left": {"label": "상무장관", "sub": "곧 기소될 것"},
+   "right": {"label": "의원들", "sub": "수출통제 부실 추궁"},
+   "bottom": [[["기소 예고", "hl"], [" + ", "w"], ["감독 책임 공방", "hl"]], [["이 두 개만 보면 됨", "w"]]],
+   "note": "※ 정보 제공 목적이며 투자 권유가 아닙니다. 출처: 연합뉴스·이데일리·중앙일보"}
+ ]
+}
