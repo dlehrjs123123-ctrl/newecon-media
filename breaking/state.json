@@ -1,5 +1,5 @@
 {
- "last_check_kst": "2026-12-18 04:05",
+ "last_check_kst": "2026-12-18 10:05",
  "items": [
   {
    "id": "2026-12-08-0006",
@@ -318,6 +318,16 @@
    "folder": "breaking/2026-12-18-0005",
    "gmail_thread_id": "1a2848c5be278635",
    "status": "expired",
+   "permalinks": []
+  },
+  {
+   "id": "2026-12-18-1005",
+   "event": "4대 시중은행 모두 해킹 피해(우리은행 1만4175건 유출·SC제일 236명), 금융위 22일 5대 지주 소집, 다우데이타 급등",
+   "verification": "확인됨",
+   "created_kst": "2026-12-18 10:05",
+   "folder": "breaking/2026-12-18-1005",
+   "gmail_thread_id": "",
+   "status": "pending",
    "permalinks": []
   }
  ]
