@@ -1,0 +1,38 @@
+{
+ "type": "story",
+ "sec": 3.6,
+ "music": {"file": "music/library/bgm_05.mp3", "start": 20},
+ "slides": [
+  {"photo": "photos/library/construction_03.jpg", "dark": 0.45, "grad_from": 0.4, "tag": "속보",
+   "title": [[["농기계 1위 대동", "w"]], [["기업회생 ", "w"], ["신청했다", "hl"]], [["563억 증자도 철회", "w"]]],
+   "title_size": 80, "title_bottom": 0.92},
+  {"photo": "photos/library/construction_04.jpg", "dark": 0.55, "grad_from": 0.3,
+   "boxes": [
+    {"text": "Q. 뭐가 터졌는데?", "y": 0.11, "align": "left", "size": 44, "dark": true},
+    {"text": "농기계 업계 1위 대동이 서울회생법원에 회생절차 개시를 신청했다고 18일 밝힘 (연합뉴스 속보)", "y": 0.26, "align": "left"},
+    {"text": "창립 80년을 앞둔 회사임 (이투데이)", "y": 0.46, "align": "right"},
+    {"text": "앞서 추진하던 563억 원 규모 유상증자는 철회함 (블로터)", "y": 0.62, "align": "left"}
+   ]},
+  {"photo": "photos/library/meme_01.jpg", "dark": 0.5, "grad_from": 0.3,
+   "bubbles": [{"text": "이게 무슨\n일이야..", "x": 0.3, "y": 0.8, "tail": [1, 1]}],
+   "boxes": [
+    {"text": "Q. 왜 큰 일임?", "y": 0.11, "align": "left", "size": 44, "dark": true},
+    {"text": "연체가 나기 전에 '선제적 ARS(자율구조조정)'를 택했다는 보도임 (서울경제TV)", "y": 0.26, "align": "left"},
+    {"text": "M&A도 함께 추진한다고 함 (이투데이)", "y": 0.46, "align": "right"},
+    {"text": "구체적 부채 규모·향후 일정은 아직 확인 안 됨", "y": 0.62, "align": "left"}
+   ]},
+  {"photo": "photos/library/city_02.jpg", "dark": 0.55, "grad_from": 0.3,
+   "boxes": [
+    {"text": "Q. 주가는?", "y": 0.11, "align": "left", "size": 44, "dark": true},
+    {"text": "네이버 증권에 대동 거래정지로 표시됨 (14시 기준)", "y": 0.26, "align": "left"},
+    {"text": "아래는 정지 직전 시세(종가 3,790원)", "y": 0.46, "align": "right"}
+   ],
+   "stats": [{"label": "대동 (정지 직전)", "value": "-0.92%"}], "stats_y": 0.72},
+  {"kind": "diagram", "head": "결국 핵심은 법원 개시 결정과 M&A 진행",
+   "center": {"label": "대동 회생", "sub": ""},
+   "left": {"label": "회생 신청", "sub": "18일 서울회생법원"},
+   "right": {"label": "M&A 병행", "sub": "증자는 철회"},
+   "bottom": [[["법원 개시 여부", "hl"], [" + ", "w"], ["인수자 등장", "hl"]], [["이 두 개만 보면 됨", "w"]]],
+   "note": "※ 정보 제공 목적이며 투자 권유가 아닙니다. 출처: 연합뉴스·한경·이투데이 등"}
+ ]
+}

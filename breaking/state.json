@@ -1,5 +1,5 @@
 {
-  "last_check_kst": "2026-12-18 13:05",
+  "last_check_kst": "2026-12-18 14:05",
   "items": [
     {
       "id": "2026-12-08-0006",
@@ -332,6 +332,16 @@
         "https://www.instagram.com/p/DhEpD8oF0jq/",
         "https://www.instagram.com/reel/DhEpHF-hsOC/"
       ]
+    },
+    {
+      "id": "2026-12-18-1405",
+      "event": "농기계 1위 대동 서울회생법원에 회생절차 개시 신청, 563억 유상증자 철회",
+      "verification": "확인됨",
+      "created_kst": "2026-12-18 14:05",
+      "folder": "breaking/2026-12-18-1405",
+      "gmail_thread_id": "",
+      "status": "pending",
+      "permalinks": []
     }
   ]
 }
