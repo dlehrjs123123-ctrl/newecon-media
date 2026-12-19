@@ -1,0 +1,99 @@
+{
+ "type": "story",
+ "sec": 3.6,
+ "topic": "근로장려금 상반기분 12/17 지급(110만 가구·평균 49만 원) - 누가 받나, 35%·6월 정산, 2027년 소득분부터 기준 완화·최대 360만 원",
+ "format": "주말 금융 공부 (정부 지원금·세금)",
+ "why_chosen": "12/17 국세청 지급 이후 연합·뉴스1·헤럴드·매경('갑자기 통장에 49만원') 등 90건+ 보도, 매경 금융 피드 상위. 110만 가구 통장 직결 + '왜 돈 들어옴?' 호기심. 최근 8주 미다룸. 러너업: 청년미래적금 개편, 연말 예금금리 4%대, 비트코인 폭락 평가손실 538조.",
+ "music": {"file": "music/library/bgm_09.mp3", "start": 15},
+ "slides": [
+  {
+   "photo": "photos/library/money_01.jpg",
+   "focus": [0.4, 0.5],
+   "dark": 0.35,
+   "grad_from": 0.35,
+   "tag": "주말 금융 공부",
+   "title": [
+    [["갑자기 통장에", "w"]],
+    [["49만 원", "hl"], [" 들어옴?", "w"]],
+    [["110만 가구 받은 돈 정체", "w"]]
+   ],
+   "title_size": 80,
+   "title_bottom": 0.9
+  },
+  {
+   "photo": "photos/library/tax_07.jpg",
+   "dark": 0.55,
+   "grad_from": 0.3,
+   "boxes": [
+    {"text": "Q. 그 돈 정체가 뭔데?", "y": 0.11, "align": "left", "size": 44, "dark": true},
+    {"text": "국세청이 주는 '근로장려금'임", "y": 0.25, "align": "left"},
+    {"text": "일은 하는데 소득이 적은 가구에 주는 돈", "y": 0.38, "align": "right"},
+    {"text": "12/17에 상반기분이 한꺼번에 입금됨", "y": 0.51, "align": "left"},
+    {"text": "법정 기한(12/30)보다 2주 빨리 줌", "y": 0.64, "align": "right"}
+   ],
+   "stats": [
+    {"label": "받은 가구", "value": "110만"},
+    {"label": "가구당 평균", "value": "49만 원"}
+   ],
+   "stats_y": 0.84
+  },
+  {
+   "photo": "photos/library/pension_05.jpg",
+   "dark": 0.55,
+   "grad_from": 0.3,
+   "boxes": [
+    {"text": "Q. 누가 받는 건데?", "y": 0.11, "align": "left", "size": 44, "dark": true},
+    {"text": "연 소득 기준: 단독가구 2,200만 원 미만", "y": 0.25, "align": "left"},
+    {"text": "홑벌이 3,200만 · 맞벌이 4,400만 원 미만", "y": 0.38, "align": "right"},
+    {"text": "가구 재산 합계 2.4억 원 미만이어야 함", "y": 0.51, "align": "left"},
+    {"text": "재산 1.7억 원 이상이면 절반만 나옴", "y": 0.64, "align": "right"}
+   ],
+   "stats": [
+    {"label": "60대 이상 비중", "value": "54.5%"},
+    {"label": "단독가구 비중", "value": "66.4%"}
+   ],
+   "stats_y": 0.84
+  },
+  {
+   "photo": "photos/library/tax_02.jpg",
+   "dark": 0.6,
+   "grad_from": 0.3,
+   "boxes": [
+    {"text": "Q. 이게 끝임?", "y": 0.11, "align": "left", "size": 44, "dark": true},
+    {"text": "이번 돈은 1년 예상액의 35%만 먼저 준 것", "y": 0.25, "align": "left"},
+    {"text": "나머지는 내년 6월에 정산해서 줌", "y": 0.38, "align": "right"},
+    {"text": "하반기 소득 늘면 일부 토해낼 수도 있음", "y": 0.51, "align": "left"},
+    {"text": "내년 소득분부터 기준 완화·금액 인상 예정", "y": 0.64, "align": "right"}
+   ],
+   "stats": [
+    {"label": "맞벌이 최대(현재)", "value": "330만 원"},
+    {"label": "맞벌이 최대(2027년분)", "value": "360만 원"}
+   ],
+   "stats_y": 0.84
+  },
+  {
+   "photo": "photos/library/pension_04.jpg",
+   "dark": 0.55,
+   "grad_from": 0.3,
+   "boxes": [
+    {"text": "그래서 뭘 보면 됨?", "y": 0.11, "align": "left", "size": 44, "dark": true},
+    {"text": "1. 홈택스·손택스에서 지급 결과 조회", "y": 0.27, "align": "left"},
+    {"text": "2. 문의는 장려금 상담센터 1566-3636", "y": 0.43, "align": "right"},
+    {"text": "3. 근로 외 소득 있으면 내년 5월 정기신청", "y": 0.59, "align": "left"},
+    {"text": "4. '장려금 지급' 사칭 문자 링크는 누르지 말기", "y": 0.75, "align": "right"}
+   ]
+  },
+  {
+   "kind": "diagram",
+   "head": "결국 핵심은 이거",
+   "center": {"label": "근로장려금", "sub": ""},
+   "left": {"label": "소득·재산", "sub": "기준 미만이면 대상"},
+   "right": {"label": "6월 정산", "sub": "이번엔 35%만 지급"},
+   "bottom": [
+    [["소득 기준", "hl"], [" + ", "w"], ["6월 정산", "hl"]],
+    [["이 두 개만 보면 됨", "w"]]
+   ],
+   "note": "※ 정보 제공 목적이며 투자 권유가 아닙니다. 출처: 국세청, 연합뉴스, 헤럴드경제, 아시아경제"
+  }
+ ]
+}
