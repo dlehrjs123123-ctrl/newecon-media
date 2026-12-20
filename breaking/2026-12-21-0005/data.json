@@ -1,0 +1,36 @@
+{
+ "type": "story",
+ "sec": 3.6,
+ "music": {"file": "music/library/bgm_07.mp3", "start": 20},
+ "slides": [
+  {"photo": "photos/library/datacenter_02.jpg", "dark": 0.5, "grad_from": 0.4, "tag": "속보",
+   "title": [[["원전 운영사 한수원", "w"]], [["사이버공격에 ", "w"], ["뚫렸다", "hl"]], [["임직원 1만 7천명 정보 유출", "w"]]],
+   "title_size": 76, "title_bottom": 0.92},
+  {"photo": "photos/library/tech_04.jpg", "dark": 0.55, "grad_from": 0.3,
+   "boxes": [
+    {"text": "Q. 뭐가 터졌는데?", "y": 0.11, "align": "left", "size": 44, "dark": true},
+    {"text": "한국수력원자력이 사이버공격을 받아 전현직 임직원 약 1만 7천명 개인정보가 유출됨 (20일 공개)", "y": 0.26, "align": "left"},
+    {"text": "유출 항목은 이름·사번·소속부서 등. 협력업체 정보·주민번호·주소는 무사하다고 함", "y": 0.46, "align": "right"},
+    {"text": "전자조달 웹페이지의 인증 취약점으로 해커가 직원 정보를 조회함", "y": 0.64, "align": "left"}
+   ]},
+  {"photo": "photos/library/office_02.jpg", "dark": 0.55, "grad_from": 0.3,
+   "bubbles": [{"text": "원전은 안전하다는데..", "x": 0.3, "y": 0.8, "tail": [1, 1]}],
+   "boxes": [
+    {"text": "Q. 원전은 괜찮음?", "y": 0.11, "align": "left", "size": 44, "dark": true},
+    {"text": "한수원은 피해 시스템이 인터넷망에 있고 원전 제어망은 물리적으로 분리돼 해킹이 불가하다고 설명함", "y": 0.26, "align": "left"},
+    {"text": "2차 침투 가능성도 원천 차단했다고 밝힘 (한수원 설명 기준)", "y": 0.48, "align": "right"}
+   ]},
+  {"photo": "photos/library/datacenter_02.jpg", "dark": 0.55, "grad_from": 0.3,
+   "boxes": [
+    {"text": "Q. 언제 알았음?", "y": 0.11, "align": "left", "size": 44, "dark": true},
+    {"text": "유출은 12일 오전에 발생했고, 17일 저녁 정부 요청 긴급 보안점검 중에 확인됨", "y": 0.26, "align": "left"},
+    {"text": "한수원은 공격 IP 차단·관련 서비스 중단·기관 보고를 마쳤고 대외 서비스 전수조사를 추진 중", "y": 0.46, "align": "right"}
+   ]},
+  {"kind": "diagram", "head": "핵심은 직원 정보 유출 vs 원전 제어망은 무사",
+   "center": {"label": "한수원 해킹", "sub": ""},
+   "left": {"label": "유출", "sub": "임직원 1.7만명"},
+   "right": {"label": "한수원 주장", "sub": "제어망 분리"},
+   "bottom": [[["추가 피해 여부", "hl"], [" + ", "w"], ["전수조사 결과", "hl"]], [["이 두 개만 보면 됨", "w"]]],
+   "note": "※ 정보 제공 목적이며 투자 권유가 아닙니다. 출처: 연합뉴스·KBS·동아일보·한국일보 등"}
+ ]
+}

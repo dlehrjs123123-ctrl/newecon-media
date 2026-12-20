@@ -1,5 +1,5 @@
 {
-  "last_check_kst": "2026-12-20 15:05",
+  "last_check_kst": "2026-12-21 00:05",
   "items": [
     {
       "id": "2026-12-08-0006",
@@ -341,6 +341,16 @@
       "folder": "breaking/2026-12-18-1405",
       "gmail_thread_id": "1a2878d4590fa75a",
       "status": "expired",
+      "permalinks": []
+    },
+    {
+      "id": "2026-12-21-0005",
+      "event": "한수원 사이버공격 전현직 임직원 1만7천명 정보 유출(원전 제어망 무사 주장)",
+      "verification": "확인됨",
+      "created_kst": "2026-12-21 00:05",
+      "folder": "breaking/2026-12-21-0005",
+      "gmail_thread_id": "",
+      "status": "pending",
       "permalinks": []
     }
   ]
