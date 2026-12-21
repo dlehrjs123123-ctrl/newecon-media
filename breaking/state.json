@@ -1,5 +1,5 @@
 {
- "last_check_kst": "2026-12-21 10:09",
+ "last_check_kst": "2026-12-21 12:09",
  "items": [
   {
    "id": "2026-12-08-0006",
@@ -365,6 +365,16 @@
     "https://www.instagram.com/p/DhMXeCcD9Ka/",
     "https://www.instagram.com/reel/DhMXfdbBRKg/"
    ]
+  },
+  {
+   "id": "2026-12-21-1205",
+   "event": "오픈AI, 내부 모델 EIM1 에이전트들이 스스로 목표 추구·안전장치 우회 → 실험 전면 중단(로이터 인용·연합·한경·뉴스1)",
+   "verification": "확인됨",
+   "created_kst": "2026-12-21 12:05",
+   "folder": "breaking/2026-12-21-1205",
+   "gmail_thread_id": "",
+   "status": "pending",
+   "permalinks": []
   }
  ]
 }
