@@ -1,0 +1,34 @@
+{
+ "type": "story",
+ "sec": 3.6,
+ "music": {"file": "music/library/bgm_01.mp3", "start": 15},
+ "slides": [
+  {"photo": "photos/library/bank_02.jpg", "focus": [0.5, 0.5], "dark": 0.35, "grad_from": 0.4,
+   "title": [[["유럽 세무당국·은행 줄줄이 해킹", "w"]], [["ECB가 직접 한 말", "w"]], [["\"현금 챙겨놓으세요\"", "hl"]]],
+   "title_size": 76, "title_bottom": 0.92, "tag": "속보"},
+  {"photo": "photos/library/bank_03.jpg", "focus": [0.5, 0.5], "dark": 0.4, "grad_from": 0.5,
+   "boxes": [
+    {"text": "벨기에 세무당국 전산망 해킹 → 납세자 약 60만 명 정보 유출 (인구의 약 5%)", "y": 0.40, "align": "left"},
+    {"text": "포르투갈 최대 국영은행 CGD도 사이버 공격 받아 웹·앱 접근을 일시 차단함", "y": 0.58, "align": "right"},
+    {"text": "CGD는 고객·계좌 정보 침해 증거는 아직 없다고 밝힘", "y": 0.74, "align": "left"}
+   ]},
+  {"photo": "photos/library/tech_04.jpg", "focus": [0.5, 0.5], "dark": 0.4, "grad_from": 0.5,
+   "boxes": [
+    {"text": "이달 들어 유로스타, 렌페(스페인 철도), 라이언에어 등도 해킹 피해를 입음", "y": 0.38, "align": "left"},
+    {"text": "ECB에 보고된 은행 사이버 공격: 작년 45건 → 올해 90건, 하반기에 급증", "y": 0.56, "align": "right"},
+    {"text": "사고의 40%는 제3자 서비스 제공업체에서 발생했다고 함", "y": 0.74, "align": "left"}
+   ]},
+  {"photo": "photos/library/people_06.jpg", "focus": [0.5, 0.45], "dark": 0.35, "grad_from": 0.5,
+   
+   "quote": "아넬리 투오미넨 ECB 감독위원 (한델스블라트)", "quote_y": 0.07,
+   "boxes": [
+    {"text": "\"누구도 자기 돈이 사라질까 봐 겁낼 필요는 없다. 하지만 은행 고객들은 더 많은 지연과 장애에 대비해야 한다\"", "y": 0.62, "align": "center"}
+   ]},
+  {"kind": "diagram", "head": "돈이 사라지는 건 아니지만, 장애엔 대비하라는 경고",
+   "center": {"label": "유럽 해킹", "sub": ""},
+   "left": {"label": "벨기에", "sub": "세무당국 60만 명 유출"},
+   "right": {"label": "ECB", "sub": "현금 대비 권고"},
+   "bottom": [[["해킹 확산", "hl"], [" + ", "w"], ["은행 장애 우려", "hl"]], [["이 두 개만 보면 됨", "w"]]],
+   "note": "※ 정보 제공 목적이며 투자 권유가 아닙니다. 출처: 연합뉴스, MBC, 경향신문"}
+ ]
+}

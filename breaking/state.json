@@ -1,5 +1,5 @@
 {
- "last_check_kst": "2026-12-22 00:05",
+ "last_check_kst": "2026-12-22 01:05",
  "items": [
   {
    "id": "2026-12-08-0006",
@@ -378,6 +378,16 @@
     "https://www.instagram.com/p/DhMlK7_DLme/",
     "https://www.instagram.com/reel/DhMlOANhvtd/"
    ]
+  },
+  {
+   "id": "2026-12-22-0105",
+   "event": "유럽 세무당국·은행 연쇄 해킹, ECB '시스템 마비 대비 현금 챙겨라' 권고",
+   "verification": "확인됨",
+   "created_kst": "2026-12-22 01:05",
+   "folder": "breaking/2026-12-22-0105",
+   "gmail_thread_id": "",
+   "status": "pending",
+   "permalinks": []
   }
  ]
 }
