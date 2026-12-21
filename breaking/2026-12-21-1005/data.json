@@ -1,0 +1,183 @@
+{
+ "type": "story",
+ "sec": 3.6,
+ "music": {
+  "file": "music/library/bgm_04.mp3",
+  "start": 15
+ },
+ "slides": [
+  {
+   "photo": "photos/library/tech_03.jpg",
+   "dark": 0.5,
+   "grad_from": 0.4,
+   "tag": "속보",
+   "title": [
+    [
+     [
+      "보안 점검용이던",
+      "w"
+     ]
+    ],
+    [
+     [
+      "AI 해킹 도구가",
+      "w"
+     ]
+    ],
+    [
+     [
+      "해커 무기",
+      "hl"
+     ],
+     [
+      "로 돌변",
+      "w"
+     ]
+    ]
+   ],
+   "title_size": 78,
+   "title_bottom": 0.92
+  },
+  {
+   "photo": "photos/library/tech_04.jpg",
+   "dark": 0.55,
+   "grad_from": 0.3,
+   "boxes": [
+    {
+     "text": "Q. 뭔 일인데?",
+     "y": 0.11,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "WSJ 보도(20일, 현지시간): 보안 점검용 AI 도구 '아르텍스'가 해킹에 악용되고 있음",
+     "y": 0.3,
+     "align": "center"
+    },
+    {
+     "text": "LLM 기반 AI 에이전트가 취약점 탐색·침투 과정을 자동화하는 도구",
+     "y": 0.52,
+     "align": "left"
+    },
+    {
+     "text": "7월 깃허브에 공개된 뒤 악용 사례가 나옴",
+     "y": 0.72,
+     "align": "right",
+     "dark": true
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/city_04.jpg",
+   "dark": 0.5,
+   "grad_from": 0.3,
+   "boxes": [
+    {
+     "text": "피해 규모가 꽤 큼 ㄷㄷ",
+     "y": 0.1,
+     "align": "right",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "크라우드스트라이크 집계: 아르텍스 이용 공격으로 60개국 290여 곳이 피해",
+     "y": 0.3,
+     "align": "left"
+    },
+    {
+     "text": "AI 기반 해킹 사례가 7월 5건 → 11월 457건으로 급증했다고 함",
+     "y": 0.52,
+     "align": "center"
+    },
+    {
+     "text": "미국 주요 금융사 관련 업체들도 표적이 됐다는 보도",
+     "y": 0.72,
+     "align": "right",
+     "dark": true
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/people_06.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "dark": 0.4,
+   "grad_from": 0.4,
+   "bubbles": [
+    {
+     "text": "비밀번호\n바꿔야 하나..",
+     "x": 0.3,
+     "y": 0.17,
+     "tail": [
+      1,
+      1
+     ]
+    }
+   ],
+   "boxes": [
+    {
+     "text": "국내 증시 반응: 보안주가 일제히 급등함",
+     "y": 0.42,
+     "align": "center"
+    }
+   ],
+   "stats": [
+    {
+     "label": "안랩",
+     "value": "+12.9%"
+    },
+    {
+     "label": "드림시큐리티",
+     "value": "+18.8%"
+    },
+    {
+     "label": "코스피",
+     "value": "+0.2%"
+    }
+   ],
+   "stats_y": 0.62
+  },
+  {
+   "kind": "diagram",
+   "head": "결국 핵심은 AI 해킹 확산이 어디까지 번지느냐",
+   "center": {
+    "label": "아르텍스",
+    "sub": "AI 해킹 도구"
+   },
+   "left": {
+    "label": "290여 곳",
+    "sub": "60개국 피해(크라우드스트라이크)"
+   },
+   "right": {
+    "label": "보안주",
+    "sub": "안랩·드림시큐리티 급등"
+   },
+   "bottom": [
+    [
+     [
+      "추가 피해 소식",
+      "hl"
+     ],
+     [
+      " + ",
+      "w"
+     ],
+     [
+      "금융권 대응",
+      "hl"
+     ]
+    ],
+    [
+     [
+      "이 두 개만 보면 됨",
+      "w"
+     ]
+    ]
+   ],
+   "note": "※ 정보 제공 목적이며 투자 권유가 아닙니다. 출처: WSJ·연합뉴스 등"
+  }
+ ]
+}
