@@ -1,0 +1,174 @@
+{
+ "type": "story",
+ "sec": 3.6,
+ "music": {
+  "file": "music/library/bgm_08.mp3",
+  "start": 15
+ },
+ "slides": [
+  {
+   "photo": "photos/library/tech_04.jpg",
+   "dark": 0.25,
+   "grad_from": 0.4,
+   "tag": "단독보도",
+   "title": [
+    [
+     [
+      "한전 해킹 불똥이",
+      "w"
+     ]
+    ],
+    [
+     [
+      "군부대 도면",
+      "hl"
+     ],
+     [
+      "까지?",
+      "w"
+     ]
+    ],
+    [
+     [
+      "KBS 보도 나옴 ㄷㄷ",
+      "w"
+     ]
+    ]
+   ],
+   "title_size": 82,
+   "title_bottom": 0.92
+  },
+  {
+   "photo": "photos/library/office_02.jpg",
+   "dark": 0.5,
+   "boxes": [
+    {
+     "text": "Q. 무슨 일인데?",
+     "y": 0.11,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "지난달 한전 해킹 때 공군 군사시설의\n비공개 보안 자료도 털렸다고\nKBS가 22일 보도함",
+     "y": 0.29,
+     "align": "left"
+    },
+    {
+     "text": "KBS가 확인한 군사 자료만\n400여 건이라고 함",
+     "y": 0.56,
+     "align": "right"
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/datacenter_03.jpg",
+   "dark": 0.55,
+   "boxes": [
+    {
+     "text": "Q. 뭐가 나갔다는 거임?",
+     "y": 0.11,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "진주 공군교육사령부\n건물 배치도·전력 도면",
+     "y": 0.27,
+     "align": "left"
+    },
+    {
+     "text": "사천 제3훈련비행단\n주요 전력시설 도면",
+     "y": 0.45,
+     "align": "right"
+    },
+    {
+     "text": "강릉 18·충주 19전투비행단\n관련 비공개 자료",
+     "y": 0.63,
+     "align": "left"
+    },
+    {
+     "text": "모두 KBS 보도 기준임",
+     "y": 0.83,
+     "align": "center",
+     "size": 32,
+     "dark": true
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/people_07.jpg",
+   "dark": 0.55,
+   "boxes": [
+    {
+     "text": "Q. 반응은?",
+     "y": 0.11,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "공군본부: 한전에 강한 유감,\n대책 마련 촉구 (KBS에 밝힘)",
+     "y": 0.27,
+     "align": "left"
+    },
+    {
+     "text": "전문가: 해커가 군 시설에\n침투할 가능성이 높아졌다고 우려",
+     "y": 0.45,
+     "align": "right"
+    },
+    {
+     "text": "11/24 한전은 '해커가 주장한\n군·정부 입찰정보는 공개 자료'라 했었음",
+     "y": 0.64,
+     "align": "left"
+    },
+    {
+     "text": "이번 도면 보도에 대한 한전 입장은 확인 못함",
+     "y": 0.83,
+     "align": "center",
+     "size": 32,
+     "dark": true
+    }
+   ]
+  },
+  {
+   "kind": "diagram",
+   "head": "정리하면 이거임",
+   "center": {
+    "label": "한전 해킹",
+    "sub": ""
+   },
+   "left": {
+    "label": "400여 건",
+    "sub": "KBS 확인 자료"
+   },
+   "right": {
+    "label": "공군",
+    "sub": "시설 도면 포함"
+   },
+   "bottom": [
+    [
+     [
+      "한전 설명",
+      "hl"
+     ],
+     [
+      " + ",
+      "w"
+     ],
+     [
+      "당국 확인",
+      "hl"
+     ]
+    ],
+    [
+     [
+      "이 두 개만 보면 됨",
+      "w"
+     ]
+    ]
+   ],
+   "note": "※ 정보 제공 목적이며 투자 권유가 아닙니다. 출처: KBS(JTBC 인용)"
+  }
+ ]
+}
