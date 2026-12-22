@@ -1,0 +1,160 @@
+{
+ "type": "story",
+ "sec": 3.6,
+ "music": {
+  "file": "music/library/bgm_02.mp3",
+  "start": 18
+ },
+ "slides": [
+  {
+   "photo": "photos/library/chip_02.jpg",
+   "dark": 0.3,
+   "grad_from": 0.4,
+   "tag": "속보",
+   "title": [
+    [
+     [
+      "AI 대장 엔비디아",
+      "w"
+     ]
+    ],
+    [
+     [
+      "신용등급",
+      "w"
+     ],
+     [
+      "강등",
+      "hl"
+     ]
+    ],
+    [
+     [
+      "S&P가 내렸음 ㄷㄷ",
+      "w"
+     ]
+    ]
+   ],
+   "title_size": 82,
+   "title_bottom": 0.92
+  },
+  {
+   "photo": "photos/library/trader_03.jpg",
+   "dark": 0.55,
+   "boxes": [
+    {
+     "text": "Q. 무슨 일인데?",
+     "y": 0.11,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "S&P가 22일(현지) 엔비디아\n장기 신용등급을 AA → AA-로\n한 단계 내림",
+     "y": 0.29,
+     "align": "left"
+    },
+    {
+     "text": "전망도 '부정적'임\n= 추가 강등 가능성 열어둠",
+     "y": 0.56,
+     "align": "right"
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/office_04.jpg",
+   "dark": 0.62,
+   "boxes": [
+    {
+     "text": "Q. 왜 내렸는데?",
+     "y": 0.11,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "수출통제 위반 가능성과\n진행 중인 조사들이\n신용에 부담이라고 봄",
+     "y": 0.28,
+     "align": "left"
+    },
+    {
+     "text": "경영진 감독(지배구조)에도\n결함이 있다고 지적",
+     "y": 0.52,
+     "align": "right"
+    },
+    {
+     "text": "이사회 독립조사도\n아직 진행 중임",
+     "y": 0.7,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/trader_01.jpg",
+   "dark": 0.55,
+   "boxes": [
+    {
+     "text": "Q. 주가는?",
+     "y": 0.11,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "22일 장중 약 -4.9%\n(한국시간 23일 새벽 3시경)",
+     "y": 0.29,
+     "align": "left"
+    },
+    {
+     "text": "단, 美 의회의 수출통제법 통과로\n강등 전부터 이미 하락 중이었음",
+     "y": 0.49,
+     "align": "right"
+    },
+    {
+     "text": "S&P도 사업·재무 체력은\n여전히 탄탄하다고 평가함",
+     "y": 0.69,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "kind": "diagram",
+   "head": "정리하면 이거임",
+   "center": {
+    "label": "엔비디아",
+    "sub": ""
+   },
+   "left": {
+    "label": "수출통제",
+    "sub": "위반 가능성"
+   },
+   "right": {
+    "label": "지배구조",
+    "sub": "감독 결함 지적"
+   },
+   "bottom": [
+    [
+     [
+      "조사 결과",
+      "hl"
+     ],
+     [
+      " + ",
+      "w"
+     ],
+     [
+      "추가 강등",
+      "hl"
+     ]
+    ],
+    [
+     [
+      "이 두 개만 보면 됨",
+      "w"
+     ]
+    ]
+   ],
+   "note": "※ 정보 제공 목적이며 투자 권유가 아닙니다. 출처: 로이터·CNBC·뉴스1"
+  }
+ ]
+}
