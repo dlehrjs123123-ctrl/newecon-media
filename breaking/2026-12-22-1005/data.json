@@ -1,0 +1,30 @@
+{
+ "type": "story", "sec": 3.6,
+ "music": {"file": "music/library/bgm_07.mp3", "start": 15},
+ "slides": [
+  {"photo": "photos/library/chip_04.jpg", "dark": 0.3, "grad_from": 0.45,
+   "title": [[["美 의회, 대중 AI칩", "w"]], [["수출통제법 만장일치 통과", "w"]], [["코스피 ", "w"], ["삼전닉스 약세", "hl"]]],
+   "title_size": 76, "title_bottom": 0.92, "tag": "속보"},
+  {"photo": "photos/library/tech_05.jpg", "dark": 0.4, "grad_from": 0.5,
+   "boxes": [
+    {"text": "美 하원이 21일(현지시간) 중국 첨단 AI칩·기술 접근을 막는 수출통제 강화법을 331대 0으로 가결함", "y": 0.38, "align": "left"},
+    {"text": "→ 전날 상원도 통과, 트럼프 대통령 서명만 남음", "y": 0.56, "align": "right"},
+    {"text": "동맹국 장비 수출통제를 미국 수준으로 맞추는 '매치법'도 포함됨", "y": 0.72, "align": "left"}]},
+  {"photo": "photos/library/chip_06.jpg", "dark": 0.4, "grad_from": 0.5,
+   "boxes": [
+    {"text": "중국에 장비를 파는 한국 업체, 중국 공장 가진 삼성전자·SK하이닉스도 직간접 영향권 가능성", "y": 0.38, "align": "left"},
+    {"text": "업계에선 우려와 '반사이익' 관측이 엇갈리는 중", "y": 0.56, "align": "right"},
+    {"text": "필라델피아 반도체지수는 간밤 0.67% 하락 마감", "y": 0.72, "align": "left"}]},
+  {"photo": "photos/library/trader_03.jpg", "dark": 0.45, "grad_from": 0.5,
+   "bubbles": [{"text": "오늘 장\n쉽지 않네..", "x": 0.3, "y": 0.2, "tail": [1, 1]}],
+   "boxes": [
+    {"text": "22일 장중 코스피·코스닥 동반 하락, 외국인 13거래일 연속 순매도", "y": 0.44, "align": "left"}],
+   "stats": [{"label": "코스피", "value": "-1.81%"}, {"label": "삼성전자", "value": "-3.23%"}, {"label": "SK하이닉스", "value": "-4.01%"}],
+   "stats_y": 0.66},
+  {"kind": "diagram", "head": "아직 법안 영향은 해석이 엇갈림, 서명·시행안부터 확인",
+   "center": {"label": "수출통제법", "sub": ""},
+   "left": {"label": "하원 331:0", "sub": "상원 이어 통과"},
+   "right": {"label": "한국 반도체", "sub": "장중 약세"},
+   "bottom": [[["매치법", "hl"], [" + ", "w"], ["트럼프 서명", "hl"]], [["이 두 개만 보면 됨", "w"]]],
+   "note": "※ 정보 제공 목적이며 투자 권유가 아닙니다. 출처: 연합뉴스, 한국경제, 네이버 증권(10:06 기준)"}
+ ]}
