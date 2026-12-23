@@ -1,5 +1,5 @@
 {
- "last_check_kst": "2026-12-23 04:05",
+ "last_check_kst": "2026-12-23 10:05",
  "items": [
   {
    "id": "2026-12-08-0006",
@@ -435,6 +435,16 @@
    "created_kst": "2026-12-23 03:08",
    "folder": "breaking/2026-12-23-0305",
    "gmail_thread_id": "1a29ef05ddefcb46",
+   "status": "expired",
+   "permalinks": []
+  },
+  {
+   "id": "2026-12-23-1010",
+   "event": "정부 2차 공공기관 지방이전 발표: 수도권 174곳, 한국은행 세종행(시기 미정)·산은 등 서울 잔류",
+   "verification": "확인됨",
+   "created_kst": "2026-12-23 10:12",
+   "folder": "breaking/2026-12-23-1010",
+   "gmail_thread_id": "1a2a0718d99ec37d",
    "status": "pending",
    "permalinks": []
   }
