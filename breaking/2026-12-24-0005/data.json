@@ -1,0 +1,226 @@
+{
+ "type": "story",
+ "sec": 3.6,
+ "music": {
+  "file": "music/library/bgm_04.mp3",
+  "start": 15
+ },
+ "slides": [
+  {
+   "photo": "photos/library/construction_04.jpg",
+   "dark": 0.15,
+   "grad_from": 0.4,
+   "tag": "단독보도",
+   "title": [
+    [
+     [
+      "美 AI칩 막으니까",
+      "w"
+     ]
+    ],
+    [
+     [
+      "中 ",
+      "w"
+     ],
+     [
+      "희토류 금지",
+      "hl"
+     ],
+     [
+      "까지",
+      "w"
+     ]
+    ],
+    [
+     [
+      "검토 중이라는 보도",
+      "w"
+     ]
+    ]
+   ],
+   "title_size": 84,
+   "title_bottom": 0.91
+  },
+  {
+   "photo": "photos/library/energy_02.jpg",
+   "dark": 0.45,
+   "grad_from": 0.3,
+   "boxes": [
+    {
+     "text": "Q. 무슨 일인데?",
+     "y": 0.11,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "로이터 보도: 中이 희토류 수출을\n넓게 막는 방안을 검토 중 (소식통 2명)",
+     "y": 0.27,
+     "align": "left"
+    },
+    {
+     "text": "아예 수출 금지하는 안도\n선택지에 있다고 함 ㄷㄷ",
+     "y": 0.46,
+     "align": "right"
+    },
+    {
+     "text": "美 의회가 통과시킨 반도체 통제법에\n맞서는 보복 카드라는 얘기",
+     "y": 0.65,
+     "align": "left"
+    },
+    {
+     "text": "아직 결정 안 됨 · 대상도 확인 안 됨",
+     "y": 0.82,
+     "align": "center",
+     "dark": true
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/tech_04.jpg",
+   "dark": 0.55,
+   "grad_from": 0.3,
+   "boxes": [
+    {
+     "text": "Q. 왜 큰일임?",
+     "y": 0.11,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "희토류는 스마트폰·컴퓨터·무기에\n두루 들어가는 원료",
+     "y": 0.25,
+     "align": "left"
+    },
+    {
+     "text": "中 희토류가 든 외국산 반도체 장비까지\n통제할지도 검토 중 (로이터)",
+     "y": 0.45,
+     "align": "right"
+    },
+    {
+     "text": "자석 쪽은 사실상 中이 꽉 잡고 있음 (2024년 IEA)",
+     "y": 0.63,
+     "align": "left"
+    }
+   ],
+   "stats": [
+    {
+     "label": "中 비중 · 자석용 정제 희토류",
+     "value": "91%"
+    },
+    {
+     "label": "中 비중 · 고성능 영구자석",
+     "value": "94%"
+    }
+   ],
+   "stats_y": 0.74
+  },
+  {
+   "photo": "photos/library/city_04.jpg",
+   "dark": 0.5,
+   "grad_from": 0.3,
+   "quote": "\"대규모 무역전쟁을 촉발할 가능성이 크다\" — 트럼프 대통령 (WSJ에 보낸 문자)",
+   "quote_y": 0.1,
+   "boxes": [
+    {
+     "text": "트럼프는 이 법안에 부정적\n서명할지 거부할지는 아직 안 밝힘",
+     "y": 0.42,
+     "align": "left"
+    },
+    {
+     "text": "中 상무부는 22일 \"반드시 단호히\n조치하고 반격할 것\" 경고",
+     "y": 0.6,
+     "align": "right"
+    },
+    {
+     "text": "中 희토류 통제 유예는 1월 10일 만료\n미·중이 연장 논의 중 (로이터)",
+     "y": 0.78,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/trader_02.jpg",
+   "dark": 0.45,
+   "grad_from": 0.3,
+   "boxes": [
+    {
+     "text": "Q. 국내 증시는?",
+     "y": 0.11,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "23일 中 보복 우려에\n희토류 테마주가 먼저 급등함",
+     "y": 0.27,
+     "align": "left"
+    },
+    {
+     "text": "유니온머티리얼·LS에코에너지·유니온\n상한가로 마감",
+     "y": 0.46,
+     "align": "right"
+    },
+    {
+     "text": "실화냐 ㄷㄷ",
+     "y": 0.62,
+     "align": "left",
+     "size": 46,
+     "dark": true
+    }
+   ],
+   "stats": [
+    {
+     "label": "고려아연",
+     "value": "+9.18%"
+    },
+    {
+     "label": "코스피",
+     "value": "+0.97%"
+    }
+   ],
+   "stats_y": 0.73
+  },
+  {
+   "kind": "diagram",
+   "head": "결국 핵심은 이거",
+   "center": {
+    "label": "희토류",
+    "sub": ""
+   },
+   "left": {
+    "label": "美 법안",
+    "sub": "의회 통과 · 서명 미정"
+   },
+   "right": {
+    "label": "中 대응",
+    "sub": "검토 중 (미결정)"
+   },
+   "bottom": [
+    [
+     [
+      "트럼프 서명 여부",
+      "hl"
+     ],
+     [
+      " + ",
+      "w"
+     ],
+     [
+      "1월 10일",
+      "hl"
+     ]
+    ],
+    [
+     [
+      "이 두 개만 보면 됨",
+      "w"
+     ]
+    ]
+   ],
+   "note": "※ 정보 제공 목적이며 투자 권유가 아닙니다. 출처: 로이터, WSJ, 연합뉴스"
+  }
+ ]
+}
