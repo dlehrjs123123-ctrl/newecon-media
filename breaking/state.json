@@ -1,5 +1,5 @@
 {
- "last_check_kst": "2026-12-23 15:05",
+ "last_check_kst": "2026-12-24 00:05",
  "items": [
   {
    "id": "2026-12-08-0006",
@@ -446,6 +446,16 @@
    "folder": "breaking/2026-12-23-1010",
    "gmail_thread_id": "1a2a0718d99ec37d",
    "status": "expired",
+   "permalinks": []
+  },
+  {
+   "id": "2026-12-24-0005",
+   "event": "中, 美 AI칩 통제법 보복으로 희토류 수출 금지 포함 제한 검토(로이터), 트럼프 '무역전쟁 촉발' 발언",
+   "verification": "단독보도",
+   "created_kst": "2026-12-24 00:09",
+   "folder": "breaking/2026-12-24-0005",
+   "gmail_thread_id": "1a2a372e7b87ae4b",
+   "status": "pending",
    "permalinks": []
   }
  ]
