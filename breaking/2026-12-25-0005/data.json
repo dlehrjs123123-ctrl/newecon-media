@@ -1,0 +1,187 @@
+{
+ "type": "story",
+ "sec": 3.6,
+ "music": {
+  "file": "music/library/bgm_07.mp3",
+  "start": 25
+ },
+ "slides": [
+  {
+   "photo": "photos/library/korea_01.jpg",
+   "dark": 0.3,
+   "grad_from": 0.4,
+   "tag": "속보",
+   "title": [
+    [
+     [
+      "국민연금",
+      "w"
+     ]
+    ],
+    [
+     [
+      "국내주식 범위",
+      "hl"
+     ]
+    ],
+    [
+     [
+      "다시 좁힌다",
+      "w"
+     ]
+    ]
+   ],
+   "title_size": 94,
+   "title_bottom": 0.91
+  },
+  {
+   "photo": "photos/library/korea_03.jpg",
+   "dark": 0.55,
+   "grad_from": 0.3,
+   "boxes": [
+    {
+     "text": "Q. 무슨 일인데?",
+     "y": 0.11,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "24일 국민연금 기금운용위원회가\n국내주식 투자 허용범위를 줄이기로 함",
+     "y": 0.28,
+     "align": "left"
+    },
+    {
+     "text": "내년 1월부터 전략적 허용범위가\n목표 비중의 ±4%p가 됨",
+     "y": 0.47,
+     "align": "right"
+    },
+    {
+     "text": "5월에 한시적으로 넓혔던 조치를\n이번에 끝내는 것",
+     "y": 0.66,
+     "align": "left"
+    },
+    {
+     "text": "넓혔던 폭은 ±6%p였다고 함 (한경)",
+     "y": 0.83,
+     "align": "center",
+     "dark": true
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/trader_02.jpg",
+   "dark": 0.62,
+   "grad_from": 0.3,
+   "boxes": [
+    {
+     "text": "Q. 숫자로 보면?",
+     "y": 0.11,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "목표 20.8%에 4%p를 더해\n내년 전략적 상한은 24.8%",
+     "y": 0.28,
+     "align": "left"
+    },
+    {
+     "text": "전술적 범위 ±2%p까지 합치면\n28.8% → 26.8%로 낮아짐 (한경)",
+     "y": 0.66,
+     "align": "right"
+    },
+    {
+     "text": "18일 추산 비중 20.8%는\n새 상한보다 아래임",
+     "y": 0.83,
+     "align": "center"
+    }
+   ],
+   "stats": [
+    {
+     "label": "목표 비중",
+     "value": "20.8%"
+    },
+    {
+     "label": "전략적 상한",
+     "value": "24.8%"
+    },
+    {
+     "label": "18일 추산",
+     "value": "20.8%"
+    }
+   ],
+   "stats_y": 0.45
+  },
+  {
+   "photo": "photos/library/money_01.jpg",
+   "dark": 0.62,
+   "grad_from": 0.3,
+   "boxes": [
+    {
+     "text": "Q. 증시에는?",
+     "y": 0.11,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "한도가 좁아져서, 주가가 오를 때\n안 팔고 버틸 여지가 줄어듦",
+     "y": 0.28,
+     "align": "left"
+    },
+    {
+     "text": "증시가 반등하면 비중 조정 매도 압력이\n커질 수 있다는 관측 (매경)",
+     "y": 0.47,
+     "align": "right"
+    },
+    {
+     "text": "국내주식 평가액은 6월 말 543.2조 →\n9월 말 435.2조 (한경)",
+     "y": 0.66,
+     "align": "left"
+    },
+    {
+     "text": "환헤지 조치는 내년 말까지 연장",
+     "y": 0.83,
+     "align": "center",
+     "dark": true
+    }
+   ]
+  },
+  {
+   "kind": "diagram",
+   "head": "결국 핵심은 이거",
+   "center": {
+    "label": "±4%p",
+    "sub": ""
+   },
+   "left": {
+    "label": "상한",
+    "sub": "24.8%"
+   },
+   "right": {
+    "label": "환헤지",
+    "sub": "1년 더 연장"
+   },
+   "bottom": [
+    [
+     [
+      "지금 상한을 넘진 않았지만",
+      "w"
+     ]
+    ],
+    [
+     [
+      "반등 땐 ",
+      "w"
+     ],
+     [
+      "매물 가능성",
+      "hl"
+     ]
+    ]
+   ],
+   "note": "※ 정보 제공 목적이며 투자 권유가 아닙니다. 출처: 연합뉴스, 한국경제, 매일경제"
+  }
+ ]
+}
