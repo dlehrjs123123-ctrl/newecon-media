@@ -1,0 +1,171 @@
+{
+ "type": "story",
+ "sec": 3.6,
+ "music": {
+  "file": "music/library/bgm_06.mp3",
+  "start": 12
+ },
+ "slides": [
+  {
+   "photo": "photos/library/port_06.jpg",
+   "dark": 0.15,
+   "grad_from": 0.4,
+   "tag": "속보",
+   "title": [
+    [
+     [
+      "미·중 관세 휴전",
+      "w"
+     ]
+    ],
+    [
+     [
+      "6개월 연장",
+      "hl"
+     ]
+    ],
+    [
+     [
+      "내년 7월 10일까지",
+      "w"
+     ]
+    ]
+   ],
+   "title_size": 90,
+   "title_bottom": 0.91
+  },
+  {
+   "photo": "photos/library/port_04.jpg",
+   "dark": 0.45,
+   "grad_from": 0.3,
+   "boxes": [
+    {
+     "text": "Q. 무슨 일인데?",
+     "y": 0.11,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "美 재무장관·무역대표부(USTR) 대표가\n23일(현지) 공동성명으로 발표함",
+     "y": 0.27,
+     "align": "left"
+    },
+    {
+     "text": "中과 '부산 합의'를\n2027년 7월 10일까지 늘리기로 함",
+     "y": 0.46,
+     "align": "right"
+    },
+    {
+     "text": "원래는 1월 10일에 끝날 예정이었음",
+     "y": 0.65,
+     "align": "left"
+    },
+    {
+     "text": "관세 전쟁 다시 터지는 건 일단 미룬 셈",
+     "y": 0.8,
+     "align": "center",
+     "dark": true
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/chip_02.jpg",
+   "dark": 0.55,
+   "grad_from": 0.3,
+   "quote": "\"추가 긴장 고조를 피할 것\" — 트럼프",
+   "quote_y": 0.1,
+   "boxes": [
+    {
+     "text": "근데 성명에 관세·수출통제\n세부 조치는 안 담김",
+     "y": 0.34,
+     "align": "left"
+    },
+    {
+     "text": "中 정부의 공식 확인은\n아직 안 나옴 (오전 보도 기준)",
+     "y": 0.53,
+     "align": "right"
+    },
+    {
+     "text": "美 의회를 통과한 AI칩 수출통제법도 남음\n트럼프는 1월 1일까지 결정해야 함",
+     "y": 0.72,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/trader_03.jpg",
+   "dark": 0.55,
+   "grad_from": 0.3,
+   "boxes": [
+    {
+     "text": "Q. 시장 반응은?",
+     "y": 0.11,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "23일(현지) 뉴욕증시 3대 지수 반등\n반도체주가 특히 강했음",
+     "y": 0.25,
+     "align": "left"
+    },
+    {
+     "text": "24일 코스피는 +1.34%로 출발했다가\n10시 6분엔 +0.32%로 상승폭 줄음",
+     "y": 0.66,
+     "align": "right"
+    }
+   ],
+   "stats": [
+    {
+     "label": "나스닥",
+     "value": "+1.14%"
+    },
+    {
+     "label": "필라델피아 반도체",
+     "value": "+1.75%"
+    },
+    {
+     "label": "엔비디아",
+     "value": "+4.36%"
+    }
+   ],
+   "stats_y": 0.47
+  },
+  {
+   "kind": "diagram",
+   "head": "결국 핵심은 이거",
+   "center": {
+    "label": "휴전",
+    "sub": ""
+   },
+   "left": {
+    "label": "관세",
+    "sub": "7월 10일까지 연장"
+   },
+   "right": {
+    "label": "AI칩법",
+    "sub": "서명 여부 미정"
+   },
+   "bottom": [
+    [
+     [
+      "시간은 벌었는데",
+      "w"
+     ]
+    ],
+    [
+     [
+      "다음 고비는 ",
+      "w"
+     ],
+     [
+      "반도체 법안",
+      "hl"
+     ]
+    ]
+   ],
+   "note": "※ 정보 제공 목적이며 투자 권유가 아닙니다. 출처: 연합뉴스, 블룸버그(이투데이 인용), 디지털데일리"
+  }
+ ]
+}
