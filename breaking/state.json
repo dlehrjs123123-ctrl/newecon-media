@@ -1,5 +1,5 @@
 {
- "last_check_kst": "2026-12-24 04:05",
+ "last_check_kst": "2026-12-24 10:05",
  "items": [
   {
    "id": "2026-12-08-0006",
@@ -461,6 +461,19 @@
     "https://www.instagram.com/reel/DhS695wBdjG/"
    ],
    "approved_by": "owner 승인 in session chat"
+  },
+  {
+   "id": "2026-12-24-1005",
+   "event": "미·중 무역휴전 6개월 연장(2027-07-10까지), 베선트·그리어 공동성명",
+   "verification": "확인됨",
+   "created_kst": "2026-12-24 10:12",
+   "folder": "breaking/2026-12-24-1005",
+   "gmail_thread_id": "1a2a599833b08228",
+   "status": "posted",
+   "permalinks": [
+    "https://www.instagram.com/p/DhT_PWuj7bZ/",
+    "https://www.instagram.com/reel/DhT_U_lhiu1/"
+   ]
   }
  ]
 }
