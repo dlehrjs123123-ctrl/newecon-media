@@ -1,0 +1,212 @@
+{
+ "type": "story",
+ "sec": 3.6,
+ "music": {
+  "file": "music/library/bgm_05.mp3",
+  "start": 15
+ },
+ "slides": [
+  {
+   "photo": "photos/library/chip_09.jpg",
+   "dark": 0.2,
+   "grad_from": 0.4,
+   "tag": "속보",
+   "title": [
+    [
+     [
+      "거부권 말하던 트럼프",
+      "w"
+     ]
+    ],
+    [
+     [
+      "中 AI칩 통제법",
+      "w"
+     ]
+    ],
+    [
+     [
+      "서명하겠다",
+      "hl"
+     ]
+    ]
+   ],
+   "title_size": 86,
+   "title_bottom": 0.92
+  },
+  {
+   "photo": "photos/library/city_04.jpg",
+   "dark": 0.5,
+   "grad_from": 0.3,
+   "quote": "\"많은 문제를 일으킬 수 있는 법이라고 보지만 서명할 것\" — 트럼프 대통령 (NBC 인터뷰)",
+   "quote_y": 0.1,
+   "boxes": [
+    {
+     "text": "24일(현지시간) 거부권은\n행사하지 않겠다고 밝힘",
+     "y": 0.45,
+     "align": "left"
+    },
+    {
+     "text": "앞서 거부권 가능성을 내비쳤던 것과\n달라진 입장",
+     "y": 0.62,
+     "align": "right"
+    },
+    {
+     "text": "서명은 아직 · 서명해야 발효됨",
+     "y": 0.81,
+     "align": "center",
+     "dark": true
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/chip_07.jpg",
+   "dark": 0.55,
+   "grad_from": 0.3,
+   "boxes": [
+    {
+     "text": "Q. 무슨 법인데?",
+     "y": 0.11,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "엔비디아 블랙웰 같은 첨단 AI칩은\n중국 기업에 수출 허가 금지",
+     "y": 0.25,
+     "align": "left"
+    },
+    {
+     "text": "H200 같은 구형은 의회에 15일 전\n알려야 허가 가능 (ABC)",
+     "y": 0.43,
+     "align": "right"
+    },
+    {
+     "text": "동맹국의 반도체 장비 수출통제도\n미국 수준으로 넓힘",
+     "y": 0.61,
+     "align": "left"
+    },
+    {
+     "text": "상·하원 모두 반대 0표로 통과",
+     "y": 0.79,
+     "align": "right"
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/chip_02.jpg",
+   "dark": 0.5,
+   "grad_from": 0.3,
+   "boxes": [
+    {
+     "text": "Q. 그럼 바로 다 막힘?",
+     "y": 0.11,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "트럼프는 \"세부 사항의 상당 부분은\n대통령에게 달려 있다\"고 함",
+     "y": 0.27,
+     "align": "left"
+    },
+    {
+     "text": "시행 과정에서 재량을 쓰겠다는\n뜻으로 읽힌다는 관측 (연합)",
+     "y": 0.47,
+     "align": "right"
+    },
+    {
+     "text": "주미 中대사관은 \"단호한 조치로\n대응할 것\"이라고 경고",
+     "y": 0.67,
+     "align": "left"
+    },
+    {
+     "text": "중국 보복 카드는 뭐가 될까..",
+     "y": 0.84,
+     "align": "right",
+     "size": 40,
+     "dark": true
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/trader_04.jpg",
+   "dark": 0.5,
+   "grad_from": 0.3,
+   "boxes": [
+    {
+     "text": "Q. 시장 반응은?",
+     "y": 0.11,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "24일 뉴욕 증시는 올랐는데\n반도체지수는 내림",
+     "y": 0.26,
+     "align": "left"
+    },
+    {
+     "text": "한국경제: 장 막판 서명 공식화에\n반도체 업종이 하락으로 돌아섬",
+     "y": 0.44,
+     "align": "right"
+    },
+    {
+     "text": "국내 증시는 오늘 성탄절 휴장\n다음 거래일은 28일(월)",
+     "y": 0.62,
+     "align": "left"
+    }
+   ],
+   "stats": [
+    {
+     "label": "S&P500",
+     "value": "+0.71%"
+    },
+    {
+     "label": "필라델피아 반도체",
+     "value": "-0.89%"
+    }
+   ],
+   "stats_y": 0.78
+  },
+  {
+   "kind": "diagram",
+   "head": "결국 핵심은 이거",
+   "center": {
+    "label": "통제법",
+    "sub": ""
+   },
+   "left": {
+    "label": "트럼프",
+    "sub": "서명하겠다 · 아직 전"
+   },
+   "right": {
+    "label": "중국",
+    "sub": "단호 대응 경고"
+   },
+   "bottom": [
+    [
+     [
+      "실제 서명",
+      "hl"
+     ],
+     [
+      " + ",
+      "w"
+     ],
+     [
+      "中 보복 수위",
+      "hl"
+     ]
+    ],
+    [
+     [
+      "이 두 개만 보면 됨",
+      "w"
+     ]
+    ]
+   ],
+   "note": "※ 정보 제공 목적이며 투자 권유가 아닙니다. 출처: 연합뉴스, NBC, ABC, 한국경제, Yahoo Finance"
+  }
+ ]
+}
