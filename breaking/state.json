@@ -1,5 +1,5 @@
 {
- "last_check_kst": "2026-12-26 01:05",
+ "last_check_kst": "2026-12-26 02:05",
  "items": [
   {
    "id": "2026-12-08-0006",
@@ -538,6 +538,19 @@
    "permalinks": [
     "https://www.instagram.com/p/DhYEHHkGpv_/",
     "https://www.instagram.com/reel/DhYENaRhSGd/"
+   ]
+  },
+  {
+   "id": "2026-12-26-0205",
+   "event": "美 코인베이스 입금 처리 버그 악용, 회사 자금 탈취(금액 미공개, 외부 추산 8000만~8600만 달러), 고객 자금 영향 없다고 발표",
+   "verification": "확인됨",
+   "created_kst": "2026-12-26 02:05",
+   "folder": "breaking/2026-12-26-0205",
+   "gmail_thread_id": "1a2ae2ed2f5a1d3b",
+   "status": "posted",
+   "permalinks": [
+    "https://www.instagram.com/p/DhYR_K4HsYA/",
+    "https://www.instagram.com/reel/DhYR_59h3Ur/"
    ]
   }
  ]
