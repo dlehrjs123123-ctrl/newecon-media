@@ -1,0 +1,186 @@
+{
+ "type": "story",
+ "sec": 3.6,
+ "music": {
+  "file": "music/library/bgm_03.mp3",
+  "start": 18
+ },
+ "slides": [
+  {
+   "photo": "photos/library/datacenter_07.jpg",
+   "dark": 0.4,
+   "grad_from": 0.35,
+   "tag": "속보",
+   "title": [
+    [
+     [
+      "네이버클라우드",
+      "w"
+     ]
+    ],
+    [
+     [
+      "해킹",
+      "hl"
+     ],
+     [
+      " 확인",
+      "w"
+     ]
+    ],
+    [
+     [
+      "관리자 정보 유출",
+      "w"
+     ]
+    ]
+   ],
+   "title_size": 94,
+   "title_bottom": 0.91
+  },
+  {
+   "photo": "photos/library/datacenter_06.jpg",
+   "dark": 0.62,
+   "grad_from": 0.3,
+   "boxes": [
+    {
+     "text": "Q. 무슨 일인데?",
+     "y": 0.11,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "공공기관용 클라우드의\n'NKS' 서비스에서 침해사고",
+     "y": 0.28,
+     "align": "left"
+    },
+    {
+     "text": "NKS = 여러 서버의 앱 실행을\n관리해 주는 쿠버네티스 서비스",
+     "y": 0.47,
+     "align": "right"
+    },
+    {
+     "text": "23일 외부의 비정상 접근 시도를\n인지하고 관계 기관에 신고",
+     "y": 0.66,
+     "align": "left"
+    },
+    {
+     "text": "25일 네이버클라우드 설명으로 확인",
+     "y": 0.84,
+     "align": "center",
+     "dark": true
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/datacenter_05.jpg",
+   "dark": 0.62,
+   "grad_from": 0.3,
+   "boxes": [
+    {
+     "text": "Q. 뭐가 새 나갔어?",
+     "y": 0.11,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "NKS 구성에 필요한\n관리자 계정 정보",
+     "y": 0.28,
+     "align": "left"
+    },
+    {
+     "text": "이메일 주소와\n전화번호 일부",
+     "y": 0.47,
+     "align": "right"
+    },
+    {
+     "text": "NKS를 쓰는 일부 고객사의\n관리자 계정에 한정",
+     "y": 0.66,
+     "align": "left"
+    },
+    {
+     "text": "회사 측: 해당 공공기관\n서비스 이용자 피해는 없었음",
+     "y": 0.83,
+     "align": "center",
+     "dark": true
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/datacenter_03.jpg",
+   "dark": 0.62,
+   "grad_from": 0.3,
+   "boxes": [
+    {
+     "text": "Q. 어떻게 대응해?",
+     "y": 0.11,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "사고 인지 즉시 외부 접근 차단,\n관리자 인증 수단 파기",
+     "y": 0.28,
+     "align": "left"
+    },
+    {
+     "text": "개인정보보호위원회·\n인터넷진흥원(KISA)에 신고",
+     "y": 0.47,
+     "align": "right"
+    },
+    {
+     "text": "원인·침해 경로·유출 규모는\n관계 기관과 조사 중",
+     "y": 0.66,
+     "align": "left"
+    },
+    {
+     "text": "유출 규모는 아직 안 나옴",
+     "y": 0.83,
+     "align": "center",
+     "dark": true
+    }
+   ]
+  },
+  {
+   "kind": "diagram",
+   "head": "결국 핵심은 이거",
+   "center": {
+    "label": "NKS",
+    "sub": ""
+   },
+   "left": {
+    "label": "유출",
+    "sub": "관리자 정보"
+   },
+   "right": {
+    "label": "대응",
+    "sub": "차단·조사"
+   },
+   "bottom": [
+    [
+     [
+      "일부 ",
+      "w"
+     ],
+     [
+      "고객사",
+      "hl"
+     ],
+     [
+      " 관리자 계정",
+      "w"
+     ]
+    ],
+    [
+     [
+      "정확한 규모는 조사 결과로",
+      "w"
+     ]
+    ]
+   ],
+   "note": "※ 정보 제공 목적이며 투자 권유가 아닙니다. 출처: 네이버클라우드 설명, 연합뉴스"
+  }
+ ]
+}
