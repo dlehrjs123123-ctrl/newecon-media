@@ -1,0 +1,178 @@
+{
+ "type": "story",
+ "sec": 3.6,
+ "music": {
+  "file": "music/library/bgm_01.mp3",
+  "start": 20
+ },
+ "slides": [
+  {
+   "photo": "photos/library/datacenter_04.jpg",
+   "dark": 0.4,
+   "grad_from": 0.35,
+   "tag": "속보",
+   "title": [
+    [
+     [
+      "세관신고 웹 해킹",
+      "w"
+     ]
+    ],
+    [
+     [
+      "86만명",
+      "hl"
+     ]
+    ],
+    [
+     [
+      "정보 유출 추정",
+      "w"
+     ]
+    ]
+   ],
+   "title_size": 94,
+   "title_bottom": 0.91
+  },
+  {
+   "photo": "photos/library/ai_06.jpg",
+   "dark": 0.58,
+   "grad_from": 0.3,
+   "boxes": [
+    {
+     "text": "Q. 무슨 일인데?",
+     "y": 0.11,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "여행자 휴대품 세관신고 웹에서\n비정상적인 접근이 확인됨",
+     "y": 0.28,
+     "align": "left"
+    },
+    {
+     "text": "관세청은 AI를 활용한\n해킹으로 판단함",
+     "y": 0.47,
+     "align": "right"
+    },
+    {
+     "text": "22일 확인 후 즉시 긴급 차단,\n25일 보도자료로 알림",
+     "y": 0.66,
+     "align": "left"
+    },
+    {
+     "text": "노출 추정 인원은 약 86만명",
+     "y": 0.84,
+     "align": "center",
+     "dark": true
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/people_07.jpg",
+   "dark": 0.62,
+   "grad_from": 0.3,
+   "boxes": [
+    {
+     "text": "Q. 뭐가 새 나갔어?",
+     "y": 0.11,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "성명, 생년월일",
+     "y": 0.28,
+     "align": "left"
+    },
+    {
+     "text": "여권번호 앞 3자리",
+     "y": 0.43,
+     "align": "right"
+    },
+    {
+     "text": "일부 세관신고 내역,\n동반 가족 수, 승무원 여부 등",
+     "y": 0.6,
+     "align": "left"
+    },
+    {
+     "text": "지금은 '추정' 단계.\n정확한 규모와 경위는 조사 중",
+     "y": 0.8,
+     "align": "center",
+     "dark": true
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/datacenter_02.jpg",
+   "dark": 0.62,
+   "grad_from": 0.3,
+   "boxes": [
+    {
+     "text": "Q. 어떻게 대응해?",
+     "y": 0.11,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "유출이 의심되는 사람 전원에게\n안내문을 보낼 예정",
+     "y": 0.28,
+     "align": "left"
+    },
+    {
+     "text": "국정원·인터넷진흥원(KISA)에\n합동 시스템 점검 요청",
+     "y": 0.47,
+     "align": "right"
+    },
+    {
+     "text": "긴급대응팀 구성,\n보안 모니터링 강화",
+     "y": 0.66,
+     "align": "left"
+    },
+    {
+     "text": "관세청: \"심려를 끼쳐 드린 점 사과드리며\n재발 방지를 위해 전력을 다하겠다\"",
+     "y": 0.83,
+     "align": "center",
+     "dark": true
+    }
+   ]
+  },
+  {
+   "kind": "diagram",
+   "head": "결국 핵심은 이거",
+   "center": {
+    "label": "86만명",
+    "sub": ""
+   },
+   "left": {
+    "label": "노출 추정",
+    "sub": "이름·생일 등"
+   },
+   "right": {
+    "label": "관세청",
+    "sub": "차단 후 조사 중"
+   },
+   "bottom": [
+    [
+     [
+      "안내문 받는지 ",
+      "w"
+     ],
+     [
+      "확인",
+      "hl"
+     ]
+    ],
+    [
+     [
+      "정확한 규모는 조사 결과로",
+      "w"
+     ]
+    ]
+   ],
+   "note": "※ 정보 제공 목적이며 투자 권유가 아닙니다. 출처: 관세청 발표, 연합뉴스, 서울신문"
+  }
+ ]
+}
