@@ -1,5 +1,5 @@
 {
- "last_check_kst": "2026-12-25 15:05",
+ "last_check_kst": "2026-12-26 00:05",
  "items": [
   {
    "id": "2026-12-08-0006",
@@ -525,6 +525,19 @@
    "permalinks": [
     "https://www.instagram.com/p/DhXGYczDwZt/",
     "https://www.instagram.com/reel/DhXGb28Ne8G/"
+   ]
+  },
+  {
+   "id": "2026-12-26-0005",
+   "event": "네이버클라우드 공공기관용 클라우드(NKS) 해킹, 일부 고객사 관리자 이메일·전화번호 유출",
+   "verification": "확인됨",
+   "created_kst": "2026-12-26 00:05",
+   "folder": "breaking/2026-12-26-0005",
+   "gmail_thread_id": "1a2adc08c959ccb9",
+   "status": "posted",
+   "permalinks": [
+    "https://www.instagram.com/p/DhYEHHkGpv_/",
+    "https://www.instagram.com/reel/DhYENaRhSGd/"
    ]
   }
  ]
