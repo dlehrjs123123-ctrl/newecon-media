@@ -1,0 +1,182 @@
+{
+ "type": "story",
+ "sec": 3.6,
+ "music": {
+  "file": "music/library/bgm_09.mp3",
+  "start": 14
+ },
+ "slides": [
+  {
+   "photo": "photos/library/crypto_07.jpg",
+   "dark": 0.3,
+   "grad_from": 0.35,
+   "tag": "속보",
+   "title": [
+    [
+     [
+      "美 코인베이스",
+      "w"
+     ]
+    ],
+    [
+     [
+      "회사 자금 ",
+      "w"
+     ],
+     [
+      "탈취",
+      "hl"
+     ]
+    ],
+    [
+     [
+      "버그 악용당했다",
+      "w"
+     ]
+    ]
+   ],
+   "title_size": 94,
+   "title_bottom": 0.91
+  },
+  {
+   "photo": "photos/library/crypto_09.jpg",
+   "dark": 0.62,
+   "grad_from": 0.3,
+   "boxes": [
+    {
+     "text": "Q. 무슨 일인데?",
+     "y": 0.11,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "美 최대 가상자산 거래소\n코인베이스가 직접 밝힘",
+     "y": 0.28,
+     "align": "left"
+    },
+    {
+     "text": "25일(현지시간) 아침\n'입금 처리' 버그가 악용됨",
+     "y": 0.47,
+     "align": "right"
+    },
+    {
+     "text": "최고보안책임자(CSO):\n\"소액의 회사 자금이 탈취됐다\"",
+     "y": 0.66,
+     "align": "left"
+    },
+    {
+     "text": "회사는 정확한 금액을 안 밝힘",
+     "y": 0.83,
+     "align": "center",
+     "dark": true
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/crypto_06.jpg",
+   "dark": 0.66,
+   "grad_from": 0.3,
+   "boxes": [
+    {
+     "text": "Q. 얼마나 빠져나갔어?",
+     "y": 0.11,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "코인데스크 추산\n약 8000만 달러",
+     "y": 0.28,
+     "align": "left"
+    },
+    {
+     "text": "분석업체 룩온체인 추산\n약 8600만 달러",
+     "y": 0.47,
+     "align": "right"
+    },
+    {
+     "text": "주로 스테이블코인 USDC,\n일부 비트코인 연동 토큰(cbBTC)",
+     "y": 0.66,
+     "align": "left"
+    },
+    {
+     "text": "둘 다 외부 추산, 확정 수치 아님",
+     "y": 0.83,
+     "align": "center",
+     "dark": true
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/crypto_10.jpg",
+   "dark": 0.66,
+   "grad_from": 0.3,
+   "boxes": [
+    {
+     "text": "Q. 내 코인은 괜찮아?",
+     "y": 0.11,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "회사 측 설명:\n고객 자금에는 영향 없음",
+     "y": 0.28,
+     "align": "left"
+    },
+    {
+     "text": "회사 운영에도\n영향 없다고 밝힘",
+     "y": 0.47,
+     "align": "right"
+    },
+    {
+     "text": "버그는 패치 완료",
+     "y": 0.66,
+     "align": "left"
+    },
+    {
+     "text": "고객 영향 없음은 회사 측 발표 기준",
+     "y": 0.83,
+     "align": "center",
+     "dark": true
+    }
+   ]
+  },
+  {
+   "kind": "diagram",
+   "head": "결국 핵심은 이거",
+   "center": {
+    "label": "입금 버그",
+    "sub": ""
+   },
+   "left": {
+    "label": "피해",
+    "sub": "회사 자금"
+   },
+   "right": {
+    "label": "고객 자금",
+    "sub": "영향 없음"
+   },
+   "bottom": [
+    [
+     [
+      "금액은 ",
+      "w"
+     ],
+     [
+      "미공개",
+      "hl"
+     ]
+    ],
+    [
+     [
+      "8000만 달러대는 외부 추산",
+      "w"
+     ]
+    ]
+   ],
+   "note": "※ 정보 제공 목적이며 투자 권유가 아닙니다. 출처: 코인베이스 CSO 발표, 코인데스크, 룩온체인"
+  }
+ ]
+}
