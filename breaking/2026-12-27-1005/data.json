@@ -1,0 +1,36 @@
+{
+ "type": "story",
+ "sec": 3.6,
+ "music": {"file": "music/library/bgm_04.mp3", "start": 16},
+ "slides": [
+  {"photo": "photos/library/chip_09.jpg", "dark": 0.25, "grad_from": 0.35, "tag": "속보",
+   "title": [[["SK하이닉스", "w"]], [["차세대 ", "w"], ["HBM4E", "hl"]], [["양산 시작함", "w"]]],
+   "title_size": 94, "title_bottom": 0.91},
+  {"photo": "photos/library/chip_06.jpg", "dark": 0.66, "grad_from": 0.3, "boxes": [
+    {"text": "Q. 무슨 일인데?", "y": 0.11, "align": "left", "size": 44, "dark": true},
+    {"text": "27일 회사 공식 발표:\n7세대 HBM4E 개발 완료", "y": 0.28, "align": "left"},
+    {"text": "이번에 양산하는 건\n8단 32GB 제품", "y": 0.47, "align": "right"},
+    {"text": "8단 HBM4E 양산은\n반도체 업계 처음", "y": 0.66, "align": "left"},
+    {"text": "HBM = D램을 쌓아 만든 AI용 메모리", "y": 0.83, "align": "center", "dark": true}
+  ]},
+  {"photo": "photos/library/chip_07.jpg", "dark": 0.68, "grad_from": 0.3, "boxes": [
+    {"text": "Q. 뭐가 좋아졌어?", "y": 0.11, "align": "left", "size": 44, "dark": true},
+    {"text": "데이터 처리 속도\n핀당 16Gbps 이상", "y": 0.28, "align": "left"},
+    {"text": "전력 효율은 HBM4보다\n20% 이상 개선", "y": 0.47, "align": "right"},
+    {"text": "고객 수요가 8단에 몰려\n양산 시점을 앞당겼다고 함", "y": 0.66, "align": "left"},
+    {"text": "성능 수치는 회사 발표 기준", "y": 0.83, "align": "center", "dark": true}
+  ]},
+  {"photo": "photos/library/chip_02.jpg", "dark": 0.7, "grad_from": 0.3, "boxes": [
+    {"text": "Q. 삼성전자는?", "y": 0.11, "align": "left", "size": 44, "dark": true},
+    {"text": "5월에 HBM4E 샘플 먼저 공급\n양산은 내년 상반기 목표", "y": 0.27, "align": "left"},
+    {"text": "올 3분기 HBM 매출 점유율\n(카운터포인트리서치)", "y": 0.47, "align": "right"}
+  ],
+   "stats": [{"label": "SK하이닉스", "value": "44%"}, {"label": "삼성전자", "value": "35%"}], "stats_y": 0.67},
+  {"kind": "diagram", "head": "결국 핵심은 이거",
+   "center": {"label": "HBM4E", "sub": ""},
+   "left": {"label": "양산", "sub": "8단부터 시작"},
+   "right": {"label": "공급", "sub": "고객 일정 맞춰"},
+   "bottom": [[["HBM4E는 ", "w"], ["내년 승부처", "hl"]], [["SK·삼성 경쟁이 다시 뜨거워짐", "w"]]],
+   "note": "※ 정보 제공 목적이며 투자 권유가 아닙니다. 출처: SK하이닉스, 연합뉴스"}
+ ]
+}
