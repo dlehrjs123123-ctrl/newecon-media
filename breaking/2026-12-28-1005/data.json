@@ -1,0 +1,183 @@
+{
+ "type": "story",
+ "sec": 3.6,
+ "music": {
+  "file": "music/library/bgm_06.mp3",
+  "start": 12
+ },
+ "slides": [
+  {
+   "photo": "photos/library/chip_01.jpg",
+   "dark": 0.25,
+   "grad_from": 0.4,
+   "tag": "속보",
+   "title": [
+    [
+     [
+      "말 바꾼 트럼프",
+      "w"
+     ]
+    ],
+    [
+     [
+      "칩통제법 서명 안 함",
+      "w"
+     ]
+    ],
+    [
+     [
+      "그래도 발효는 허용",
+      "hl"
+     ]
+    ]
+   ],
+   "title_size": 84,
+   "title_bottom": 0.92
+  },
+  {
+   "photo": "photos/library/city_05.jpg",
+   "dark": 0.5,
+   "grad_from": 0.3,
+   "quote": "\"이 잘못된 법안이 진행되도록 허용하겠지만… 서명하지는 않을 것\" — 트럼프 대통령 (트루스소셜)",
+   "quote_y": 0.09,
+   "boxes": [
+    {
+     "text": "27일(현지시간) 발표\n사흘 전엔 \"서명하겠다\"고 했었음",
+     "y": 0.41,
+     "align": "left"
+    },
+    {
+     "text": "거부권도 안 쓰겠다는 취지로 해석됨\n(연합뉴스)",
+     "y": 0.6,
+     "align": "right"
+    },
+    {
+     "text": "1월 1일까지 그대로면\n서명 없이 법이 됨 (로이터)",
+     "y": 0.79,
+     "align": "center",
+     "dark": true
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/chip_08.jpg",
+   "dark": 0.55,
+   "grad_from": 0.3,
+   "boxes": [
+    {
+     "text": "Q. 왜 바꿈?",
+     "y": 0.11,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "트럼프 \"불필요한 법이고\n中과의 관계에 심각한 타격\"",
+     "y": 0.25,
+     "align": "left"
+    },
+    {
+     "text": "中의 美 농산물 대량 구매 계획이\n물거품 됐다고도 주장",
+     "y": 0.43,
+     "align": "right"
+    },
+    {
+     "text": "中 반발을 감안한 것으로 보임\n(연합뉴스)",
+     "y": 0.61,
+     "align": "left"
+    },
+    {
+     "text": "상·하원 만장일치 통과라\n거부권 써도 뒤집힐 가능성 (연합)",
+     "y": 0.79,
+     "align": "right"
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/port_02.jpg",
+   "dark": 0.55,
+   "grad_from": 0.3,
+   "boxes": [
+    {
+     "text": "Q. 국내 증시는?",
+     "y": 0.11,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "28일 장 초반 희토류 관련주 급등",
+     "y": 0.24,
+     "align": "left"
+    },
+    {
+     "text": "中이 희토류 제한으로\n맞불 놓을 거란 전망 (연합뉴스)",
+     "y": 0.37,
+     "align": "right"
+    },
+    {
+     "text": "LS에코에너지 +14.67%",
+     "y": 0.55,
+     "align": "left"
+    },
+    {
+     "text": "10시 6분 장중 기준",
+     "y": 0.87,
+     "align": "center",
+     "size": 34,
+     "dark": true
+    }
+   ],
+   "stats": [
+    {
+     "label": "코스피",
+     "value": "-0.29%"
+    },
+    {
+     "label": "삼성전자",
+     "value": "-0.65%"
+    },
+    {
+     "label": "SK하이닉스",
+     "value": "-1.10%"
+    }
+   ],
+   "stats_y": 0.68
+  },
+  {
+   "kind": "diagram",
+   "head": "결국 핵심은 이거",
+   "center": {
+    "label": "통제법",
+    "sub": ""
+   },
+   "left": {
+    "label": "트럼프",
+    "sub": "서명 X · 발효 허용"
+   },
+   "right": {
+    "label": "중국",
+    "sub": "단호 대응 예고"
+   },
+   "bottom": [
+    [
+     [
+      "법은 1월 발효 전망",
+      "hl"
+     ]
+    ],
+    [
+     [
+      "이제 볼 건 ",
+      "w"
+     ],
+     [
+      "中 보복 수위",
+      "hl"
+     ]
+    ]
+   ],
+   "note": "※ 정보 제공 목적이며 투자 권유가 아닙니다. 출처: 연합뉴스, BBC, 네이버 증권"
+  }
+ ]
+}
