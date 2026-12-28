@@ -1,0 +1,172 @@
+{
+ "type": "story",
+ "sec": 3.6,
+ "music": {
+  "file": "music/library/bgm_08.mp3",
+  "start": 14
+ },
+ "slides": [
+  {
+   "photo": "photos/library/money_07.jpg",
+   "dark": 0.25,
+   "grad_from": 0.4,
+   "tag": "속보",
+   "title": [
+    [
+     [
+      "트럼프 직격",
+      "w"
+     ]
+    ],
+    [
+     [
+      "\"中·러시아보다",
+      "w"
+     ]
+    ],
+    [
+     [
+      "연준이 위험한 적\"",
+      "hl"
+     ]
+    ]
+   ],
+   "title_size": 84,
+   "title_bottom": 0.92
+  },
+  {
+   "photo": "photos/library/city_04.jpg",
+   "dark": 0.5,
+   "grad_from": 0.3,
+   "quote": "\"중국도 러시아도 아닌 연준이 우리나라의 가장 크고 위험한 적\" — 트럼프 대통령 (트루스소셜)",
+   "quote_y": 0.09,
+   "boxes": [
+    {
+     "text": "27일(현지시간) 올린 글",
+     "y": 0.43,
+     "align": "left"
+    },
+    {
+     "text": "\"미국 금리는\n세계에서 가장 낮아야 함\"",
+     "y": 0.59,
+     "align": "right"
+    },
+    {
+     "text": "\"올릴 게 아니라\n내려야 함\"고도 주장",
+     "y": 0.79,
+     "align": "center",
+     "dark": true
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/bank_02.jpg",
+   "dark": 0.55,
+   "grad_from": 0.3,
+   "boxes": [
+    {
+     "text": "Q. 배경은?",
+     "y": 0.11,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "연준이 12월 9일\n기준금리를 또 올렸음",
+     "y": 0.25,
+     "align": "left"
+    },
+    {
+     "text": "올해 두 번째 인상 (AFP)",
+     "y": 0.43,
+     "align": "right"
+    },
+    {
+     "text": "워시 의장 \"물가가 아직\n너무 높다\"고 설명했음",
+     "y": 0.79,
+     "align": "left"
+    }
+   ],
+   "stats": [
+    {
+     "label": "美 기준금리",
+     "value": "4.00~4.25%"
+    },
+    {
+     "label": "11월 물가",
+     "value": "3.7%"
+    }
+   ],
+   "stats_y": 0.58
+  },
+  {
+   "photo": "photos/library/trader_02.jpg",
+   "dark": 0.55,
+   "grad_from": 0.3,
+   "boxes": [
+    {
+     "text": "Q. 뭐가 중요함?",
+     "y": 0.11,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "대통령이 중앙은행을\n'적'이라고 부른 것",
+     "y": 0.26,
+     "align": "left"
+    },
+    {
+     "text": "연준 독립성 논란이\n다시 커질 수 있는 대목",
+     "y": 0.45,
+     "align": "right"
+    },
+    {
+     "text": "워시 의장은 트럼프가\n직접 지명한 인물",
+     "y": 0.64,
+     "align": "left"
+    },
+    {
+     "text": "이번에도 워시 직접 공격은\n아직 자제 중 (AFP)",
+     "y": 0.82,
+     "align": "right"
+    }
+   ]
+  },
+  {
+   "kind": "diagram",
+   "head": "한 장 정리",
+   "center": {
+    "label": "금리",
+    "sub": ""
+   },
+   "left": {
+    "label": "트럼프",
+    "sub": "내려라"
+   },
+   "right": {
+    "label": "연준",
+    "sub": "물가 아직 높다"
+   },
+   "bottom": [
+    [
+     [
+      "백악관 vs 연준",
+      "hl"
+     ]
+    ],
+    [
+     [
+      "다음 금리 결정에 ",
+      "w"
+     ],
+     [
+      "시선 집중",
+      "hl"
+     ]
+    ]
+   ],
+   "note": "※ 정보 제공 목적이며 투자 권유가 아닙니다. 출처: CNBC, AFP"
+  }
+ ]
+}
