@@ -1,0 +1,43 @@
+{
+ "type": "story",
+ "sec": 3.6,
+ "music": {"file": "music/library/bgm_03.mp3", "start": 12},
+ "slides": [
+  {"photo": "photos/library/money_06.jpg", "dark": 0.35, "grad_from": 0.35, "tag": "속보",
+   "title": [[["美, 쿠바 공습","w"]],[["쿠바는","w"]],[["\"단교\" 선언","hl"]]],
+   "title_size": 92, "title_bottom": 0.92},
+  {"photo": "photos/library/city_05.jpg", "dark": 0.65, "grad_from": 0.2,
+   "quote": "\"우리의 쿠바 공격은 완전히 성공적이었음\" — 트럼프 대통령 (트루스소셜)", "quote_y": 0.09,
+   "boxes": [
+    {"text": "Q. 무슨 일?", "y": 0.31, "align": "left", "size": 44, "dark": true},
+    {"text": "28일(현지시간) 새벽\n아바나항 군사시설 타격", "y": 0.45, "align": "left"},
+    {"text": "F-35 투입,\n정밀유도폭탄 32발", "y": 0.62, "align": "right"},
+    {"text": "명분: 쿠바의 공격용\n드론·미사일 무력화", "y": 0.79, "align": "left"}
+   ]},
+  {"photo": "photos/library/city_06.jpg", "dark": 0.6, "grad_from": 0.2,
+   "boxes": [
+    {"text": "Q. 쿠바 반응은?", "y": 0.11, "align": "left", "size": 44, "dark": true},
+    {"text": "\"드론 위협은 거짓\"\n(디아스카넬 대통령)", "y": 0.26, "align": "left"},
+    {"text": "\"1명 부상\"\n\"확전 피하려 노력하겠음\"", "y": 0.45, "align": "right"},
+    {"text": "외교장관은\n美와 단교 선언", "y": 0.64, "align": "left"},
+    {"text": "트럼프 \"반격하면\n더 강하게 공격\" 경고", "y": 0.82, "align": "right", "dark": true}
+   ]},
+  {"photo": "photos/library/trader_04.jpg", "dark": 0.65, "grad_from": 0.2,
+   "boxes": [
+    {"text": "Q. 시장은?", "y": 0.1, "align": "left", "size": 44, "dark": true},
+    {"text": "원/달러, 28일 장중\n1,340원 돌파", "y": 0.23, "align": "left"},
+    {"text": "뉴욕증시 하락 출발\n(AI칩 통제법 우려도 겹침)", "y": 0.40, "align": "right"},
+    {"text": "국제유가는\n크게 안 움직였음", "y": 0.82, "align": "left"}
+   ],
+   "stats": [
+    {"label": "나스닥 (한국 00:08)", "value": "-0.87%"},
+    {"label": "S&P500 (한국 00:08)", "value": "-0.52%"}
+   ], "stats_y": 0.56},
+  {"kind": "diagram", "head": "한 장 정리",
+   "center": {"label": "공습", "sub": ""},
+   "left": {"label": "미국", "sub": "추가공격 계획 없음"},
+   "right": {"label": "쿠바", "sub": "단교 선언"},
+   "bottom": [[["관전 포인트는 ","w"],["보복·확전","hl"]],[["쿠바 대응에 ","w"],["시선 집중","hl"]]],
+   "note": "※ 정보 제공 목적이며 투자 권유가 아닙니다. 출처: 연합뉴스, 연합인포맥스, Yahoo Finance"}
+ ]
+}
