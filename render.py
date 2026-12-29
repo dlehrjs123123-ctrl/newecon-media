@@ -484,7 +484,7 @@ def render_all(D, H):
     ]
 
 
-def make_video(frames, out_mp4, sec=3.2, fade=0.5):
+def make_video(frames, out_mp4, sec=3.2, fade=0.6):
     tmp = os.path.dirname(out_mp4)
     paths = []
     for i, im in enumerate(frames):
@@ -501,7 +501,7 @@ def make_video(frames, out_mp4, sec=3.2, fade=0.5):
     offset = sec - fade
     for i in range(1, len(paths)):
         out = f"[v{i}]"
-        chain.append(f"{prev}[{i}:v]xfade=transition=slideleft:duration={fade}:offset={offset:.2f}{out}")
+        chain.append(f"{prev}[{i}:v]xfade=transition=fade:duration={fade}:offset={offset:.2f}{out}")
         prev = out
         offset += sec - fade
     chain.append(f"{prev}format=yuv420p[vout]")
