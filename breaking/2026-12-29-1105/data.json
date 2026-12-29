@@ -1,0 +1,42 @@
+{
+ "type": "story",
+ "sec": 3.6,
+ "music": {"file": "music/library/bgm_05.mp3", "start": 14},
+ "slides": [
+  {"photo": "photos/library/korea_02.jpg", "dark": 0.4, "grad_from": 0.3, "tag": "속보",
+   "title": [[["GTX D·E·F","hl"]],[["국가 철도계획","w"]],[["확정 눈앞","w"]]],
+   "title_size": 92, "title_bottom": 0.92},
+  {"photo": "photos/library/city_01.jpg", "dark": 0.68, "grad_from": 0.2,
+   "boxes": [
+    {"text": "Q. 무슨 일?", "y": 0.11, "align": "left", "size": 44, "dark": true},
+    {"text": "국토부가 10년짜리\n'제5차 국가철도망' 계획 발표", "y": 0.27, "align": "left"},
+    {"text": "30일 최종 확정·고시\n예정임", "y": 0.47, "align": "right", "dark": true}
+   ],
+   "stats": [
+    {"label": "총 투자 규모", "value": "230.5조"},
+    {"label": "신규 49개 사업", "value": "103.6조"}
+   ], "stats_y": 0.69},
+  {"photo": "photos/library/city_03.jpg", "dark": 0.72, "grad_from": 0.2,
+   "boxes": [
+    {"text": "Q. GTX는 어디로?", "y": 0.11, "align": "left", "size": 44, "dark": true},
+    {"text": "D: 인천공항·김포에서\n팔당·원주까지", "y": 0.26, "align": "left"},
+    {"text": "E: 인천공항에서\n남양주 덕소까지", "y": 0.45, "align": "right"},
+    {"text": "F: 고양·의정부·수원 등을\n잇는 순환선", "y": 0.64, "align": "left"},
+    {"text": "※ 노선은 12월 4일\n공개된 계획안 기준", "y": 0.83, "align": "right", "size": 34, "dark": true}
+   ]},
+  {"photo": "photos/library/construction_02.jpg", "dark": 0.72, "grad_from": 0.2,
+   "boxes": [
+    {"text": "Q. 또 뭐가 담겼어?", "y": 0.11, "align": "left", "size": 44, "dark": true},
+    {"text": "위례신사선 하남 연장\n2호선 신정지선 김포 연장", "y": 0.27, "align": "left"},
+    {"text": "수서~평택 고속선 2복선화\n의왕~천안 3복선화", "y": 0.47, "align": "right"},
+    {"text": "지방권 광역·간선 철도\n16개 사업에 22.2조", "y": 0.67, "align": "left"},
+    {"text": "단, 착공·개통까진\n남은 절차가 많음", "y": 0.84, "align": "right", "dark": true}
+   ]},
+  {"kind": "diagram", "head": "한 장 정리",
+   "center": {"label": "230.5조", "sub": ""},
+   "left": {"label": "수도권", "sub": "GTX D·E·F 등"},
+   "right": {"label": "지방", "sub": "광역·간선 철도"},
+   "bottom": [[["내 동네 노선보다","w"]],[["실제 ","w"],["착공 시점","hl"],["을 볼 것","w"]]],
+   "note": "※ 정보 제공 목적이며 투자 권유가 아닙니다. 출처: 연합뉴스, 세계일보, 시사저널"}
+ ]
+}
