@@ -1,0 +1,38 @@
+{
+ "type": "story",
+ "sec": 3.6,
+ "music": {"file": "music/library/bgm_09.mp3", "start": 16},
+ "slides": [
+  {"photo": "photos/library/datacenter_01.jpg", "dark": 0.4, "grad_from": 0.3, "tag": "속보",
+   "title": [[["구글 제미나이","hl"]],[["AI 모델 코드","w"]],[["해커가 빼감","w"]]],
+   "title_size": 92, "title_bottom": 0.92},
+  {"photo": "photos/library/datacenter_05.jpg", "dark": 0.72, "grad_from": 0.2,
+   "boxes": [
+    {"text": "Q. 무슨 일?", "y": 0.11, "align": "left", "size": 44, "dark": true},
+    {"text": "모회사 알파벳이 29일(현지)\n美 증권당국에 공시함", "y": 0.27, "align": "left"},
+    {"text": "12월 24~25일 누군가\n클라우드 시험 환경에 침입", "y": 0.47, "align": "right", "dark": true},
+    {"text": "직원 인증정보 관련\n취약점을 악용했다고 함", "y": 0.67, "align": "left"}
+   ]},
+  {"photo": "photos/library/ai_07.jpg", "dark": 0.72, "grad_from": 0.2,
+   "boxes": [
+    {"text": "Q. 뭐가 털렸어?", "y": 0.11, "align": "left", "size": 44, "dark": true},
+    {"text": "'제미나이 4 하이드로젠'과\n'제미나이 4 카본'의 코드", "y": 0.28, "align": "left"},
+    {"text": "둘 다 이미 공개된 모델임", "y": 0.48, "align": "right"},
+    {"text": "빼간 코드의 양은\n공개하지 않음", "y": 0.66, "align": "left", "dark": true}
+   ]},
+  {"photo": "photos/library/tech_02.jpg", "dark": 0.72, "grad_from": 0.2,
+   "boxes": [
+    {"text": "Q. 구글 설명은?", "y": 0.11, "align": "left", "size": 44, "dark": true},
+    {"text": "고객·이용자·학습 데이터\n접근 흔적은 없음", "y": 0.27, "align": "left"},
+    {"text": "미공개 차세대 모델도\n접근한 정황 없음", "y": 0.46, "align": "right"},
+    {"text": "접근은 차단했고 제품은 정상,\n수사기관과 협력 중", "y": 0.65, "align": "left"},
+    {"text": "AI 모델 코드를 빼가려는\n시도가 여러 번 있었다고도 밝힘", "y": 0.83, "align": "right", "dark": true, "size": 36}
+   ]},
+  {"kind": "diagram", "head": "한 장 정리",
+   "center": {"label": "제미나이", "sub": ""},
+   "left": {"label": "유출", "sub": "모델 2종 코드 일부"},
+   "right": {"label": "무사", "sub": "고객·학습 데이터"},
+   "bottom": [[["빅테크 AI 모델도","w"]],[["이제 ","w"],["해커의 표적","hl"],["이 됨","w"]]],
+   "note": "※ 정보 제공 목적이며 투자 권유가 아닙니다. 출처: 로이터, CNBC, BleepingComputer"}
+ ]
+}
