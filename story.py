@@ -291,6 +291,9 @@ def render(D, H):
     out = []
     for S in D["slides"]:
         out.append(slide_diagram(S, H) if S.get("kind") == "diagram" else slide_photo(S, H))
+    if D.get("outro", True):  # 모든 게시물·릴스 끝에 시그니처 장 ("outro": false 로 끔)
+        from outro import outro
+        out.append(outro(H))
     return out
 
 
