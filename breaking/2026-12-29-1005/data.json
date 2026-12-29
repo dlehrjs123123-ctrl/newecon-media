@@ -1,0 +1,42 @@
+{
+ "type": "story",
+ "sec": 3.6,
+ "music": {"file": "music/library/bgm_07.mp3", "start": 15},
+ "slides": [
+  {"photo": "photos/library/chip_05.jpg", "dark": 0.45, "grad_from": 0.3, "tag": "속보",
+   "title": [[["美, 中 D램 1위를","w"]],[["'군사기업' 명단서","w"]],[["제외","hl"]]],
+   "title_size": 88, "title_bottom": 0.92},
+  {"photo": "photos/library/chip_02.jpg", "dark": 0.68, "grad_from": 0.2,
+   "boxes": [
+    {"text": "Q. 무슨 일?", "y": 0.11, "align": "left", "size": 44, "dark": true},
+    {"text": "美 국방부가 中 창신메모리\n(CXMT)를 명단에서 뺌", "y": 0.27, "align": "left"},
+    {"text": "명단 이름은 '중국 군사기업'\n(국방수권법 1260H)", "y": 0.46, "align": "right"},
+    {"text": "이유: 반박 기회 없는 지정은\n안 된다는 8월 항소법원 판결", "y": 0.65, "align": "left"},
+    {"text": "단, 다른 근거가 있으면\n다시 올릴 수 있다고 명시", "y": 0.83, "align": "right", "dark": true}
+   ]},
+  {"photo": "photos/library/chip_04.jpg", "dark": 0.72, "grad_from": 0.2,
+   "boxes": [
+    {"text": "Q. 다 풀린 거야?", "y": 0.12, "align": "left", "size": 44, "dark": true},
+    {"text": "아님. 수출통제 같은\n다른 규제는 별개임", "y": 0.3, "align": "left"},
+    {"text": "美 연방기관의 CXMT 칩\n구매 금지는 그대로", "y": 0.5, "align": "right"},
+    {"text": "이 금지는\n2027년 12월 23일부터", "y": 0.69, "align": "left"}
+   ]},
+  {"photo": "photos/library/trader_02.jpg", "dark": 0.7, "grad_from": 0.2,
+   "boxes": [
+    {"text": "Q. 시장은?", "y": 0.1, "align": "left", "size": 44, "dark": true},
+    {"text": "삼성·SK의 D램 경쟁자라\n메모리주에 부담", "y": 0.25, "align": "left"},
+    {"text": "국내 29일 장 초반엔\n두 종목 모두 상승 중", "y": 0.66, "align": "left"},
+    {"text": "삼성전자 +0.67%\nSK하이닉스 +2.20% (10:07)", "y": 0.83, "align": "right"}
+   ],
+   "stats": [
+    {"label": "마이크론 (美 28일)", "value": "-1.8%"},
+    {"label": "SK하이닉스 ADR", "value": "-2.4%"}
+   ], "stats_y": 0.43},
+  {"kind": "diagram", "head": "한 장 정리",
+   "center": {"label": "명단 제외", "sub": ""},
+   "left": {"label": "풀린 것", "sub": "'군사기업' 딱지"},
+   "right": {"label": "남은 것", "sub": "조달 금지 등"},
+   "bottom": [[["관전 포인트는 ","w"],["CXMT의 추격","hl"]],[["그리고 ","w"],["재지정 여부","hl"]]],
+   "note": "※ 정보 제공 목적이며 투자 권유가 아닙니다. 출처: 로이터, 연합뉴스"}
+ ]
+}
