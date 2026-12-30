@@ -1,0 +1,45 @@
+{
+ "type": "story",
+ "sec": 3.6,
+ "music": {"file": "music/library/bgm_02.mp3", "start": 14},
+ "slides": [
+  {"photo": "photos/library/crypto_08.jpg", "dark": 0.4, "grad_from": 0.3, "tag": "속보",
+   "title": [[["네이버·두나무","hl"]],[["결합 ","w"],["불허","red"]],[["공정위가 막음","w"]]],
+   "title_size": 92, "title_bottom": 0.92},
+  {"photo": "photos/library/crypto_07.jpg", "dark": 0.6, "grad_from": 0.2,
+   "boxes": [
+    {"text": "Q. 무슨 일?", "y": 0.11, "align": "left", "size": 44, "dark": true},
+    {"text": "네이버파이낸셜이 두나무를\n주식교환으로 품으려 했음", "y": 0.27, "align": "left"},
+    {"text": "두나무는 국내 1위 거래소\n'업비트' 운영사", "y": 0.47, "align": "right", "dark": true},
+    {"text": "공정위가 30일\n결합 금지 결정을 내림", "y": 0.67, "align": "left"}
+   ]},
+  {"photo": "photos/library/shopping_03.jpg", "dark": 0.72, "grad_from": 0.2,
+   "boxes": [
+    {"text": "Q. 왜 막았어?", "y": 0.11, "align": "left", "size": 44, "dark": true},
+    {"text": "각 시장 1위끼리 합치면\n경쟁 제한 우려가 크다고 봄", "y": 0.27, "align": "left"},
+    {"text": "원화 스테이블코인 시장도\n선점할 수 있다고 판단", "y": 0.47, "align": "right", "dark": true}
+   ],
+   "stats": [{"label": "네이버 간편결제 점유율", "value": "59%"}, {"label": "업비트 거래소 점유율", "value": "70%"}],
+   "stats_y": 0.72},
+  {"photo": "photos/library/crypto_10.jpg", "dark": 0.68, "grad_from": 0.2,
+   "boxes": [
+    {"text": "Q. 회사 반응은?", "y": 0.11, "align": "left", "size": 44, "dark": true},
+    {"text": "네이버파이낸셜 관계자\n\"예상 못한 결과라 당황스럽다\"", "y": 0.28, "align": "left"},
+    {"text": "두나무와의 사업 협력은\n계속 추진하겠다고 함", "y": 0.48, "align": "right", "dark": true},
+    {"text": "\"모든 방안을 열어 놓고\n대응하겠다\"", "y": 0.68, "align": "left"}
+   ]},
+  {"photo": "photos/library/city_02.jpg", "dark": 0.7, "grad_from": 0.2,
+   "boxes": [
+    {"text": "Q. 이제 어떻게 돼?", "y": 0.11, "align": "left", "size": 44, "dark": true},
+    {"text": "공정위는 결합 없이 제휴나\n스테이블코인 참여는 가능하단 입장", "y": 0.28, "align": "left"},
+    {"text": "학계·업계선 시장이 생기기도\n전에 막는 건 과도하다는 비판도", "y": 0.49, "align": "right", "dark": true},
+    {"text": "2000년 이후 공정위의\n10번째 기업결합 금지임", "y": 0.70, "align": "left"}
+   ]},
+  {"kind": "diagram", "head": "한 장 정리",
+   "center": {"label": "공정위", "sub": ""},
+   "left": {"label": "불허", "sub": "네이버·두나무 결합"},
+   "right": {"label": "가능", "sub": "제휴·협업(공정위 설명)"},
+   "bottom": [[["1위 플랫폼끼리의","w"]],[["대형 결합에 ","w"],["제동","hl"]]],
+   "note": "※ 정보 제공 목적이며 투자 권유가 아닙니다. 출처: 공정위 발표, 연합뉴스, 이투데이, 헤럴드경제"}
+ ]
+}
