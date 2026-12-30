@@ -1,0 +1,197 @@
+{
+ "type": "story",
+ "sec": 3.6,
+ "music": {
+  "file": "music/library/bgm_07.mp3",
+  "start": 16
+ },
+ "slides": [
+  {
+   "photo": "photos/library/bank_02.jpg",
+   "dark": 0.45,
+   "grad_from": 0.3,
+   "tag": "속보",
+   "title_size": 92,
+   "title_bottom": 0.92,
+   "title": [
+    [
+     [
+      "일본 대형은행",
+      "w"
+     ]
+    ],
+    [
+     [
+      "인터넷뱅킹",
+      "hl"
+     ]
+    ],
+    [
+     [
+      "54시간 ",
+      "red"
+     ],
+     [
+      "멈춤",
+      "w"
+     ]
+    ]
+   ]
+  },
+  {
+   "photo": "photos/library/bank_03.jpg",
+   "dark": 0.66,
+   "grad_from": 0.2,
+   "boxes": [
+    {
+     "text": "Q. 무슨 일?",
+     "y": 0.11,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "미즈호은행이 새해 연휴에\n인터넷뱅킹을 끄기로 함",
+     "y": 0.27,
+     "align": "left"
+    },
+    {
+     "text": "1월 1일 오전 2시부터\n3일 오전 8시까지",
+     "y": 0.47,
+     "align": "right",
+     "dark": true
+    },
+    {
+     "text": "앱·전화뱅킹도 중단\nATM 이용을 안내함",
+     "y": 0.67,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/datacenter_07.jpg",
+   "dark": 0.72,
+   "grad_from": 0.2,
+   "boxes": [
+    {
+     "text": "Q. 왜 끄는 거야?",
+     "y": 0.11,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "방어가 상대적으로 허술한\n연말연시 해킹에 대비",
+     "y": 0.27,
+     "align": "left"
+    },
+    {
+     "text": "외부 접속 경로를 잠깐 막아\n공격 위험을 줄이려는 것",
+     "y": 0.47,
+     "align": "right",
+     "dark": true
+    },
+    {
+     "text": "해킹 피해가 나서 끄는 건\n아니라고 은행이 밝힘",
+     "y": 0.67,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/datacenter_03.jpg",
+   "dark": 0.72,
+   "grad_from": 0.2,
+   "boxes": [
+    {
+     "text": "Q. 일본만 그래?",
+     "y": 0.11,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "포르투갈 최대 은행은\n공격받고 디지털 서비스 중단",
+     "y": 0.28,
+     "align": "left"
+    },
+    {
+     "text": "벨기에 일부 은행도\n밤사이 앱·웹사이트를 닫음",
+     "y": 0.48,
+     "align": "right",
+     "dark": true
+    },
+    {
+     "text": "AI 해킹 우려에\n은행들이 문단속에 나선 분위기",
+     "y": 0.68,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/money_01.jpg",
+   "dark": 0.72,
+   "grad_from": 0.2,
+   "boxes": [
+    {
+     "text": "Q. 한국은?",
+     "y": 0.11,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "하나은행 인도네시아 법인서\n14억원 비정상 이체 발생",
+     "y": 0.28,
+     "align": "left"
+    },
+    {
+     "text": "30일 공시, 해킹 가능성 등\n원인 조사 중",
+     "y": 0.48,
+     "align": "right",
+     "dark": true
+    },
+    {
+     "text": "확인된 금전 피해는\n현재까지 없다고 설명",
+     "y": 0.68,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "kind": "diagram",
+   "head": "한 장 정리",
+   "center": {
+    "label": "미즈호",
+    "sub": ""
+   },
+   "left": {
+    "label": "해킹 우려",
+    "sub": "연말연시 대비"
+   },
+   "right": {
+    "label": "54시간",
+    "sub": "인터넷뱅킹 중단"
+   },
+   "bottom": [
+    [
+     [
+      "뚫리기 전에",
+      "w"
+     ]
+    ],
+    [
+     [
+      "먼저 ",
+      "w"
+     ],
+     [
+      "닫았음",
+      "hl"
+     ]
+    ]
+   ],
+   "note": "※ 정보 제공 목적이며 투자 권유가 아닙니다. 출처: 연합뉴스, 니혼게이자이, The Deep Dive 외"
+  }
+ ]
+}
