@@ -1,0 +1,197 @@
+{
+ "type": "story",
+ "sec": 3.6,
+ "music": {
+  "file": "music/library/bgm_04.mp3",
+  "start": 16
+ },
+ "slides": [
+  {
+   "photo": "photos/library/datacenter_04.jpg",
+   "dark": 0.45,
+   "grad_from": 0.3,
+   "tag": "속보",
+   "title": [
+    [
+     [
+      "노란우산",
+      "hl"
+     ]
+    ],
+    [
+     [
+      "주민번호",
+      "red"
+     ],
+     [
+      "까지",
+      "w"
+     ]
+    ],
+    [
+     [
+      "유출 확인",
+      "w"
+     ]
+    ]
+   ],
+   "title_size": 96,
+   "title_bottom": 0.92
+  },
+  {
+   "photo": "photos/library/office_02.jpg",
+   "dark": 0.66,
+   "grad_from": 0.2,
+   "boxes": [
+    {
+     "text": "Q. 무슨 일?",
+     "y": 0.11,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "노란우산은 중소기업중앙회가\n운영하는 소기업·소상공인 공제",
+     "y": 0.27,
+     "align": "left"
+    },
+    {
+     "text": "지난달 해킹으로\n36만여건 유출 사고가 났음",
+     "y": 0.47,
+     "align": "right",
+     "dark": true
+    },
+    {
+     "text": "30일 정밀검사 결과\n'추가 유출'이 확인됐다고 공지",
+     "y": 0.67,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/datacenter_06.jpg",
+   "dark": 0.72,
+   "grad_from": 0.2,
+   "boxes": [
+    {
+     "text": "Q. 뭐가 더 털렸어?",
+     "y": 0.11,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "주민등록번호·운전면허번호\n여권번호·외국인등록번호",
+     "y": 0.27,
+     "align": "left"
+    },
+    {
+     "text": "신분증 발급일자\n여권 만료일자도 포함",
+     "y": 0.47,
+     "align": "right",
+     "dark": true
+    },
+    {
+     "text": "경영상담 내역도 유출됨\n(계좌번호·건강 상담 등)",
+     "y": 0.67,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/office_01.jpg",
+   "dark": 0.7,
+   "grad_from": 0.2,
+   "boxes": [
+    {
+     "text": "Q. 처음 안내랑 뭐가 달라?",
+     "y": 0.11,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "처음엔 \"주민번호 뒷자리는\n암호화돼 유출 안 됐다\"고 안내",
+     "y": 0.28,
+     "align": "left"
+    },
+    {
+     "text": "이번 확인 항목에는\n주민등록번호가 들어감",
+     "y": 0.48,
+     "align": "right",
+     "dark": true
+    },
+    {
+     "text": "추가 유출 대상 인원은\n이번 공지에 안 밝힘",
+     "y": 0.68,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/city_02.jpg",
+   "dark": 0.7,
+   "grad_from": 0.2,
+   "boxes": [
+    {
+     "text": "Q. 중앙회 입장은?",
+     "y": 0.11,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "새 해킹은 아니고\n기존 사고 후속 검사 결과라 함",
+     "y": 0.28,
+     "align": "left"
+    },
+    {
+     "text": "\"심려 끼쳐 진심으로 사과\"\n피해 확인 시 구제 절차 진행",
+     "y": 0.49,
+     "align": "right",
+     "dark": true
+    },
+    {
+     "text": "가입자는 공지 확인하고\n의심 문자·전화 조심해야 함",
+     "y": 0.7,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "kind": "diagram",
+   "head": "한 장 정리",
+   "center": {
+    "label": "노란우산",
+    "sub": ""
+   },
+   "left": {
+    "label": "지난달",
+    "sub": "36만여건 유출"
+   },
+   "right": {
+    "label": "30일",
+    "sub": "주민번호 등 추가 확인"
+   },
+   "bottom": [
+    [
+     [
+      "유출 범위가",
+      "w"
+     ]
+    ],
+    [
+     [
+      "더 ",
+      "w"
+     ],
+     [
+      "커졌음",
+      "hl"
+     ]
+    ]
+   ],
+   "note": "※ 정보 제공 목적이며 투자 권유가 아닙니다. 출처: 노란우산 공지, 연합뉴스"
+  }
+ ]
+}
