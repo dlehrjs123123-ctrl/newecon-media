@@ -1,5 +1,5 @@
 {
- "last_check_kst": "2026-12-30 15:05",
+ "last_check_kst": "2026-12-31 00:05",
  "items": [
   {
    "id": "2026-12-08-0006",
@@ -681,6 +681,19 @@
    "permalinks": [
     "https://www.instagram.com/p/DhjwlPPnl0c/",
     "https://www.instagram.com/reel/Dhjwm2zgG7e/"
+   ]
+  },
+  {
+   "id": "2026-12-31-0005",
+   "event": "日 미즈호은행, 사이버공격 대비 1/1~1/3 인터넷뱅킹 54시간 중단(유럽 은행 중단·하나은행 인니 비정상이체 언급)",
+   "verification": "확인됨",
+   "created_kst": "2026-12-31 00:11",
+   "folder": "breaking/2026-12-31-0005",
+   "gmail_thread_id": null,
+   "status": "posted",
+   "permalinks": [
+    "https://www.instagram.com/p/Dhk8MYrjQsM/",
+    "https://www.instagram.com/reel/Dhk8SzQvHpe/"
    ]
   }
  ]
