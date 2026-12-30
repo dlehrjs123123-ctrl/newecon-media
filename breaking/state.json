@@ -1,5 +1,5 @@
 {
- "last_check_kst": "2026-12-31 01:05",
+ "last_check_kst": "2026-12-31 02:05",
  "items": [
   {
    "id": "2026-12-08-0006",
@@ -694,6 +694,19 @@
    "permalinks": [
     "https://www.instagram.com/p/Dhk8MYrjQsM/",
     "https://www.instagram.com/reel/Dhk8SzQvHpe/"
+   ]
+  },
+  {
+   "id": "2026-12-31-0205",
+   "event": "NYT: 스페이스X가 앤트로픽 클로드로 그록 학습, 스페이스X·테슬라 접속 차단(당사자 확인 없음)",
+   "verification": "단독보도",
+   "created_kst": "2026-12-31 02:12",
+   "folder": "breaking/2026-12-31-0205",
+   "gmail_thread_id": "1a2c7eebd5c68cc7",
+   "status": "posted",
+   "permalinks": [
+    "https://www.instagram.com/p/DhlJ-QujynX/",
+    "https://www.instagram.com/reel/DhlJ_JPhwqK/"
    ]
   }
  ]
