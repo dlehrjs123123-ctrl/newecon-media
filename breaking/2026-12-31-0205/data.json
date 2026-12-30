@@ -1,0 +1,269 @@
+{
+ "type": "story",
+ "sec": 3.6,
+ "music": {
+  "file": "music/library/bgm_09.mp3",
+  "start": 14
+ },
+ "slides": [
+  {
+   "photo": "photos/library/ai_06.jpg",
+   "dark": 0.45,
+   "grad_from": 0.3,
+   "tag": "단독보도",
+   "title_size": 88,
+   "title_bottom": 0.9,
+   "title": [
+    [
+     [
+      "스페이스X가",
+      "w"
+     ]
+    ],
+    [
+     [
+      "클로드",
+      "hl"
+     ],
+     [
+      "로",
+      "w"
+     ]
+    ],
+    [
+     [
+      "그록 ",
+      "w"
+     ],
+     [
+      "훈련?",
+      "red"
+     ]
+    ]
+   ],
+   "boxes": [
+    {
+     "text": "뉴욕타임스(NYT) 보도 · 아직 공식 확인 안 됨",
+     "y": 0.92,
+     "align": "center",
+     "dark": true,
+     "size": 30
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/ai_07.jpg",
+   "dark": 0.7,
+   "grad_from": 0.2,
+   "boxes": [
+    {
+     "text": "Q. 무슨 일?",
+     "y": 0.11,
+     "align": "left",
+     "dark": true,
+     "size": 44
+    },
+    {
+     "text": "머스크의 스페이스X 엔지니어들이\n앤트로픽 AI '클로드'의 답변을\n자사 AI '그록' 학습에 썼다고 함",
+     "y": 0.24,
+     "align": "left",
+     "dark": false,
+     "size": 40
+    },
+    {
+     "text": "1년 넘게 이어졌다고 NYT가 전함",
+     "y": 0.48,
+     "align": "right",
+     "dark": true,
+     "size": 40
+    },
+    {
+     "text": "앤트로픽 약관은 허락 없이\n경쟁 모델 학습에 쓰는 걸 금지",
+     "y": 0.63,
+     "align": "left",
+     "dark": false,
+     "size": 40
+    },
+    {
+     "text": "NYT 보도 · 아직 공식 확인 안 됨",
+     "y": 0.89,
+     "align": "center",
+     "dark": true,
+     "size": 30
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/datacenter_01.jpg",
+   "dark": 0.7,
+   "grad_from": 0.2,
+   "boxes": [
+    {
+     "text": "Q. 그래서 어떻게 됨?",
+     "y": 0.11,
+     "align": "left",
+     "dark": true,
+     "size": 44
+    },
+    {
+     "text": "지난달 앤트로픽이 문제를 제기,\n클로드 접속이 끊겼다고 함",
+     "y": 0.23,
+     "align": "left",
+     "dark": false,
+     "size": 40
+    },
+    {
+     "text": "테슬라 직원도 끊겼다가\n며칠 뒤 복구됐다는 보도",
+     "y": 0.41,
+     "align": "right",
+     "dark": true,
+     "size": 40
+    },
+    {
+     "text": "클로드 코딩 풀이 모으기 (NYT 보도)",
+     "y": 0.59,
+     "align": "center",
+     "dark": false,
+     "size": 34
+    },
+    {
+     "text": "NYT 보도 · 아직 공식 확인 안 됨",
+     "y": 0.89,
+     "align": "center",
+     "dark": true,
+     "size": 30
+    }
+   ],
+   "stats": [
+    {
+     "label": "목표",
+     "value": "100만 건"
+    },
+    {
+     "label": "멈춘 지점",
+     "value": "10만 건"
+    }
+   ],
+   "stats_y": 0.69
+  },
+  {
+   "photo": "photos/library/datacenter_02.jpg",
+   "dark": 0.7,
+   "grad_from": 0.2,
+   "boxes": [
+    {
+     "text": "Q. 왜 주목받아?",
+     "y": 0.11,
+     "align": "left",
+     "dark": true,
+     "size": 44
+    },
+    {
+     "text": "앤트로픽은 스페이스X의\n컴퓨터(연산 자원)를 빌려 쓰는\n큰손 고객이기도 함",
+     "y": 0.24,
+     "align": "left",
+     "dark": false,
+     "size": 40
+    },
+    {
+     "text": "계약 규모는 2029년까지\n최대 1,205억 달러로 알려짐",
+     "y": 0.49,
+     "align": "right",
+     "dark": true,
+     "size": 40
+    },
+    {
+     "text": "90일 전에 알리면 해지할 수 있어\n관계가 어떻게 될지가 관심",
+     "y": 0.66,
+     "align": "left",
+     "dark": false,
+     "size": 40
+    },
+    {
+     "text": "NYT 보도 · 아직 공식 확인 안 됨",
+     "y": 0.89,
+     "align": "center",
+     "dark": true,
+     "size": 30
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/tech_04.jpg",
+   "dark": 0.7,
+   "grad_from": 0.2,
+   "boxes": [
+    {
+     "text": "Q. 당사자들 반응은?",
+     "y": 0.11,
+     "align": "left",
+     "dark": true,
+     "size": 44
+    },
+    {
+     "text": "앤트로픽은 논평을 거절",
+     "y": 0.26,
+     "align": "left",
+     "dark": false,
+     "size": 40
+    },
+    {
+     "text": "스페이스X·테슬라는\nNYT 질의에 답하지 않음",
+     "y": 0.4,
+     "align": "right",
+     "dark": true,
+     "size": 40
+    },
+    {
+     "text": "참고: NYT는 스페이스X의\nAI 부문과 저작권 소송 중",
+     "y": 0.6,
+     "align": "left",
+     "dark": false,
+     "size": 40
+    },
+    {
+     "text": "NYT 보도 · 아직 공식 확인 안 됨",
+     "y": 0.89,
+     "align": "center",
+     "dark": true,
+     "size": 30
+    }
+   ]
+  },
+  {
+   "kind": "diagram",
+   "head": "한 장 정리 (NYT 보도)",
+   "center": {
+    "label": "클로드",
+    "sub": ""
+   },
+   "left": {
+    "label": "그록",
+    "sub": "답변을 학습에 활용"
+   },
+   "right": {
+    "label": "차단",
+    "sub": "접속 끊김"
+   },
+   "bottom": [
+    [
+     [
+      "공식 확인은",
+      "w"
+     ]
+    ],
+    [
+     [
+      "아직 ",
+      "w"
+     ],
+     [
+      "안 됐음",
+      "hl"
+     ]
+    ]
+   ],
+   "note": "※ 투자 권유가 아닙니다. 출처: NYT(Yahoo Finance 인용), Bloomberg, OfficeChai"
+  }
+ ]
+}
