@@ -1,5 +1,5 @@
 {
- "last_check_kst": "2026-12-31 04:05",
+ "last_check_kst": "2026-12-31 10:05",
  "items": [
   {
    "id": "2026-12-08-0006",
@@ -708,6 +708,16 @@
     "https://www.instagram.com/p/DhlJ-QujynX/",
     "https://www.instagram.com/reel/DhlJ_JPhwqK/"
    ]
+  },
+  {
+   "id": "2026-12-31-1005",
+   "event": "2026년 연간 소비자물가 2.7% 상승(3년 만에 최고), 12월 2.9%(국가데이터처 발표)",
+   "verification": "확인됨",
+   "created_kst": "2026-12-31 10:12",
+   "folder": "breaking/2026-12-31-1005",
+   "gmail_thread_id": "",
+   "status": "pending_publish",
+   "permalinks": []
   }
  ]
 }

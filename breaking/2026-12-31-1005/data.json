@@ -1,0 +1,39 @@
+{
+ "type": "story",
+ "sec": 3.6,
+ "music": {"file": "music/library/bgm_05.mp3", "start": 15},
+ "slides": [
+  {"photo": "photos/library/grocery_01.jpg", "dark": 0.35, "grad_from": 0.35, "tag": "속보", "title_size": 92, "title_bottom": 0.92,
+   "title": [[["올해 물가", "w"]], [["2.7% 올랐음", "hl"]], [["3년 만에 ", "w"], ["최고", "red"]]]},
+  {"photo": "photos/library/grocery_07.jpg", "dark": 0.66, "grad_from": 0.2,
+   "boxes": [
+    {"text": "Q. 무슨 발표?", "y": 0.11, "align": "left", "size": 44, "dark": true},
+    {"text": "국가데이터처가 31일\n올해 소비자물가를 발표함", "y": 0.24, "align": "left"},
+    {"text": "12월만 보면 1년 전보다 2.9%↑\n상승률이 넉 달 만에 다시 커짐", "y": 0.43, "align": "right", "dark": true}],
+   "stats": [{"label": "2026년 연간", "value": "+2.7%"}, {"label": "12월", "value": "+2.9%"}], "stats_y": 0.68},
+  {"photo": "photos/library/oil_01.jpg", "dark": 0.68, "grad_from": 0.2,
+   "boxes": [
+    {"text": "Q. 왜 이렇게 올랐음?", "y": 0.11, "align": "left", "size": 44, "dark": true},
+    {"text": "중동전쟁발 고유가가 큰 원인\n국제항공료도 17.7% 뜀", "y": 0.25, "align": "left"},
+    {"text": "석유 최고가격제가 없었다면\n3.2%였을 거라고 정부는 추정", "y": 0.44, "align": "right", "dark": true}],
+   "stats": [{"label": "석유류 (연간)", "value": "+12.6%"}, {"label": "경유 (연간)", "value": "+18.2%"}], "stats_y": 0.68},
+  {"photo": "photos/library/grocery_04.jpg", "dark": 0.68, "grad_from": 0.2,
+   "boxes": [
+    {"text": "Q. 12월은 뭐가 올랐음?", "y": 0.11, "align": "left", "size": 44, "dark": true},
+    {"text": "가공식품이 4.0% 올라\n1년 3개월 만에 최대 상승", "y": 0.25, "align": "left"},
+    {"text": "식료품·에너지 뺀 물가도 3.0%\n두 달 연속 전체 물가보다 높음", "y": 0.45, "align": "right", "dark": true},
+    {"text": "농축수산물은 0.8% 내림", "y": 0.66, "align": "left"}]},
+  {"photo": "photos/library/money_01.jpg", "dark": 0.72, "grad_from": 0.2,
+   "boxes": [
+    {"text": "Q. 앞으로는?", "y": 0.11, "align": "left", "size": 44, "dark": true},
+    {"text": "한국은행은 1월에도\n3% 안팎의 높은 상승을 전망", "y": 0.27, "align": "left"},
+    {"text": "정부의 2027년 연간 전망은 2.4%", "y": 0.47, "align": "right", "dark": true},
+    {"text": "정부는 1월 중\n설 민생안정대책을 내놓겠다고 함", "y": 0.66, "align": "left"}]},
+  {"kind": "diagram", "head": "한 장 정리",
+   "center": {"label": "2.7%", "sub": ""},
+   "left": {"label": "원인", "sub": "고유가"},
+   "right": {"label": "1월", "sub": "3% 안팎 전망"},
+   "bottom": [[["내 지갑 물가", "w"]], [["당분간 ", "w"], ["빡빡할 듯", "hl"]]],
+   "note": "※ 정보 제공 목적이며 투자 권유가 아닙니다. 출처: 국가데이터처, 한국은행, 연합뉴스"}
+ ]
+}
