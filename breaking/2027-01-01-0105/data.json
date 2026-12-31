@@ -1,0 +1,174 @@
+{
+ "type": "story",
+ "sec": 3.6,
+ "music": {
+  "file": "music/library/bgm_08.mp3",
+  "start": 15
+ },
+ "photo_gaps": [
+  "구리 음극판(전기동)·구리선 코일 등 구리 원자재(구리 가격·관세 뉴스용)"
+ ],
+ "slides": [
+  {
+   "photo": "photos/library/port_03.jpg",
+   "dark": 0.3,
+   "grad_from": 0.3,
+   "tag": "속보",
+   "title_size": 90,
+   "title_bottom": 0.92,
+   "title": [
+    [
+     [
+      "트럼프, 수입 구리에",
+      "w"
+     ]
+    ],
+    [
+     [
+      "관세 ",
+      "w"
+     ],
+     [
+      "15%",
+      "hl"
+     ]
+    ],
+    [
+     [
+      "구리값 급등함",
+      "w"
+     ]
+    ]
+   ]
+  },
+  {
+   "photo": "photos/library/construction_04.jpg",
+   "dark": 0.68,
+   "grad_from": 0.2,
+   "boxes": [
+    {
+     "text": "Q. 뭐가 발표됨?",
+     "y": 0.11,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "수입 정련 구리에\n1월 1일부터 15% 관세",
+     "y": 0.26,
+     "align": "left"
+    },
+    {
+     "text": "2028년 1월 1일부터는\n30%로 올림",
+     "y": 0.46,
+     "align": "right",
+     "dark": true
+    },
+    {
+     "text": "광석·정광·스크랩은\n이번 관세에서 빠짐",
+     "y": 0.66,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/trader_27.jpg",
+   "dark": 0.68,
+   "grad_from": 0.2,
+   "boxes": [
+    {
+     "text": "Q. 시장 반응은?",
+     "y": 0.11,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "뉴욕 구리 선물\n장중 한때 18% 넘게 급등",
+     "y": 0.27,
+     "align": "left"
+    },
+    {
+     "text": "런던 구리값도\n장중 8% 넘게 뛰었음",
+     "y": 0.48,
+     "align": "right",
+     "dark": true
+    },
+    {
+     "text": "백악관 명분은 국가안보와\n미국 내 정련 생산 확대",
+     "y": 0.69,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/tech_14.jpg",
+   "dark": 0.68,
+   "grad_from": 0.2,
+   "boxes": [
+    {
+     "text": "Q. 한국엔 영향 있음?",
+     "y": 0.11,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "포고문에 한국산을\n바로 빼주는 조항은 없음",
+     "y": 0.26,
+     "align": "left"
+    },
+    {
+     "text": "무역협정 국가 제품은\n관세 중단·조정이 가능함",
+     "y": 0.46,
+     "align": "right",
+     "dark": true
+    },
+    {
+     "text": "전선업계는 판매가 상승 효과와\n원자재 자금 부담이 함께 생김",
+     "y": 0.67,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "kind": "diagram",
+   "head": "한 장 정리",
+   "center": {
+    "label": "구리 관세",
+    "sub": ""
+   },
+   "left": {
+    "label": "15%",
+    "sub": "2027년"
+   },
+   "right": {
+    "label": "30%",
+    "sub": "2028년"
+   },
+   "bottom": [
+    [
+     [
+      "다음 변수는",
+      "w"
+     ]
+    ],
+    [
+     [
+      "국가별 ",
+      "w"
+     ],
+     [
+      "협상",
+      "hl"
+     ],
+     [
+      "임",
+      "w"
+     ]
+    ]
+   ],
+   "note": "※ 정보 제공 목적이며 투자 권유가 아닙니다. 출처: 백악관, Reuters, 이데일리"
+  }
+ ]
+}
