@@ -1,0 +1,185 @@
+{
+ "type": "story",
+ "sec": 3.6,
+ "music": {
+  "file": "music/library/bgm_02.mp3",
+  "start": 20
+ },
+ "photo_gaps": [
+  "호르무즈 해협·유조선 항해 장면(중동 긴장·유가 뉴스용)"
+ ],
+ "slides": [
+  {
+   "photo": "photos/library/oil_01.jpg",
+   "dark": 0.3,
+   "grad_from": 0.3,
+   "tag": "속보",
+   "title_size": 90,
+   "title_bottom": 0.92,
+   "title": [
+    [
+     [
+      "트럼프, 이란 재공습",
+      "w"
+     ]
+    ],
+    [
+     [
+      "검토 보도에",
+      "w"
+     ]
+    ],
+    [
+     [
+      "유가 ",
+      "w"
+     ],
+     [
+      "6%대",
+      "hl"
+     ],
+     [
+      " 급등",
+      "w"
+     ]
+    ]
+   ]
+  },
+  {
+   "photo": "photos/library/energy_01.jpg",
+   "dark": 0.68,
+   "grad_from": 0.2,
+   "boxes": [
+    {
+     "text": "Q. 무슨 일임?",
+     "y": 0.11,
+     "align": "left",
+     "dark": true,
+     "size": 44
+    },
+    {
+     "text": "NYT \"트럼프가 이란 대규모\n공격 재개를 심각히 검토 중\"",
+     "y": 0.26,
+     "align": "left"
+    },
+    {
+     "text": "마러라고 자택에서\n대응 방안을 논의했음",
+     "y": 0.46,
+     "align": "right",
+     "dark": true
+    },
+    {
+     "text": "최종 결정은\n아직 안 내린 것으로 전해짐",
+     "y": 0.66,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/trader_25.jpg",
+   "dark": 0.68,
+   "grad_from": 0.2,
+   "boxes": [
+    {
+     "text": "Q. 시장 반응은?",
+     "y": 0.11,
+     "align": "left",
+     "dark": true,
+     "size": 44
+    },
+    {
+     "text": "브렌트유 배럴당 약 90달러\n전날보다 6%대 상승",
+     "y": 0.26,
+     "align": "left"
+    },
+    {
+     "text": "S&P500 -1.2%\n나스닥 -1.4% 안팎",
+     "y": 0.46,
+     "align": "right",
+     "dark": true
+    },
+    {
+     "text": "미 10년물 국채금리는\n5.1%대 후반으로 뜀",
+     "y": 0.66,
+     "align": "left"
+    },
+    {
+     "text": "※ 한국시간 1월 1일 새벽 2시경 장중 수치",
+     "y": 0.84,
+     "align": "left",
+     "dark": true,
+     "size": 32
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/energy_02.jpg",
+   "dark": 0.68,
+   "grad_from": 0.2,
+   "boxes": [
+    {
+     "text": "Q. 앞으로 볼 건?",
+     "y": 0.11,
+     "align": "left",
+     "dark": true,
+     "size": 44
+    },
+    {
+     "text": "이란 측은 재공격하면\n전면전이 될 거라고 경고",
+     "y": 0.26,
+     "align": "left"
+    },
+    {
+     "text": "트럼프는 12월 22일엔\n\"당장의 계획 없다\"고 했었음",
+     "y": 0.46,
+     "align": "right",
+     "dark": true
+    },
+    {
+     "text": "국내 증시는 오늘 휴장\n반응은 다음 거래일에 나옴",
+     "y": 0.67,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "kind": "diagram",
+   "head": "한 장 정리",
+   "center": {
+    "label": "이란 긴장",
+    "sub": ""
+   },
+   "left": {
+    "label": "유가↑",
+    "sub": "브렌트 6%대"
+   },
+   "right": {
+    "label": "증시↓",
+    "sub": "뉴욕 장중"
+   },
+   "bottom": [
+    [
+     [
+      "다음 변수는",
+      "w"
+     ]
+    ],
+    [
+     [
+      "트럼프의 ",
+      "w"
+     ],
+     [
+      "최종 결정",
+      "hl"
+     ],
+     [
+      "임",
+      "w"
+     ]
+    ]
+   ],
+   "note": "※ 정보 제공 목적이며 투자 권유가 아닙니다. 출처: NYT, 연합뉴스, Yahoo Finance"
+  }
+ ]
+}
