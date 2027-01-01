@@ -1,0 +1,219 @@
+{
+ "type": "story",
+ "sec": 3.6,
+ "music": {
+  "file": "music/library/bgm_03.mp3",
+  "start": 15
+ },
+ "photo_gaps": [
+  "현대적인 자동차 조립 라인·완성차 공장 내부(자동차 관세·생산 뉴스용)"
+ ],
+ "slides": [
+  {
+   "photo": "photos/library/korea_04.jpg",
+   "credit": "사진: Jiwoon Kim / wordpress (CC0)",
+   "dark": 0.35,
+   "grad_from": 0.3,
+   "tag": "속보",
+   "title_size": 88,
+   "title_bottom": 0.92,
+   "title": [
+    [
+     [
+      "트럼프 \"美 공장 늘리면",
+      "w"
+     ]
+    ],
+    [
+     [
+      "차 관세 ",
+      "w"
+     ],
+     [
+      "10%",
+      "hl"
+     ],
+     [
+      "\"",
+      "w"
+     ]
+    ],
+    [
+     [
+      "현대차도 해당될까?",
+      "w"
+     ]
+    ]
+   ]
+  },
+  {
+   "photo": "photos/library/construction_03.jpg",
+   "credit": "사진: Queensland State Archives / flickr (퍼블릭 도메인)",
+   "dark": 0.68,
+   "grad_from": 0.2,
+   "boxes": [
+    {
+     "text": "Q. 뭐가 발표됨?",
+     "y": 0.11,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "미국 공장을 새로 짓거나\n늘리는 회사에 관세 우대",
+     "y": 0.24,
+     "align": "left"
+    },
+    {
+     "text": "상무부 승인을 받으면\n수입 완성차·엔진 관세 10%",
+     "y": 0.42,
+     "align": "right",
+     "dark": true
+    }
+   ],
+   "stats": [
+    {
+     "label": "지금 한국차",
+     "value": "15%"
+    },
+    {
+     "label": "우대 관세",
+     "value": "10%"
+    }
+   ],
+   "stats_y": 0.66
+  },
+  {
+   "photo": "photos/library/construction_02.jpg",
+   "credit": "사진: D Coetzee / flickr (CC0)",
+   "dark": 0.68,
+   "grad_from": 0.2,
+   "boxes": [
+    {
+     "text": "Q. 조건은?",
+     "y": 0.11,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "2027년 말까지\n착공하거나 착공을 약속",
+     "y": 0.26,
+     "align": "left"
+    },
+    {
+     "text": "미국산 핵심 부품 조달 늘리고\n기존 생산능력은 안 줄여야 함",
+     "y": 0.46,
+     "align": "right",
+     "dark": true
+    },
+    {
+     "text": "혜택은 늘어난\n생산능력 만큼만 적용",
+     "y": 0.67,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/car_04.jpg",
+   "credit": "사진: gosdin / flickr (CC0)",
+   "dark": 0.68,
+   "grad_from": 0.2,
+   "boxes": [
+    {
+     "text": "Q. 현대차는?",
+     "y": 0.11,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "이미 발표한 투자도\n인정될지는 아직 불확실",
+     "y": 0.26,
+     "align": "left"
+    },
+    {
+     "text": "백악관 설명자료엔\n한국·현대차 언급이 없음",
+     "y": 0.46,
+     "align": "right",
+     "dark": true
+    },
+    {
+     "text": "현대차 CEO는 작년 8월\n조지아 공장 추가 증설 검토 언급",
+     "y": 0.67,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/port_05.jpg",
+   "credit": "사진: Bernard Spragg / flickr (CC0)",
+   "dark": 0.68,
+   "grad_from": 0.2,
+   "boxes": [
+    {
+     "text": "Q. 같이 나온 조치는?",
+     "y": 0.11,
+     "align": "left",
+     "size": 44,
+     "dark": true
+    },
+    {
+     "text": "캐나다산 승용차·핵심 부품\n관세는 25% → 35%",
+     "y": 0.26,
+     "align": "left"
+    },
+    {
+     "text": "USMCA 충족 차량은\n미국산 아닌 부분에만 매김",
+     "y": 0.46,
+     "align": "right",
+     "dark": true
+    },
+    {
+     "text": "트럼프, 한국도\n대미 흑자국으로 거론함",
+     "y": 0.67,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "kind": "diagram",
+   "head": "한 장 정리",
+   "center": {
+    "label": "車 관세",
+    "sub": ""
+   },
+   "left": {
+    "label": "15%",
+    "sub": "지금 한국차"
+   },
+   "right": {
+    "label": "10%",
+    "sub": "증설 승인분"
+   },
+   "bottom": [
+    [
+     [
+      "다음 변수는",
+      "w"
+     ]
+    ],
+    [
+     [
+      "상무부 ",
+      "w"
+     ],
+     [
+      "승인",
+      "hl"
+     ],
+     [
+      " 여부임",
+      "w"
+     ]
+    ]
+   ],
+   "note": "※ 정보 제공 목적이며 투자 권유가 아닙니다. 출처: 백악관, 연합뉴스, 경향신문, 중앙데일리"
+  }
+ ]
+}
