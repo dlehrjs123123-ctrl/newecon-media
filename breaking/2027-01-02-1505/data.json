@@ -1,0 +1,203 @@
+{
+ "type": "story",
+ "sec": 3.6,
+ "music": {
+  "file": "music/library/bgm_05.mp3",
+  "start": 18
+ },
+ "photo_gaps": [
+  "걸프 해역의 원유 터미널에 접안한 유조선 장면(호르무즈·유가 뉴스용)"
+ ],
+ "slides": [
+  {
+   "photo": "photos/library/oil_02.jpg",
+   "dark": 0.3,
+   "grad_from": 0.3,
+   "tag": "속보",
+   "title_size": 86,
+   "title_bottom": 0.92,
+   "title": [
+    [
+     [
+      "이란 혁명수비대",
+      "w"
+     ]
+    ],
+    [
+     [
+      "\"걸프 원유 터미널",
+      "w"
+     ]
+    ],
+    [
+     [
+      "유조선 ",
+      "w"
+     ],
+     [
+      "접안 금지",
+      "hl"
+     ],
+     [
+      "\"",
+      "w"
+     ]
+    ]
+   ]
+  },
+  {
+   "photo": "photos/library/energy_02.jpg",
+   "dark": 0.68,
+   "grad_from": 0.2,
+   "boxes": [
+    {
+     "text": "Q. 뭘 발표함?",
+     "y": 0.11,
+     "align": "left",
+     "dark": true,
+     "size": 44
+    },
+    {
+     "text": "2일(현지시간) 오후 5시부터\n페르시아만·오만해에 적용",
+     "y": 0.26,
+     "align": "left"
+    },
+    {
+     "text": "원유 터미널에 유조선이\n접안하는 것을 금지함",
+     "y": 0.46,
+     "align": "right",
+     "dark": true
+    },
+    {
+     "text": "\"어기는 터미널은\n정당한 공격 표적\"이라 경고",
+     "y": 0.66,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/energy_01.jpg",
+   "dark": 0.68,
+   "grad_from": 0.2,
+   "boxes": [
+    {
+     "text": "Q. 왜 이럼?",
+     "y": 0.11,
+     "align": "left",
+     "dark": true,
+     "size": 44
+    },
+    {
+     "text": "미국·이스라엘 공습에\n맞선 조치라고 밝힘",
+     "y": 0.26,
+     "align": "left"
+    },
+    {
+     "text": "이란은 이스라엘과 걸프 등에\n미사일·드론 보복 중",
+     "y": 0.46,
+     "align": "right",
+     "dark": true
+    },
+    {
+     "text": "두바이선 요격 파편에\n1명 사망·2명 부상",
+     "y": 0.66,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/oil_01.jpg",
+   "dark": 0.68,
+   "grad_from": 0.2,
+   "boxes": [
+    {
+     "text": "Q. 왜 중요함?",
+     "y": 0.11,
+     "align": "left",
+     "dark": true,
+     "size": 44
+    },
+    {
+     "text": "전쟁 전 호르무즈는 하루\n원유 약 2천만 배럴이 지남",
+     "y": 0.26,
+     "align": "left"
+    },
+    {
+     "text": "12월 31일 브렌트유는\n이미 7.13% 올라 90.33달러",
+     "y": 0.46,
+     "align": "right",
+     "dark": true
+    },
+    {
+     "text": "국제 원유 선물시장은\n4일에 다시 열림",
+     "y": 0.66,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/port_03.jpg",
+   "dark": 0.68,
+   "grad_from": 0.2,
+   "boxes": [
+    {
+     "text": "Q. 한국 정부는?",
+     "y": 0.11,
+     "align": "left",
+     "dark": true,
+     "size": 44
+    },
+    {
+     "text": "산업부가 2일 오후\n원유 비상수급점검회의 개최",
+     "y": 0.26,
+     "align": "left"
+    },
+    {
+     "text": "\"비상시 가용한 모든\n수단을 준비\"하고 있다고 함",
+     "y": 0.46,
+     "align": "right",
+     "dark": true
+    }
+   ]
+  },
+  {
+   "kind": "diagram",
+   "head": "한 장 정리",
+   "center": {
+    "label": "접안 금지",
+    "sub": ""
+   },
+   "left": {
+    "label": "이란 발표",
+    "sub": "2일 17시부터"
+   },
+   "right": {
+    "label": "유가 변수",
+    "sub": "원유 수송"
+   },
+   "bottom": [
+    [
+     [
+      "실제 수송 차질과",
+      "w"
+     ]
+    ],
+    [
+     [
+      "4일 ",
+      "w"
+     ],
+     [
+      "유가 반응",
+      "hl"
+     ],
+     [
+      "이 관건",
+      "w"
+     ]
+    ]
+   ],
+   "note": "※ 정보 제공 목적이며 투자 권유가 아닙니다. 출처: 연합뉴스"
+  }
+ ]
+}
