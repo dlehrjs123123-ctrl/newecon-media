@@ -1,0 +1,180 @@
+{
+ "type": "story",
+ "sec": 3.6,
+ "music": {
+  "file": "music/library/bgm_07.mp3",
+  "start": 15
+ },
+ "photo_gaps": [
+  "호르무즈 해협을 지나는 유조선 장면(중동 긴장·유가 뉴스용)"
+ ],
+ "slides": [
+  {
+   "photo": "photos/library/oil_02.jpg",
+   "dark": 0.3,
+   "grad_from": 0.3,
+   "tag": "속보",
+   "title_size": 90,
+   "title_bottom": 0.92,
+   "title": [
+    [
+     [
+      "미국·이스라엘,",
+      "w"
+     ]
+    ],
+    [
+     [
+      "이란 ",
+      "w"
+     ],
+     [
+      "공습 재개",
+      "hl"
+     ]
+    ],
+    [
+     [
+      "이란도 반격 나서",
+      "w"
+     ]
+    ]
+   ]
+  },
+  {
+   "photo": "photos/library/energy_01.jpg",
+   "dark": 0.68,
+   "grad_from": 0.2,
+   "boxes": [
+    {
+     "text": "Q. 무슨 일임?",
+     "y": 0.11,
+     "align": "left",
+     "dark": true,
+     "size": 44
+    },
+    {
+     "text": "1일(현지시간) 미국이\n이스라엘과 이란을 공습함",
+     "y": 0.26,
+     "align": "left"
+    },
+    {
+     "text": "테헤란·마슈하드·이스파한서\n폭발음이 보도됨",
+     "y": 0.46,
+     "align": "right",
+     "dark": true
+    },
+    {
+     "text": "트럼프 \"현대 군사 역사상\n유례 찾기 힘든 규모\"",
+     "y": 0.66,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/energy_02.jpg",
+   "dark": 0.68,
+   "grad_from": 0.2,
+   "boxes": [
+    {
+     "text": "Q. 이란 반응은?",
+     "y": 0.11,
+     "align": "left",
+     "dark": true,
+     "size": 44
+    },
+    {
+     "text": "이란군 \"압도적이고\n결정적인 대응 시작\"",
+     "y": 0.26,
+     "align": "left"
+    },
+    {
+     "text": "이스라엘 전역에\n경보 사이렌이 울림",
+     "y": 0.46,
+     "align": "right",
+     "dark": true
+    },
+    {
+     "text": "요르단은 미사일에 대응 중,\nUAE는 미사일 위협 감지",
+     "y": 0.66,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "photo": "photos/library/port_01.jpg",
+   "dark": 0.68,
+   "grad_from": 0.2,
+   "boxes": [
+    {
+     "text": "Q. 왜 중요함?",
+     "y": 0.11,
+     "align": "left",
+     "dark": true,
+     "size": 44
+    },
+    {
+     "text": "세계 원유의 약 5분의 1이\n호르무즈 해협을 지남",
+     "y": 0.26,
+     "align": "left"
+    },
+    {
+     "text": "트럼프 \"이란이 에너지 시설\n공격하면 초토화\" 경고",
+     "y": 0.46,
+     "align": "right",
+     "dark": true
+    },
+    {
+     "text": "공습 우려만으로 12월 31일\n브렌트유는 7%대 뛰었음",
+     "y": 0.66,
+     "align": "left"
+    },
+    {
+     "text": "원유 선물은 휴장 중이라\n이번 공습 반응은 아직",
+     "y": 0.83,
+     "align": "right",
+     "dark": true
+    }
+   ]
+  },
+  {
+   "kind": "diagram",
+   "head": "한 장 정리",
+   "center": {
+    "label": "이란 공습",
+    "sub": ""
+   },
+   "left": {
+    "label": "이란 반격",
+    "sub": "대응 개시"
+   },
+   "right": {
+    "label": "유가 변수",
+    "sub": "호르무즈"
+   },
+   "bottom": [
+    [
+     [
+      "다음 거래일",
+      "w"
+     ]
+    ],
+    [
+     [
+      "유가·증시 ",
+      "w"
+     ],
+     [
+      "반응",
+      "hl"
+     ],
+     [
+      "이 관건",
+      "w"
+     ]
+    ]
+   ],
+   "note": "※ 정보 제공 목적이며 투자 권유가 아닙니다. 출처: 연합뉴스, 매일경제"
+  }
+ ]
+}
